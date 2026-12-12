@@ -1,8 +1,10 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
 
+export const authUrl='https://plrxzbqgrrsartaaryfz.supabase.co'
+export const publishableKey='sb_publishable_C5wCTx3D56r5q9vjj0ruQw_YC08mBLV'
 let client: SupabaseClient | undefined
 export async function emailClient() {
- return client ??= createClient('https://plrxzbqgrrsartaaryfz.supabase.co','sb_publishable_C5wCTx3D56r5q9vjj0ruQw_YC08mBLV')
+ return client ??= createClient(authUrl,publishableKey)
 }
 
 export async function accountFetch(path: string, options?: RequestInit) {
