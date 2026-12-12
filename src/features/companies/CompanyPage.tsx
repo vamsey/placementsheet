@@ -1,7 +1,7 @@
+import AccountMenu from './AccountMenu'
 import { useState } from 'react'
 import { ArrowLeft, ExternalLink, RotateCcw, Search } from 'lucide-react'
 import { Link, useParams } from 'react-router'
-import { signOut } from './emailAuth'
 import Brand from '../../components/Brand'
 import CompanyMark from '../../components/CompanyMark'
 import type { CompanyCatalogEntry, Difficulty } from '../../domain/types'
@@ -20,7 +20,7 @@ export default function CompanyPage({ catalog = companyCatalog }: CompanyPagePro
  const { completed, saveError, setCompletion } = useCompletionProgress()
  const completedIds = new Set(completed.keys())
 
- if (!company) return <div className="company-pages-app"><header className="company-pages-header"><Link to="/" aria-label="PlacementSheet home"><Brand /></Link></header><main className="company-pages-main company-not-found"><h1>Company page not found</h1><p>This company preparation page is not available.</p><Link to="/companies"><ArrowLeft size={16} aria-hidden="true"/>Browse all companies</Link></main></div>
+ if (!company) return <div className="company-pages-app"><header className="company-pages-header"><Link to="/" aria-label="PlacementSheet home"><Brand /></Link><AccountMenu/></header><main className="company-pages-main company-not-found"><h1>Company page not found</h1><p>This company preparation page is not available.</p><Link to="/companies"><ArrowLeft size={16} aria-hidden="true"/>Browse all companies</Link></main></div>
 
  const count = company.questions.length
  const progress = companyProgress(company.questions, completedIds)
@@ -29,8 +29,8 @@ export default function CompanyPage({ catalog = companyCatalog }: CompanyPagePro
   <a className="skip-link" href="#company-main">Skip to company details</a>
   <header className="company-pages-header">
    <Link to="/" aria-label="PlacementSheet home"><Brand /></Link>
-   <nav aria-label="Company preparation navigation"><Link to="/sheet">Free DSA sheet</Link><Link to="/companies">All companies</Link><a href="/sheet" target="_top" onClick={event=>{ event.preventDefault(); void signOut() }}>Sign out</a></nav>
-  </header>
+   <nav aria-label="Company preparation navigation"><Link to="/sheet">Free DSA sheet</Link><Link to="/companies">All companies</Link></nav>
+  <AccountMenu/></header>
   <main id="company-main" className="company-pages-main">
    <Link className="company-back-link" to="/companies"><ArrowLeft size={15} aria-hidden="true"/>All companies</Link>
    <div className="company-detail-layout">

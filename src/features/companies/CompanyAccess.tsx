@@ -1,3 +1,4 @@
+import AccountMenu from './AccountMenu'
 import { useEffect, useState } from 'react'
 import Brand from '../../components/Brand'
 import { Link, useParams } from 'react-router'
@@ -47,7 +48,7 @@ function Gate({company}: {company: typeof companyCatalog[number]}) {
  if (access.state === 'active') return <CompanyPage catalog={[{...company, questions:access.questions}]} />
  return <div className="company-pages-app company-detail-page">
   
-  <header className="company-pages-header"><Link to="/" aria-label="PlacementSheet home"><Brand /></Link><nav><Link to="/sheet">Free DSA sheet</Link><Link to="/companies">All companies</Link></nav></header>
+  <header className="company-pages-header"><Link to="/" aria-label="PlacementSheet home"><Brand /></Link><nav><Link to="/sheet">Free DSA sheet</Link><Link to="/companies">All companies</Link></nav><AccountMenu login={'/signin?company='+company.id}/></header>
   <main className="company-pages-main company-detail-layout">
    <section className="company-detail-hero"><CompanyMark className="company-detail-mark" id={company.id}/><h1>{company.name} DSA questions</h1><p>{company.questionCount} practice questions</p></section>
    <section className="company-offer">

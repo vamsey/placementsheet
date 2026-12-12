@@ -1,3 +1,4 @@
+import AccountMenu from './AccountMenu'
 import { ArrowRight, Building2 } from 'lucide-react'
 import { Link } from 'react-router'
 import Brand from '../../components/Brand'
@@ -11,7 +12,7 @@ export default function CompaniesPage({ catalog = companyCatalog }: { catalog?: 
   <header className="company-pages-header">
    <Link to="/" aria-label="PlacementSheet home"><Brand /></Link>
    <nav aria-label="Company preparation navigation"><Link to="/sheet">Free DSA sheet</Link><Link to="/companies" aria-current="page">Companies</Link></nav>
-  </header>
+  <AccountMenu login="/signin?from=companies"/></header>
   <main className="company-pages-main">
    <section className="company-pages-hero" aria-labelledby="companies-title">
     <p className="company-pages-eyebrow"><Building2 size={16} aria-hidden="true"/> PLACEMENT PREPARATION</p>

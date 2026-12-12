@@ -17,6 +17,7 @@ export async function accountFetch(path: string, options?: RequestInit) {
 
 export async function signOut() {
  const client = await emailClient()
- if (client) await client.auth.signOut({scope:'local'})
- location.assign('/sheet')
+ const {error}=await client.auth.signOut({scope:'local'})
+ if(error)throw error
+ location.replace('/sheet')
 }
