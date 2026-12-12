@@ -1,3 +1,5 @@
+import type { User } from '@supabase/supabase-js'
+export let currentStudent:User|null = null
 import { useSyncExternalStore } from 'react'
 import { emailClient } from '../companies/emailAuth'
 
@@ -81,9 +83,12 @@ export async function initializeStudy() {
  try {
   const client = await emailClient()
   if (!client) return
-  account = (await client.auth.getSession()).data.session?.user.id ?? ''
+  currentStudent = (await client.auth.getSession()).data.session?.user ?? null
+  account = currentStudent?.id ?? ''
   client.auth.onAuthStateChange((event,session)=>{
-   if ((session?.user.id ?? '')!==account && !(event==='SIGNED_IN' && location.pathname==='/signin')) location.reload()
+   if ((session?.user.id ?? '')===account) return
+   if(event==='SIGNED_OUT') { location.replace('/sheet'); return }
+   if(event!=='SIGNED_IN'||location.pathname!=='/signin') location.reload()
   })
   if (!account) return
   window.addEventListener('online',()=>void sync(true))
