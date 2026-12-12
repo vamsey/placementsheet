@@ -1,0 +1,20 @@
+.student{max-width:1140px;width:92%;margin:48px auto 100px;color:var(--ink);line-height:1.55}
+.student h1,.student h2,.student h3{letter-spacing:-.035em;margin:6px 0 14px;line-height:1.2}
+.student h1{font-size:clamp(26px,4vw,38px)}
+.student small,.student p{color:var(--muted);overflow-wrap:anywhere}
+.student small{font-weight:650;letter-spacing:.03em}
+.student p{margin:12px 0 18px}
+.student a{color:var(--accent);font-weight:600;font-size:14px;margin-right:10px}
+.student section{padding:clamp(16px,3vw,28px);background:var(--surface);border:1px solid var(--rule);border-radius:18px;margin:18px 0}
+.student-grid{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:24px}
+.student-grid aside{padding-top:18px}
+.bill,.student-tabs{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.student progress{display:block;margin:16px 0;width:100%;height:10px;accent-color:var(--accent-fill)}
+.student article,.pay .bill{border-top:1px solid var(--rule);padding:18px 0}
+.student-tabs{justify-content:flex-start;margin:18px 0}
+.student :is(.student-tabs,.bill,article) button,.pay button{color:var(--ink);font-size:14px;font-weight:600;border-radius:10px;padding:10px 14px;background:var(--raised);margin:2px}
+.student .student-tabs button[aria-pressed=true],.student.pay button{color:white;background:var(--accent-fill)}
+.student.pay{max-width:530px}
+.pay button{width:100%;cursor:not-allowed;opacity:.8}
+.pay .bill strong:last-child{font-size:28px;color:var(--accent)}
+@media(max-width:780px){.student-grid{display:block}.student{margin-top:24px}}

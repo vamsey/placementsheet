@@ -1,0 +1,20 @@
+import { Building2 } from 'lucide-react'
+
+const companyLogos = new Map([
+ ['tcs', 'tcs.png'],
+ ['infosys', 'infosys.png'],
+ ['wipro', 'wipro.png'],
+ ['accenture', 'accenture.png'],
+ ['cognizant', 'cognizant.png'],
+ ['zoho', 'zoho.webp'],
+ ['amazon', 'amazon.png'],
+ ['microsoft', 'microsoft.png'],
+ ['flipkart', 'flipkart.webp'],
+])
+
+export default function CompanyMark({ id, className }: { id: string; className: string }) {
+ const logo = companyLogos.get(id)
+ return <span className={className} aria-hidden="true">
+  {logo ? <img src={`/company-logos/${logo}`} width="28" height="22" alt="" /> : <Building2 size={16} />}
+ </span>
+}

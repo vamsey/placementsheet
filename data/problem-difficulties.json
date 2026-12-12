@@ -1,0 +1,2926 @@
+{
+  "checkedOn": "2026-10-22",
+  "normalization": "GeeksforGeeks Basic and School map to Easy on the three-level sheet scale.",
+  "ratings": {
+    "w1d0i0": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1"
+    },
+    "w1d0i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/reverse-digit0316/1"
+    },
+    "w1d0i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/palindrome-number/"
+    },
+    "w1d0i3": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1"
+    },
+    "w1d0i4": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1"
+    },
+    "w1d0i5": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/prime-number2314/1"
+    },
+    "w1d0i6": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1"
+    },
+    "w1d1i0": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Combined beginner printing exercises using loops; not a single catalog problem."
+    },
+    "w1d2i0": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/print-gfg-n-times/1"
+    },
+    "w1d2i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/print-1-to-n-without-using-loops3621/1"
+    },
+    "w1d2i2": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/print-n-to-1-without-loop/1"
+    },
+    "w1d2i3": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/reverse-coding2452/1"
+    },
+    "w1d2i4": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/factorial5739/1"
+    },
+    "w1d2i5": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/reverse-an-array/1"
+    },
+    "w1d2i6": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/valid-palindrome/"
+    },
+    "w1d2i7": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/fibonacci-number/"
+    },
+    "w1d3i0": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/frequency-of-elements--111353/1"
+    },
+    "w1d3i1": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Frequency-map counting followed by a minimum/maximum scan."
+    },
+    "w1d3i2": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Single-pass character counting with a fixed array or hash map."
+    },
+    "w1d4i0": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/selection-sort/1"
+    },
+    "w1d4i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/bubble-sort/1"
+    },
+    "w1d4i2": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/insertion-sort/1"
+    },
+    "w1d5i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/merge-sort/1"
+    },
+    "w1d5i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/quick-sort/1"
+    },
+    "w1d5i2": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Recursive variants of elementary bubble and insertion sorting."
+    },
+    "w2d0i0": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/largest-element-in-array4009/1"
+    },
+    "w2d0i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/second-largest3735/1"
+    },
+    "w2d0i2": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/check-if-an-array-is-sorted0701/1"
+    },
+    "w2d0i3": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/"
+    },
+    "w2d0i4": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "One left shift and one saved element; the catalog's one-step rotation is a different direction."
+    },
+    "w2d0i5": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/rotate-array/"
+    },
+    "w2d1i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/move-zeroes/"
+    },
+    "w2d1i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1"
+    },
+    "w2d1i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1"
+    },
+    "w2d1i3": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/intersection-of-two-arrays-ii/"
+    },
+    "w2d1i4": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/missing-number/"
+    },
+    "w2d1i5": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/max-consecutive-ones/"
+    },
+    "w2d1i6": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/single-number/"
+    },
+    "w2d2i0": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "Positive-only variant of longest-sum-K subarray; requires maintaining a valid sliding window."
+    },
+    "w2d2i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1"
+    },
+    "w2d3i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/two-sum/"
+    },
+    "w2d3i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/sort-colors/"
+    },
+    "w2d3i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/majority-element/"
+    },
+    "w2d4i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-subarray/"
+    },
+    "w2d4i1": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "Kadane's algorithm extended to recover the winning subarray boundaries."
+    },
+    "w2d4i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/"
+    },
+    "w2d4i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/rearrange-array-elements-by-sign/"
+    },
+    "w2d5i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/next-permutation/"
+    },
+    "w2d5i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1"
+    },
+    "w2d5i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-consecutive-sequence/"
+    },
+    "w3d0i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/set-matrix-zeroes/"
+    },
+    "w3d0i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/rotate-image/"
+    },
+    "w3d0i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/spiral-matrix/"
+    },
+    "w3d1i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/subarray-sum-equals-k/"
+    },
+    "w3d1i1": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/pascals-triangle/"
+    },
+    "w3d1i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/majority-element-ii/"
+    },
+    "w3d2i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/3sum/"
+    },
+    "w3d2i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/4sum/"
+    },
+    "w3d3i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/largest-subarray-with-0-sum/1"
+    },
+    "w3d3i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/count-subarray-with-given-xor/1"
+    },
+    "w3d3i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/merge-intervals/"
+    },
+    "w3d4i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/merge-sorted-array/"
+    },
+    "w3d4i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/find-missing-and-repeating2512/1"
+    },
+    "w3d5i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1"
+    },
+    "w3d5i1": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/reverse-pairs/"
+    },
+    "w3d5i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-product-subarray/"
+    },
+    "w4d0i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/binary-search/"
+    },
+    "w4d0i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/implement-lower-bound/1"
+    },
+    "w4d0i2": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/implement-upper-bound/1"
+    },
+    "w4d0i3": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/search-insert-position/"
+    },
+    "w4d0i4": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Combined floor and ceiling queries implemented with binary search."
+    },
+    "w4d1i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/"
+    },
+    "w4d1i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/number-of-occurrence2259/1"
+    },
+    "w4d1i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/"
+    },
+    "w4d1i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/"
+    },
+    "w4d2i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/"
+    },
+    "w4d2i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/rotation4723/1"
+    },
+    "w4d2i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/single-element-in-a-sorted-array/"
+    },
+    "w4d2i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-peak-element/"
+    },
+    "w4d3i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/sqrtx/"
+    },
+    "w4d3i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/find-nth-root-of-m5843/1"
+    },
+    "w4d3i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/koko-eating-bananas/"
+    },
+    "w4d3i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/"
+    },
+    "w4d4i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/"
+    },
+    "w4d4i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/"
+    },
+    "w4d4i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/kth-missing-positive-number/"
+    },
+    "w4d4i3": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/aggressive-cows/1"
+    },
+    "w4d5i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/split-array-largest-sum/"
+    },
+    "w4d5i1": {
+      "difficulty": "Hard",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Hard",
+      "url": "https://www.geeksforgeeks.org/problems/the-painters-partition-problem1535/1"
+    },
+    "w4d5i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/"
+    },
+    "w4d5i3": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1"
+    },
+    "w4d6i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/row-with-max-1s0023/1"
+    },
+    "w4d6i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/search-a-2d-matrix/"
+    },
+    "w4d6i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/"
+    },
+    "w4d6i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-a-peak-element-ii/"
+    },
+    "w4d6i4": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1"
+    },
+    "w5d0i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/remove-outermost-parentheses/"
+    },
+    "w5d0i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/reverse-words-in-a-string/"
+    },
+    "w5d0i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/largest-odd-number-in-string/"
+    },
+    "w5d0i3": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/longest-common-prefix/"
+    },
+    "w5d1i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/isomorphic-strings/"
+    },
+    "w5d1i1": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/rotate-string/"
+    },
+    "w5d1i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/valid-anagram/"
+    },
+    "w5d1i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/sort-characters-by-frequency/"
+    },
+    "w5d1i4": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/string-to-integer-atoi/"
+    },
+    "w5d1i5": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/roman-to-integer/"
+    },
+    "w5d2i0": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/power-set-using-recursion/1"
+    },
+    "w5d2i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/perfect-sum-problem5633/1"
+    },
+    "w5d2i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/combination-sum/"
+    },
+    "w5d2i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/combination-sum-ii/"
+    },
+    "w5d3i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/subset-sums2234/1"
+    },
+    "w5d3i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/subsets-ii/"
+    },
+    "w5d3i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/combination-sum-iii/"
+    },
+    "w5d3i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+    },
+    "w5d4i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/palindrome-partitioning/"
+    },
+    "w5d4i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/word-search/"
+    },
+    "w5d4i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/n-queens/"
+    },
+    "w5d5i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1"
+    },
+    "w5d5i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1"
+    },
+    "w5d5i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/permutation-sequence/"
+    },
+    "w7d0i0": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Combined linked-list construction and elementary pointer operations."
+    },
+    "w7d0i1": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Combined doubly linked-list insertion and deletion with both links maintained."
+    },
+    "w7d0i2": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1"
+    },
+    "w7d1i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/middle-of-the-linked-list/"
+    },
+    "w7d1i1": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/reverse-linked-list/"
+    },
+    "w7d1i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/linked-list-cycle/"
+    },
+    "w7d1i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/linked-list-cycle-ii/"
+    },
+    "w7d1i4": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/find-length-of-loop/1"
+    },
+    "w7d2i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/palindrome-linked-list/"
+    },
+    "w7d2i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/odd-even-linked-list/"
+    },
+    "w7d2i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+    },
+    "w7d2i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/"
+    },
+    "w7d3i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/sort-list/"
+    },
+    "w7d3i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1"
+    },
+    "w7d3i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/"
+    },
+    "w7d4i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1"
+    },
+    "w7d4i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/add-two-numbers/"
+    },
+    "w7d5i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/"
+    },
+    "w7d5i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/rotate-list/"
+    },
+    "w7d5i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/flattening-a-linked-list/1"
+    },
+    "w7d5i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+    },
+    "w8d0i0": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Combined constant-time bit operations; individual catalog exercises do not cover the complete set."
+    },
+    "w8d0i1": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Combined bit-checking and parity exercise with simple masks."
+    },
+    "w8d0i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/power-of-two/"
+    },
+    "w8d0i3": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/number-of-1-bits/"
+    },
+    "w8d0i4": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/swap-the-numbers/1"
+    },
+    "w8d1i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/single-number-ii/"
+    },
+    "w8d1i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/single-number-iii/"
+    },
+    "w8d1i2": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/find-xor-of-numbers-from-l-to-r/1"
+    },
+    "w8d1i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/divide-two-integers/"
+    },
+    "w8d1i4": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/subsets/"
+    },
+    "w8d2i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/counting-bits/"
+    },
+    "w8d2i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/sieve-of-eratosthenes5242/1"
+    },
+    "w8d2i2": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/prime-factorization/1"
+    },
+    "w8d3i0": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/implement-stack-using-array/1"
+    },
+    "w8d3i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/implement-stack-using-linked-list/1"
+    },
+    "w8d3i2": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/implement-queue-using-array/1"
+    },
+    "w8d3i3": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Basic",
+      "url": "https://www.geeksforgeeks.org/problems/implement-queue-using-linked-list/1"
+    },
+    "w8d3i4": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/implement-queue-using-stacks/"
+    },
+    "w8d4i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/valid-parentheses/"
+    },
+    "w8d4i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/min-stack/"
+    },
+    "w8d4i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/infix-to-postfix-1587115620/1"
+    },
+    "w8d4i3": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "Combined expression conversions and evaluation using an explicit stack."
+    },
+    "w8d5i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/next-greater-element-i/"
+    },
+    "w8d5i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/next-greater-element-ii/"
+    },
+    "w8d5i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/immediate-smaller-element1142/1"
+    },
+    "w8d5i3": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/number-of-nges-to-the-right/1"
+    },
+    "w9d0i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/trapping-rain-water/"
+    },
+    "w9d0i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/sum-of-subarray-minimums/"
+    },
+    "w9d0i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/asteroid-collision/"
+    },
+    "w9d1i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/"
+    },
+    "w9d1i1": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/maximal-rectangle/"
+    },
+    "w9d1i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/remove-k-digits/"
+    },
+    "w9d1i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/online-stock-span/"
+    },
+    "w9d2i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/sliding-window-maximum/"
+    },
+    "w9d2i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/lru-cache/"
+    },
+    "w9d2i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/the-celebrity-problem/1"
+    },
+    "w9d3i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/"
+    },
+    "w9d3i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/max-consecutive-ones-iii/"
+    },
+    "w9d3i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/fruit-into-baskets/"
+    },
+    "w9d4i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-repeating-character-replacement/"
+    },
+    "w9d4i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/binary-subarrays-with-sum/"
+    },
+    "w9d4i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/"
+    },
+    "w9d4i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/"
+    },
+    "w9d5i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/longest-k-unique-characters-substring0853/1"
+    },
+    "w9d5i1": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/subarrays-with-k-different-integers/"
+    },
+    "w9d5i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/minimum-window-substring/"
+    },
+    "w10d0i0": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "Full min/max heap implementation, including sift-up/down and removal, exceeds the heap-build-only catalog task."
+    },
+    "w10d0i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/"
+    },
+    "w10d0i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/kth-smallest-element5635/1"
+    },
+    "w10d0i3": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/nearly-sorted-1587115620/1"
+    },
+    "w10d1i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/merge-k-sorted-lists/"
+    },
+    "w10d1i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/convert-an-array-to-reduced-form1101/1"
+    },
+    "w10d1i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/task-scheduler/"
+    },
+    "w10d1i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/hand-of-straights/"
+    },
+    "w10d2i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/"
+    },
+    "w10d2i1": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/find-median-from-data-stream/"
+    },
+    "w10d2i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/top-k-frequent-elements/"
+    },
+    "w10d2i3": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1"
+    },
+    "w10d3i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/assign-cookies/"
+    },
+    "w10d3i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1"
+    },
+    "w10d3i2": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Greedy coin selection for canonical denominations; not the general minimum-coin dynamic programming problem."
+    },
+    "w10d3i3": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/lemonade-change/"
+    },
+    "w10d3i4": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/valid-parenthesis-string/"
+    },
+    "w10d4i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/maximum-meetings-in-one-room/1"
+    },
+    "w10d4i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/jump-game/"
+    },
+    "w10d4i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/jump-game-ii/"
+    },
+    "w10d4i3": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1"
+    },
+    "w10d5i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1"
+    },
+    "w10d5i1": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/candy/"
+    },
+    "w10d5i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/shortest-job-first/1"
+    },
+    "w10d5i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/insert-interval/"
+    },
+    "w12d0i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/binary-tree-preorder-traversal/"
+    },
+    "w12d0i1": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/"
+    },
+    "w12d0i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/binary-tree-postorder-traversal/"
+    },
+    "w12d0i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/"
+    },
+    "w12d1i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/binary-tree-preorder-traversal/"
+    },
+    "w12d1i1": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/"
+    },
+    "w12d1i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/binary-tree-postorder-traversal/"
+    },
+    "w12d1i3": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "Recover three traversal orders in a single iterative pass using stack state."
+    },
+    "w12d2i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/"
+    },
+    "w12d2i1": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/balanced-binary-tree/"
+    },
+    "w12d2i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/diameter-of-binary-tree/"
+    },
+    "w12d2i3": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
+    },
+    "w12d3i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/same-tree/"
+    },
+    "w12d3i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/"
+    },
+    "w12d3i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1"
+    },
+    "w12d4i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/"
+    },
+    "w12d4i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1"
+    },
+    "w12d4i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1"
+    },
+    "w12d4i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/binary-tree-right-side-view/"
+    },
+    "w12d5i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/symmetric-tree/"
+    },
+    "w12d5i1": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "DFS path recovery to a specified node with backtracking."
+    },
+    "w12d5i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-width-of-binary-tree/"
+    },
+    "w13d0i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/"
+    },
+    "w13d0i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/children-sum-parent/1"
+    },
+    "w13d0i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/"
+    },
+    "w13d1i0": {
+      "difficulty": "Hard",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Hard",
+      "url": "https://www.geeksforgeeks.org/problems/burning-tree/1"
+    },
+    "w13d1i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/count-complete-tree-nodes/"
+    },
+    "w13d2i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"
+    },
+    "w13d2i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/"
+    },
+    "w13d3i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
+    },
+    "w13d3i1": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "Morris-specific inorder traversal requires temporary threading and restoring the tree."
+    },
+    "w13d3i2": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "Morris-specific preorder traversal requires temporary threading and visit-order reasoning."
+    },
+    "w13d3i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/"
+    },
+    "w13d4i0": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/search-in-a-binary-search-tree/"
+    },
+    "w13d4i1": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "Combined BST floor/ceil exercise; requires handling missing candidates in both directions."
+    },
+    "w13d4i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/insert-into-a-binary-search-tree/"
+    },
+    "w13d5i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/delete-node-in-a-bst/"
+    },
+    "w13d5i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/"
+    },
+    "w13d5i2": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/kth-largest-element-in-bst/1"
+    },
+    "w14d0i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/validate-binary-search-tree/"
+    },
+    "w14d0i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+    },
+    "w14d1i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/"
+    },
+    "w14d1i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/predecessor-and-successor/1"
+    },
+    "w14d2i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/binary-search-tree-iterator/"
+    },
+    "w14d2i1": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/"
+    },
+    "w14d3i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/recover-binary-search-tree/"
+    },
+    "w14d4i0": {
+      "difficulty": "Hard",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Hard",
+      "url": "https://www.geeksforgeeks.org/problems/largest-bst/1"
+    },
+    "w16d0i0": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Introductory adjacency-list/matrix representation exercise rather than a single judged problem."
+    },
+    "w16d0i1": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1"
+    },
+    "w16d0i2": {
+      "difficulty": "Easy",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Easy",
+      "url": "https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1"
+    },
+    "w16d0i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/number-of-provinces/"
+    },
+    "w16d1i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/number-of-islands/"
+    },
+    "w16d1i1": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/flood-fill/"
+    },
+    "w16d1i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/rotting-oranges/"
+    },
+    "w16d2i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1"
+    },
+    "w16d2i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/01-matrix/"
+    },
+    "w16d2i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/surrounded-regions/"
+    },
+    "w16d2i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/number-of-enclaves/"
+    },
+    "w16d3i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/number-of-distinct-islands/1"
+    },
+    "w16d3i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/is-graph-bipartite/"
+    },
+    "w16d3i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1"
+    },
+    "w16d4i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/topological-sort/1"
+    },
+    "w16d4i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/topological-sort/1"
+    },
+    "w16d4i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/course-schedule/"
+    },
+    "w16d4i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/course-schedule-ii/"
+    },
+    "w16d5i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-eventual-safe-states/"
+    },
+    "w16d5i1": {
+      "difficulty": "Hard",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Hard",
+      "url": "https://www.geeksforgeeks.org/problems/alien-dictionary/1"
+    },
+    "w16d5i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/word-ladder/"
+    },
+    "w17d0i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph-having-unit-distance/1"
+    },
+    "w17d0i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-directed-acyclic-graph/1"
+    },
+    "w17d0i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/word-ladder-ii/"
+    },
+    "w17d1i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1"
+    },
+    "w17d1i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-weighted-undirected-graph/1"
+    },
+    "w17d1i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/shortest-path-in-a-binary-maze-1655453161/1"
+    },
+    "w17d2i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/path-with-minimum-effort/"
+    },
+    "w17d2i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/"
+    },
+    "w17d2i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/"
+    },
+    "w17d3i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1"
+    },
+    "w17d3i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1"
+    },
+    "w17d3i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/minimum-multiplications-to-reach-end/1"
+    },
+    "w17d4i0": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "MST concepts and cut/cycle reasoning; introductory counterpart to the judged MST task."
+    },
+    "w17d4i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1"
+    },
+    "w17d4i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/disjoint-set-union-find/1"
+    },
+    "w17d4i3": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/minimum-spanning-tree-kruskals-algorithm/1"
+    },
+    "w17d5i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/number-of-provinces/"
+    },
+    "w17d5i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/"
+    },
+    "w17d5i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/accounts-merge/"
+    },
+    "w17d5i3": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/making-a-large-island/"
+    },
+    "w17d5i4": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1"
+    },
+    "w17d5i5": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/critical-connections-in-a-network/"
+    },
+    "w18d0i0": {
+      "difficulty": "Easy",
+      "source": "Estimated",
+      "rationale": "Introductory dynamic-programming state and recurrence exercise rather than a judged problem."
+    },
+    "w18d0i1": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/fibonacci-number/"
+    },
+    "w18d0i2": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/climbing-stairs/"
+    },
+    "w18d0i3": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/geek-jump/1"
+    },
+    "w18d0i4": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/minimal-cost/1"
+    },
+    "w18d1i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/house-robber-ii/"
+    },
+    "w18d1i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/geeks-training/1"
+    },
+    "w18d2i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/unique-paths/"
+    },
+    "w18d2i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/unique-paths-ii/"
+    },
+    "w18d2i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/minimum-path-sum/"
+    },
+    "w18d2i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/triangle/"
+    },
+    "w18d2i4": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/minimum-falling-path-sum/"
+    },
+    "w18d3i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/subset-sum-problem-1611555638/1"
+    },
+    "w18d3i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/partition-equal-subset-sum/"
+    },
+    "w18d3i2": {
+      "difficulty": "Hard",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Hard",
+      "url": "https://www.geeksforgeeks.org/problems/minimum-sum-partition3317/1"
+    },
+    "w18d3i3": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/perfect-sum-problem5633/1"
+    },
+    "w18d4i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1"
+    },
+    "w18d4i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/coin-change/"
+    },
+    "w18d4i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/coin-change-ii/"
+    },
+    "w18d5i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1"
+    },
+    "w18d5i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/rod-cutting0840/1"
+    },
+    "w18d5i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/target-sum/"
+    },
+    "w19d0i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-common-subsequence/"
+    },
+    "w19d0i1": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "Reconstruct one longest common subsequence from a DP table; not enumeration of all LCS strings."
+    },
+    "w19d0i2": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/longest-common-substring1452/1"
+    },
+    "w19d0i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-palindromic-subsequence/"
+    },
+    "w19d1i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/"
+    },
+    "w19d1i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/delete-operation-for-two-strings/"
+    },
+    "w19d1i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/shortest-common-supersequence/"
+    },
+    "w19d2i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/distinct-subsequences/"
+    },
+    "w19d2i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/edit-distance/"
+    },
+    "w19d2i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/wildcard-matching/"
+    },
+    "w19d3i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/"
+    },
+    "w19d3i1": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/"
+    },
+    "w19d3i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/"
+    },
+    "w19d3i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/"
+    },
+    "w19d3i4": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee/"
+    },
+    "w19d4i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-increasing-subsequence/"
+    },
+    "w19d4i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/printing-longest-increasing-subsequence/1"
+    },
+    "w19d4i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/largest-divisible-subset/"
+    },
+    "w19d4i3": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-string-chain/"
+    },
+    "w19d4i4": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/number-of-longest-increasing-subsequence/"
+    },
+    "w19d5i0": {
+      "difficulty": "Hard",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Hard",
+      "url": "https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1"
+    },
+    "w19d5i1": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/minimum-cost-to-cut-a-stick/"
+    },
+    "w19d5i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/burst-balloons/"
+    },
+    "w19d5i3": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/palindrome-partitioning-ii/"
+    },
+    "w20d0i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/partition-array-for-maximum-sum/"
+    },
+    "w20d0i1": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/count-square-submatrices-with-all-ones/"
+    },
+    "w20d0i2": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/maximal-rectangle/"
+    },
+    "w20d1i0": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/implement-trie-prefix-tree/"
+    },
+    "w20d1i1": {
+      "difficulty": "Medium",
+      "source": "Estimated",
+      "rationale": "Count-aware trie variant with insert, erase, exact-word and prefix multiplicities."
+    },
+    "w20d2i0": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/find-the-longest-string--170645/1"
+    },
+    "w20d2i1": {
+      "difficulty": "Medium",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Medium",
+      "url": "https://www.geeksforgeeks.org/problems/count-of-distinct-substrings/1"
+    },
+    "w20d2i2": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/"
+    },
+    "w20d3i0": {
+      "difficulty": "Hard",
+      "source": "Estimated",
+      "rationale": "Linear-time Z-function construction requires maintaining and reusing a matching window invariant."
+    },
+    "w20d3i1": {
+      "difficulty": "Hard",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Hard",
+      "url": "https://www.geeksforgeeks.org/problems/search-pattern0205/1"
+    },
+    "w20d4i0": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/shortest-palindrome/"
+    },
+    "w20d4i1": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/longest-happy-prefix/"
+    },
+    "w20d4i2": {
+      "difficulty": "Hard",
+      "source": "GeeksforGeeks",
+      "sourceDifficulty": "Hard",
+      "url": "https://www.geeksforgeeks.org/problems/search-pattern-rabin-karp-algorithm--141631/1"
+    },
+    "nc250-concatenation-of-array": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/concatenation-of-array/"
+    },
+    "nc250-contains-duplicate": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/contains-duplicate/"
+    },
+    "nc250-group-anagrams": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/group-anagrams/"
+    },
+    "nc250-remove-element": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/remove-element/"
+    },
+    "nc250-design-hashset": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/design-hashset/"
+    },
+    "nc250-design-hashmap": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/design-hashmap/"
+    },
+    "nc250-sort-an-array": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/sort-an-array/"
+    },
+    "nc250-encode-and-decode-strings": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/encode-and-decode-strings/"
+    },
+    "nc250-range-sum-query-2d-immutable": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/range-sum-query-2d-immutable/"
+    },
+    "nc250-product-of-array-except-self": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/product-of-array-except-self/"
+    },
+    "nc250-valid-sudoku": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/valid-sudoku/"
+    },
+    "nc250-first-missing-positive": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/first-missing-positive/"
+    },
+    "nc250-reverse-string": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/reverse-string/"
+    },
+    "nc250-valid-palindrome-ii": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/valid-palindrome-ii/"
+    },
+    "nc250-merge-strings-alternately": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/merge-strings-alternately/"
+    },
+    "nc250-two-sum-ii-input-array-is-sorted": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/"
+    },
+    "nc250-container-with-most-water": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/container-with-most-water/"
+    },
+    "nc250-boats-to-save-people": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/boats-to-save-people/"
+    },
+    "nc250-contains-duplicate-ii": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/contains-duplicate-ii/"
+    },
+    "nc250-permutation-in-string": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/permutation-in-string/"
+    },
+    "nc250-minimum-size-subarray-sum": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/minimum-size-subarray-sum/"
+    },
+    "nc250-find-k-closest-elements": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-k-closest-elements/"
+    },
+    "nc250-guess-number-higher-or-lower": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/guess-number-higher-or-lower/"
+    },
+    "nc250-time-based-key-value-store": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/time-based-key-value-store/"
+    },
+    "nc250-find-in-mountain-array": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/find-in-mountain-array/"
+    },
+    "nc250-merge-two-sorted-lists": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/merge-two-sorted-lists/"
+    },
+    "nc250-reorder-list": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/reorder-list/"
+    },
+    "nc250-find-the-duplicate-number": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/find-the-duplicate-number/"
+    },
+    "nc250-reverse-linked-list-ii": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/reverse-linked-list-ii/"
+    },
+    "nc250-design-circular-queue": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/design-circular-queue/"
+    },
+    "nc250-lfu-cache": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/lfu-cache/"
+    },
+    "nc250-baseball-game": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/baseball-game/"
+    },
+    "nc250-implement-stack-using-queues": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/implement-stack-using-queues/"
+    },
+    "nc250-evaluate-reverse-polish-notation": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/"
+    },
+    "nc250-daily-temperatures": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/daily-temperatures/"
+    },
+    "nc250-car-fleet": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/car-fleet/"
+    },
+    "nc250-simplify-path": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/simplify-path/"
+    },
+    "nc250-decode-string": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/decode-string/"
+    },
+    "nc250-maximum-frequency-stack": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/maximum-frequency-stack/"
+    },
+    "nc250-invert-binary-tree": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/invert-binary-tree/"
+    },
+    "nc250-subtree-of-another-tree": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/subtree-of-another-tree/"
+    },
+    "nc250-construct-quad-tree": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/construct-quad-tree/"
+    },
+    "nc250-count-good-nodes-in-binary-tree": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/"
+    },
+    "nc250-house-robber-iii": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/house-robber-iii/"
+    },
+    "nc250-delete-leaves-with-a-given-value": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/delete-leaves-with-a-given-value/"
+    },
+    "nc250-design-add-and-search-words-data-structure": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/"
+    },
+    "nc250-extra-characters-in-a-string": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/extra-characters-in-a-string/"
+    },
+    "nc250-word-search-ii": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/word-search-ii/"
+    },
+    "nc250-sum-of-all-subset-xor-totals": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/sum-of-all-subset-xor-totals/"
+    },
+    "nc250-combinations": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/combinations/"
+    },
+    "nc250-permutations": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/permutations/"
+    },
+    "nc250-permutations-ii": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/permutations-ii/"
+    },
+    "nc250-generate-parentheses": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/generate-parentheses/"
+    },
+    "nc250-matchsticks-to-square": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/matchsticks-to-square/"
+    },
+    "nc250-partition-to-k-equal-sum-subsets": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/partition-to-k-equal-sum-subsets/"
+    },
+    "nc250-n-queens-ii": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/n-queens-ii/"
+    },
+    "nc250-word-break-ii": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/word-break-ii/"
+    },
+    "nc250-last-stone-weight": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/last-stone-weight/"
+    },
+    "nc250-k-closest-points-to-origin": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/k-closest-points-to-origin/"
+    },
+    "nc250-design-twitter": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/design-twitter/"
+    },
+    "nc250-single-threaded-cpu": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/single-threaded-cpu/"
+    },
+    "nc250-reorganize-string": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/reorganize-string/"
+    },
+    "nc250-longest-happy-string": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-happy-string/"
+    },
+    "nc250-car-pooling": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/car-pooling/"
+    },
+    "nc250-ipo": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/ipo/"
+    },
+    "nc250-island-perimeter": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/island-perimeter/"
+    },
+    "nc250-verifying-an-alien-dictionary": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/verifying-an-alien-dictionary/"
+    },
+    "nc250-find-the-town-judge": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/find-the-town-judge/"
+    },
+    "nc250-max-area-of-island": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/max-area-of-island/"
+    },
+    "nc250-clone-graph": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/clone-graph/"
+    },
+    "nc250-walls-and-gates": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/walls-and-gates/"
+    },
+    "nc250-pacific-atlantic-water-flow": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/"
+    },
+    "nc250-open-the-lock": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/open-the-lock/"
+    },
+    "nc250-graph-valid-tree": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/graph-valid-tree/"
+    },
+    "nc250-course-schedule-iv": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/course-schedule-iv/"
+    },
+    "nc250-number-of-connected-components-in-an-undirected-graph": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/"
+    },
+    "nc250-redundant-connection": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/redundant-connection/"
+    },
+    "nc250-evaluate-division": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/evaluate-division/"
+    },
+    "nc250-minimum-height-trees": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/minimum-height-trees/"
+    },
+    "nc250-network-delay-time": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/network-delay-time/"
+    },
+    "nc250-reconstruct-itinerary": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/reconstruct-itinerary/"
+    },
+    "nc250-min-cost-to-connect-all-points": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/"
+    },
+    "nc250-swim-in-rising-water": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/swim-in-rising-water/"
+    },
+    "nc250-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/"
+    },
+    "nc250-build-a-matrix-with-conditions": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/build-a-matrix-with-conditions/"
+    },
+    "nc250-greatest-common-divisor-traversal": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/greatest-common-divisor-traversal/"
+    },
+    "nc250-min-cost-climbing-stairs": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/min-cost-climbing-stairs/"
+    },
+    "nc250-n-th-tribonacci-number": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/n-th-tribonacci-number/"
+    },
+    "nc250-house-robber": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/house-robber/"
+    },
+    "nc250-longest-palindromic-substring": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-palindromic-substring/"
+    },
+    "nc250-palindromic-substrings": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/palindromic-substrings/"
+    },
+    "nc250-decode-ways": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/decode-ways/"
+    },
+    "nc250-word-break": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/word-break/"
+    },
+    "nc250-combination-sum-iv": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/combination-sum-iv/"
+    },
+    "nc250-perfect-squares": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/perfect-squares/"
+    },
+    "nc250-integer-break": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/integer-break/"
+    },
+    "nc250-stone-game-iii": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/stone-game-iii/"
+    },
+    "nc250-last-stone-weight-ii": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/last-stone-weight-ii/"
+    },
+    "nc250-interleaving-string": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/interleaving-string/"
+    },
+    "nc250-stone-game": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/stone-game/"
+    },
+    "nc250-stone-game-ii": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/stone-game-ii/"
+    },
+    "nc250-longest-increasing-path-in-a-matrix": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/"
+    },
+    "nc250-regular-expression-matching": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/regular-expression-matching/"
+    },
+    "nc250-maximum-sum-circular-subarray": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/maximum-sum-circular-subarray/"
+    },
+    "nc250-longest-turbulent-subarray": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/longest-turbulent-subarray/"
+    },
+    "nc250-jump-game-vii": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/jump-game-vii/"
+    },
+    "nc250-gas-station": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/gas-station/"
+    },
+    "nc250-dota2-senate": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/dota2-senate/"
+    },
+    "nc250-merge-triplets-to-form-target-triplet": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/"
+    },
+    "nc250-partition-labels": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/partition-labels/"
+    },
+    "nc250-non-overlapping-intervals": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/non-overlapping-intervals/"
+    },
+    "nc250-meeting-rooms": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/meeting-rooms/"
+    },
+    "nc250-meeting-rooms-ii": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/meeting-rooms-ii/"
+    },
+    "nc250-meeting-rooms-iii": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/meeting-rooms-iii/"
+    },
+    "nc250-minimum-interval-to-include-each-query": {
+      "difficulty": "Hard",
+      "source": "LeetCode",
+      "sourceDifficulty": "Hard",
+      "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/"
+    },
+    "nc250-add-binary": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/add-binary/"
+    },
+    "nc250-reverse-bits": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/reverse-bits/"
+    },
+    "nc250-sum-of-two-integers": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/sum-of-two-integers/"
+    },
+    "nc250-reverse-integer": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/reverse-integer/"
+    },
+    "nc250-bitwise-and-of-numbers-range": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/bitwise-and-of-numbers-range/"
+    },
+    "nc250-minimum-array-end": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/minimum-array-end/"
+    },
+    "nc250-excel-sheet-column-title": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/excel-sheet-column-title/"
+    },
+    "nc250-greatest-common-divisor-of-strings": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/greatest-common-divisor-of-strings/"
+    },
+    "nc250-insert-greatest-common-divisors-in-linked-list": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/"
+    },
+    "nc250-transpose-matrix": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/transpose-matrix/"
+    },
+    "nc250-happy-number": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/happy-number/"
+    },
+    "nc250-plus-one": {
+      "difficulty": "Easy",
+      "source": "LeetCode",
+      "sourceDifficulty": "Easy",
+      "url": "https://leetcode.com/problems/plus-one/"
+    },
+    "nc250-powx-n": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/powx-n/"
+    },
+    "nc250-multiply-strings": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/multiply-strings/"
+    },
+    "nc250-detect-squares": {
+      "difficulty": "Medium",
+      "source": "LeetCode",
+      "sourceDifficulty": "Medium",
+      "url": "https://leetcode.com/problems/detect-squares/"
+    }
+  }
+}

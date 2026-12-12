@@ -1,0 +1,49 @@
+{
+  "name": "loopwise-landing",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "tsc -b && vite build && node scripts/build-company-worker.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -b --pretty false",
+    "test:e2e": "node scripts/verify.mjs",
+    "test:sheet": "node scripts/verify-sheet.mjs",
+    "test:companies": "node scripts/verify-companies.mjs",
+    "import:companies": "node scripts/import-company-mappings.mjs",
+    "test:company-import": "node --test scripts/import-company-mappings.check.mjs",
+    "test:admin": "node scripts/verify-admin.mjs",
+    "test:import": "node --test scripts/import-tracker.check.mjs scripts/merge-neetcode.check.mjs",
+    "import:neetcode": "node scripts/merge-neetcode.mjs",
+    "import:tracker": "node scripts/import-tracker.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "5.3.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "lucide-react": "1.61.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router": "^8.5.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@testing-library/jest-dom": "7.0.1",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.8",
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "jsdom": "26.1.0",
+    "playwright-core": "1.64.1",
+    "typescript": "5.9.3",
+    "vite": "8.3.5",
+    "vitest": "5.0.5"
+  }
+}

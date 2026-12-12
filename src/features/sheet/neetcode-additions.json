@@ -1,0 +1,2082 @@
+[
+  {
+    "id": "nc250-concatenation-of-array",
+    "title": "Concatenation of Array",
+    "sourceText": "Concatenation of Array",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/concatenation-of-array/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-contains-duplicate",
+    "title": "Contains Duplicate",
+    "sourceText": "Contains Duplicate",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/contains-duplicate/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-group-anagrams",
+    "title": "Group Anagrams",
+    "sourceText": "Group Anagrams",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/group-anagrams/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-remove-element",
+    "title": "Remove Element",
+    "sourceText": "Remove Element",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/remove-element/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-design-hashset",
+    "title": "Design HashSet",
+    "sourceText": "Design HashSet",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/design-hashset/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-design-hashmap",
+    "title": "Design HashMap",
+    "sourceText": "Design HashMap",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/design-hashmap/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-sort-an-array",
+    "title": "Sort an Array",
+    "sourceText": "Sort an Array",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/sort-an-array/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-encode-and-decode-strings",
+    "title": "Encode and Decode Strings",
+    "sourceText": "Encode and Decode Strings",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/encode-and-decode-strings/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-range-sum-query-2d-immutable",
+    "title": "Range Sum Query 2D Immutable",
+    "sourceText": "Range Sum Query 2D Immutable",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/range-sum-query-2d-immutable/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-product-of-array-except-self",
+    "title": "Product of Array Except Self",
+    "sourceText": "Product of Array Except Self",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/product-of-array-except-self/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-valid-sudoku",
+    "title": "Valid Sudoku",
+    "sourceText": "Valid Sudoku",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/valid-sudoku/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-first-missing-positive",
+    "title": "First Missing Positive",
+    "sourceText": "First Missing Positive",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/first-missing-positive/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Arrays & Hashing",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-reverse-string",
+    "title": "Reverse String",
+    "sourceText": "Reverse String",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/reverse-string/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Two Pointers",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-valid-palindrome-ii",
+    "title": "Valid Palindrome II",
+    "sourceText": "Valid Palindrome II",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/valid-palindrome-ii/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Two Pointers",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-merge-strings-alternately",
+    "title": "Merge Strings Alternately",
+    "sourceText": "Merge Strings Alternately",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/merge-strings-alternately/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Two Pointers",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-two-sum-ii-input-array-is-sorted",
+    "title": "Two Sum II Input Array Is Sorted",
+    "sourceText": "Two Sum II Input Array Is Sorted",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Two Pointers",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-container-with-most-water",
+    "title": "Container With Most Water",
+    "sourceText": "Container With Most Water",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/container-with-most-water/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Two Pointers",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-boats-to-save-people",
+    "title": "Boats to Save People",
+    "sourceText": "Boats to Save People",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/boats-to-save-people/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Two Pointers",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-contains-duplicate-ii",
+    "title": "Contains Duplicate II",
+    "sourceText": "Contains Duplicate II",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Sliding Window",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-permutation-in-string",
+    "title": "Permutation In String",
+    "sourceText": "Permutation In String",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/permutation-in-string/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Sliding Window",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-minimum-size-subarray-sum",
+    "title": "Minimum Size Subarray Sum",
+    "sourceText": "Minimum Size Subarray Sum",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Sliding Window",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-find-k-closest-elements",
+    "title": "Find K Closest Elements",
+    "sourceText": "Find K Closest Elements",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/find-k-closest-elements/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Sliding Window",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-guess-number-higher-or-lower",
+    "title": "Guess Number Higher Or Lower",
+    "sourceText": "Guess Number Higher Or Lower",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/guess-number-higher-or-lower/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Binary Search",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-time-based-key-value-store",
+    "title": "Time Based Key Value Store",
+    "sourceText": "Time Based Key Value Store",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/time-based-key-value-store/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Binary Search",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-find-in-mountain-array",
+    "title": "Find in Mountain Array",
+    "sourceText": "Find in Mountain Array",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/find-in-mountain-array/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Binary Search",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-merge-two-sorted-lists",
+    "title": "Merge Two Sorted Lists",
+    "sourceText": "Merge Two Sorted Lists",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Linked List",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-reorder-list",
+    "title": "Reorder List",
+    "sourceText": "Reorder List",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/reorder-list/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Linked List",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-find-the-duplicate-number",
+    "title": "Find The Duplicate Number",
+    "sourceText": "Find The Duplicate Number",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Linked List",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-reverse-linked-list-ii",
+    "title": "Reverse Linked List II",
+    "sourceText": "Reverse Linked List II",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/reverse-linked-list-ii/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Linked List",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-design-circular-queue",
+    "title": "Design Circular Queue",
+    "sourceText": "Design Circular Queue",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/design-circular-queue/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Linked List",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-lfu-cache",
+    "title": "LFU Cache",
+    "sourceText": "LFU Cache",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/lfu-cache/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Linked List",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-baseball-game",
+    "title": "Baseball Game",
+    "sourceText": "Baseball Game",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/baseball-game/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Stack",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-implement-stack-using-queues",
+    "title": "Implement Stack Using Queues",
+    "sourceText": "Implement Stack Using Queues",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/implement-stack-using-queues/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Stack",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-evaluate-reverse-polish-notation",
+    "title": "Evaluate Reverse Polish Notation",
+    "sourceText": "Evaluate Reverse Polish Notation",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Stack",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-daily-temperatures",
+    "title": "Daily Temperatures",
+    "sourceText": "Daily Temperatures",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/daily-temperatures/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Stack",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-car-fleet",
+    "title": "Car Fleet",
+    "sourceText": "Car Fleet",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/car-fleet/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Stack",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-simplify-path",
+    "title": "Simplify Path",
+    "sourceText": "Simplify Path",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/simplify-path/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Stack",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-decode-string",
+    "title": "Decode String",
+    "sourceText": "Decode String",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/decode-string/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Stack",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-maximum-frequency-stack",
+    "title": "Maximum Frequency Stack",
+    "sourceText": "Maximum Frequency Stack",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/maximum-frequency-stack/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Stack",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-invert-binary-tree",
+    "title": "Invert Binary Tree",
+    "sourceText": "Invert Binary Tree",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/invert-binary-tree/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Trees",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-subtree-of-another-tree",
+    "title": "Subtree of Another Tree",
+    "sourceText": "Subtree of Another Tree",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Trees",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-construct-quad-tree",
+    "title": "Construct Quad Tree",
+    "sourceText": "Construct Quad Tree",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/construct-quad-tree/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Trees",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-count-good-nodes-in-binary-tree",
+    "title": "Count Good Nodes In Binary Tree",
+    "sourceText": "Count Good Nodes In Binary Tree",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Trees",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-house-robber-iii",
+    "title": "House Robber III",
+    "sourceText": "House Robber III",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/house-robber-iii/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Trees",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-delete-leaves-with-a-given-value",
+    "title": "Delete Leaves With a Given Value",
+    "sourceText": "Delete Leaves With a Given Value",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/delete-leaves-with-a-given-value/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Trees",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-design-add-and-search-words-data-structure",
+    "title": "Design Add And Search Words Data Structure",
+    "sourceText": "Design Add And Search Words Data Structure",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Tries",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-extra-characters-in-a-string",
+    "title": "Extra Characters in a String",
+    "sourceText": "Extra Characters in a String",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/extra-characters-in-a-string/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Tries",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-word-search-ii",
+    "title": "Word Search II",
+    "sourceText": "Word Search II",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/word-search-ii/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Tries",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-sum-of-all-subset-xor-totals",
+    "title": "Sum of All Subsets XOR Total",
+    "sourceText": "Sum of All Subsets XOR Total",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/sum-of-all-subset-xor-totals/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Backtracking",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-combinations",
+    "title": "Combinations",
+    "sourceText": "Combinations",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/combinations/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Backtracking",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-permutations",
+    "title": "Permutations",
+    "sourceText": "Permutations",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/permutations/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Backtracking",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-permutations-ii",
+    "title": "Permutations II",
+    "sourceText": "Permutations II",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/permutations-ii/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Backtracking",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-generate-parentheses",
+    "title": "Generate Parentheses",
+    "sourceText": "Generate Parentheses",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/generate-parentheses/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Backtracking",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-matchsticks-to-square",
+    "title": "Matchsticks to Square",
+    "sourceText": "Matchsticks to Square",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/matchsticks-to-square/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Backtracking",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-partition-to-k-equal-sum-subsets",
+    "title": "Partition to K Equal Sum Subsets",
+    "sourceText": "Partition to K Equal Sum Subsets",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/partition-to-k-equal-sum-subsets/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Backtracking",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-n-queens-ii",
+    "title": "N Queens II",
+    "sourceText": "N Queens II",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/n-queens-ii/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Backtracking",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-word-break-ii",
+    "title": "Word Break II",
+    "sourceText": "Word Break II",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/word-break-ii/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Backtracking",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-last-stone-weight",
+    "title": "Last Stone Weight",
+    "sourceText": "Last Stone Weight",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/last-stone-weight/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Heap / Priority Queue",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-k-closest-points-to-origin",
+    "title": "K Closest Points to Origin",
+    "sourceText": "K Closest Points to Origin",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Heap / Priority Queue",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-design-twitter",
+    "title": "Design Twitter",
+    "sourceText": "Design Twitter",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/design-twitter/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Heap / Priority Queue",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-single-threaded-cpu",
+    "title": "Single Threaded CPU",
+    "sourceText": "Single Threaded CPU",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/single-threaded-cpu/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Heap / Priority Queue",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-reorganize-string",
+    "title": "Reorganize String",
+    "sourceText": "Reorganize String",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/reorganize-string/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Heap / Priority Queue",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-longest-happy-string",
+    "title": "Longest Happy String",
+    "sourceText": "Longest Happy String",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/longest-happy-string/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Heap / Priority Queue",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-car-pooling",
+    "title": "Car Pooling",
+    "sourceText": "Car Pooling",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/car-pooling/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Heap / Priority Queue",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-ipo",
+    "title": "IPO",
+    "sourceText": "IPO",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/ipo/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Heap / Priority Queue",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-island-perimeter",
+    "title": "Island Perimeter",
+    "sourceText": "Island Perimeter",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/island-perimeter/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-verifying-an-alien-dictionary",
+    "title": "Verifying An Alien Dictionary",
+    "sourceText": "Verifying An Alien Dictionary",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/verifying-an-alien-dictionary/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-find-the-town-judge",
+    "title": "Find the Town Judge",
+    "sourceText": "Find the Town Judge",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/find-the-town-judge/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-max-area-of-island",
+    "title": "Max Area of Island",
+    "sourceText": "Max Area of Island",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/max-area-of-island/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-clone-graph",
+    "title": "Clone Graph",
+    "sourceText": "Clone Graph",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/clone-graph/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-walls-and-gates",
+    "title": "Walls And Gates",
+    "sourceText": "Walls And Gates",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/walls-and-gates/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-pacific-atlantic-water-flow",
+    "title": "Pacific Atlantic Water Flow",
+    "sourceText": "Pacific Atlantic Water Flow",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-open-the-lock",
+    "title": "Open The Lock",
+    "sourceText": "Open The Lock",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/open-the-lock/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-graph-valid-tree",
+    "title": "Graph Valid Tree",
+    "sourceText": "Graph Valid Tree",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/graph-valid-tree/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-course-schedule-iv",
+    "title": "Course Schedule IV",
+    "sourceText": "Course Schedule IV",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/course-schedule-iv/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-number-of-connected-components-in-an-undirected-graph",
+    "title": "Number of Connected Components In An Undirected Graph",
+    "sourceText": "Number of Connected Components In An Undirected Graph",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-redundant-connection",
+    "title": "Redundant Connection",
+    "sourceText": "Redundant Connection",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/redundant-connection/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-evaluate-division",
+    "title": "Evaluate Division",
+    "sourceText": "Evaluate Division",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/evaluate-division/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-minimum-height-trees",
+    "title": "Minimum Height Trees",
+    "sourceText": "Minimum Height Trees",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/minimum-height-trees/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-network-delay-time",
+    "title": "Network Delay Time",
+    "sourceText": "Network Delay Time",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/network-delay-time/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Advanced Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-reconstruct-itinerary",
+    "title": "Reconstruct Itinerary",
+    "sourceText": "Reconstruct Itinerary",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/reconstruct-itinerary/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Advanced Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-min-cost-to-connect-all-points",
+    "title": "Min Cost to Connect All Points",
+    "sourceText": "Min Cost to Connect All Points",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Advanced Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-swim-in-rising-water",
+    "title": "Swim In Rising Water",
+    "sourceText": "Swim In Rising Water",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/swim-in-rising-water/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Advanced Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree",
+    "title": "Find Critical and Pseudo Critical Edges in Minimum Spanning Tree",
+    "sourceText": "Find Critical and Pseudo Critical Edges in Minimum Spanning Tree",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Advanced Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-build-a-matrix-with-conditions",
+    "title": "Build a Matrix With Conditions",
+    "sourceText": "Build a Matrix With Conditions",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/build-a-matrix-with-conditions/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Advanced Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-greatest-common-divisor-traversal",
+    "title": "Greatest Common Divisor Traversal",
+    "sourceText": "Greatest Common Divisor Traversal",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/greatest-common-divisor-traversal/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Advanced Graphs",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-min-cost-climbing-stairs",
+    "title": "Min Cost Climbing Stairs",
+    "sourceText": "Min Cost Climbing Stairs",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-n-th-tribonacci-number",
+    "title": "N-th Tribonacci Number",
+    "sourceText": "N-th Tribonacci Number",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/n-th-tribonacci-number/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-house-robber",
+    "title": "House Robber",
+    "sourceText": "House Robber",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/house-robber/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-longest-palindromic-substring",
+    "title": "Longest Palindromic Substring",
+    "sourceText": "Longest Palindromic Substring",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-palindromic-substrings",
+    "title": "Palindromic Substrings",
+    "sourceText": "Palindromic Substrings",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/palindromic-substrings/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-decode-ways",
+    "title": "Decode Ways",
+    "sourceText": "Decode Ways",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/decode-ways/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-word-break",
+    "title": "Word Break",
+    "sourceText": "Word Break",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/word-break/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-combination-sum-iv",
+    "title": "Combination Sum IV",
+    "sourceText": "Combination Sum IV",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/combination-sum-iv/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-perfect-squares",
+    "title": "Perfect Squares",
+    "sourceText": "Perfect Squares",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/perfect-squares/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-integer-break",
+    "title": "Integer Break",
+    "sourceText": "Integer Break",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/integer-break/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-stone-game-iii",
+    "title": "Stone Game III",
+    "sourceText": "Stone Game III",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/stone-game-iii/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "1-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-last-stone-weight-ii",
+    "title": "Last Stone Weight II",
+    "sourceText": "Last Stone Weight II",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/last-stone-weight-ii/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "2-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-interleaving-string",
+    "title": "Interleaving String",
+    "sourceText": "Interleaving String",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/interleaving-string/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "2-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-stone-game",
+    "title": "Stone Game",
+    "sourceText": "Stone Game",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/stone-game/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "2-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-stone-game-ii",
+    "title": "Stone Game II",
+    "sourceText": "Stone Game II",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/stone-game-ii/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "2-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-longest-increasing-path-in-a-matrix",
+    "title": "Longest Increasing Path In a Matrix",
+    "sourceText": "Longest Increasing Path In a Matrix",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "2-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-regular-expression-matching",
+    "title": "Regular Expression Matching",
+    "sourceText": "Regular Expression Matching",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/regular-expression-matching/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "2-D Dynamic Programming",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-maximum-sum-circular-subarray",
+    "title": "Maximum Sum Circular Subarray",
+    "sourceText": "Maximum Sum Circular Subarray",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Greedy",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-longest-turbulent-subarray",
+    "title": "Longest Turbulent Subarray",
+    "sourceText": "Longest Turbulent Subarray",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/longest-turbulent-subarray/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Greedy",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-jump-game-vii",
+    "title": "Jump Game VII",
+    "sourceText": "Jump Game VII",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/jump-game-vii/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Greedy",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-gas-station",
+    "title": "Gas Station",
+    "sourceText": "Gas Station",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/gas-station/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Greedy",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-dota2-senate",
+    "title": "Dota2 Senate",
+    "sourceText": "Dota2 Senate",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/dota2-senate/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Greedy",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-merge-triplets-to-form-target-triplet",
+    "title": "Merge Triplets to Form Target Triplet",
+    "sourceText": "Merge Triplets to Form Target Triplet",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Greedy",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-partition-labels",
+    "title": "Partition Labels",
+    "sourceText": "Partition Labels",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/partition-labels/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Greedy",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-non-overlapping-intervals",
+    "title": "Non Overlapping Intervals",
+    "sourceText": "Non Overlapping Intervals",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Intervals",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-meeting-rooms",
+    "title": "Meeting Rooms",
+    "sourceText": "Meeting Rooms",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/meeting-rooms/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Intervals",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-meeting-rooms-ii",
+    "title": "Meeting Rooms II",
+    "sourceText": "Meeting Rooms II",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/meeting-rooms-ii/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Intervals",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-meeting-rooms-iii",
+    "title": "Meeting Rooms III",
+    "sourceText": "Meeting Rooms III",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/meeting-rooms-iii/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Intervals",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-minimum-interval-to-include-each-query",
+    "title": "Minimum Interval to Include Each Query",
+    "sourceText": "Minimum Interval to Include Each Query",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+      "kind": "source"
+    },
+    "difficulty": "Hard",
+    "referenceCategory": "Intervals",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-add-binary",
+    "title": "Add Binary",
+    "sourceText": "Add Binary",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/add-binary/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Bit Manipulation",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-reverse-bits",
+    "title": "Reverse Bits",
+    "sourceText": "Reverse Bits",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/reverse-bits/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Bit Manipulation",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-sum-of-two-integers",
+    "title": "Sum of Two Integers",
+    "sourceText": "Sum of Two Integers",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/sum-of-two-integers/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Bit Manipulation",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-reverse-integer",
+    "title": "Reverse Integer",
+    "sourceText": "Reverse Integer",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/reverse-integer/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Bit Manipulation",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-bitwise-and-of-numbers-range",
+    "title": "Bitwise AND of Numbers Range",
+    "sourceText": "Bitwise AND of Numbers Range",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/bitwise-and-of-numbers-range/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Bit Manipulation",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-minimum-array-end",
+    "title": "Minimum Array End",
+    "sourceText": "Minimum Array End",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/minimum-array-end/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Bit Manipulation",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-excel-sheet-column-title",
+    "title": "Excel Sheet Column Title",
+    "sourceText": "Excel Sheet Column Title",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/excel-sheet-column-title/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Math & Geometry",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-greatest-common-divisor-of-strings",
+    "title": "Greatest Common Divisor of Strings",
+    "sourceText": "Greatest Common Divisor of Strings",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/greatest-common-divisor-of-strings/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Math & Geometry",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-insert-greatest-common-divisors-in-linked-list",
+    "title": "Insert Greatest Common Divisors in Linked List",
+    "sourceText": "Insert Greatest Common Divisors in Linked List",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Math & Geometry",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-transpose-matrix",
+    "title": "Transpose Matrix",
+    "sourceText": "Transpose Matrix",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/transpose-matrix/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Math & Geometry",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-happy-number",
+    "title": "Happy Number",
+    "sourceText": "Happy Number",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/happy-number/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Math & Geometry",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-plus-one",
+    "title": "Plus One",
+    "sourceText": "Plus One",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/plus-one/",
+      "kind": "source"
+    },
+    "difficulty": "Easy",
+    "referenceCategory": "Math & Geometry",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-powx-n",
+    "title": "Pow(x, n)",
+    "sourceText": "Pow(x, n)",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/powx-n/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Math & Geometry",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-multiply-strings",
+    "title": "Multiply Strings",
+    "sourceText": "Multiply Strings",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/multiply-strings/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Math & Geometry",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  },
+  {
+    "id": "nc250-detect-squares",
+    "title": "Detect Squares",
+    "sourceText": "Detect Squares",
+    "importance": 0,
+    "kind": "practice",
+    "provider": "lc",
+    "link": {
+      "url": "https://leetcode.com/problems/detect-squares/",
+      "kind": "source"
+    },
+    "difficulty": "Medium",
+    "referenceCategory": "Math & Geometry",
+    "sourceList": "NeetCode 250",
+    "sourceUrl": "https://neetcode.io/practice/practice/neetcode250"
+  }
+]
