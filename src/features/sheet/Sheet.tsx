@@ -1,3 +1,4 @@
+import AccountMenu from '../companies/AccountMenu'
 import { account, useSyncStatus } from './studyStorage'
 import { useEffect, useMemo, useState } from 'react'
 import { ArrowRight, ArrowUpRight, Bookmark, BookmarkCheck, ChevronDown, ChevronRight, Info, Moon, RotateCcw, Search, Sun } from 'lucide-react'
@@ -181,11 +182,12 @@ export default function Sheet() {
   <a className="skip-link" href="#sheet-main">Skip to sheet</a>
   <header className="sheet-header">
    <a href="/" aria-label="PlacementSheet landing page"><Brand /></a>
-   <nav aria-label="Learning navigation"><a href="/">Overview</a><a href="/sheet" aria-current="page">DSA collection</a><a href="/companies" className="sheet-company-nav">Companies <ArrowUpRight size={14}/></a></nav>
+   <nav aria-label="Learning navigation"><a href="/dashboard">Dashboard</a><a href="/sheet" aria-current="page">DSA collection</a><a href="/companies" className="sheet-company-nav">Companies <ArrowUpRight size={14}/></a></nav>
    <button className="sheet-theme" type="button" aria-label="Dark mode" aria-pressed={dark} onClick={() => {
     setDark(!dark)
     savePreference(themeKey, dark ? 'light' : 'dark')
    }}>{dark ? <Sun size={17} aria-hidden="true" /> : <Moon size={17} aria-hidden="true" />}</button>
+   <AccountMenu login="/signin?from=sheet"/>
   </header>
   <main id="sheet-main" className="sheet-main">
    <div className="sheet-overview">
@@ -193,7 +195,6 @@ export default function Sheet() {
     <h1>A–Z DSA sheet</h1>
     <p>One focused collection. From fundamentals to interview-ready patterns.</p>
     <p className="sheet-intro-meta">{practiceItems.length} questions · {sections.length} topics · Free</p>
-    <a href="/dashboard" style={{marginRight:18,color:"inherit",fontWeight:600}}>Dashboard</a>
     <button className="sheet-continue" onClick={continuePractice}>{resumeId ? 'Continue practice' : 'Start practice'} <ArrowRight size={16} aria-hidden="true" /></button>
    </div>
 
