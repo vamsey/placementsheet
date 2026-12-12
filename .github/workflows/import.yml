@@ -1,0 +1,21 @@
+name: Import verified source snapshot
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    if: github.event.before == '1796ffc6a2d70beee2fafc69ed689542f8ff6999'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo '87f8809e7399bc638aa50e95322f8a2f3149d6b6a7e20f9bf05549e0a8115808  placementsheet-source.zip' | sha256sum -c -
+          unzip -n placementsheet-source.zip
+          git rm placementsheet-source.zip
+          git add .gitignore data index.html package*.json public scripts server src supabase tsconfig.json vite.config.ts
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Expand verified PlacementSheet source tree'
+          git push origin HEAD:main
+          
