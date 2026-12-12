@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
 import { generalQuestionCatalog } from './companies/companyCatalog'
-import { signOut } from './companies/emailAuth'
-import { account, importGuestProgress, useSyncStatus } from './sheet/studyStorage'
+import { studentName } from './companies/AccountMenu'
+import { currentStudent, account, importGuestProgress, useSyncStatus } from './sheet/studyStorage'
 import { latestAttempt, readStudyState, recordAttempt, writeAttempt, writeBookmark } from './sheet/studyState'
 import { localDateKey } from './sheet/completionDates'
 import { useCompletionProgress } from './sheet/useCompletionProgress'
@@ -57,7 +57,7 @@ function Progress() {
  }
  return <main className="student">
   <div className="bill"><div><small>{account?'MY ACCOUNT':'GUEST'} · {status}</small><h1>Study dashboard</h1></div>
-  {account?<button onClick={()=>void signOut()}>Sign out</button>:<Link to="/signin">Sign in to sync →</Link>}</div>
+  {currentStudent&&<strong style={{overflowWrap:'anywhere',maxWidth:'100%'}}>{studentName(currentStudent)}</strong>}</div>
   {account && <details><summary>Bring over guest work from this browser</summary><p>Only import if this is your own device. This copies missing checkmarks, attempts and bookmarks to your account, including notes.</p><button disabled={status!=='Synced'} onClick={()=>setImported(importGuestProgress())}>Import guest work</button>{imported!==undefined&&<p role="status">{imported} entries copied</p>}</details>}
   <div className="student-grid"><div>
    <section><div className="bill"><strong>DSA sheet</strong><span>{count} / {questions.length} completed</span></div>
