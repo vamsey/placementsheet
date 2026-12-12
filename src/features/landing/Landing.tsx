@@ -1,3 +1,4 @@
+import AccountMenu from '../companies/AccountMenu'
 import { useState } from 'react'
 import { ArrowRight, ArrowUpRight, Building2, Check, ChevronDown, Filter, Layers3, RotateCcw, Target } from 'lucide-react'
 import { Link } from 'react-router'
@@ -111,6 +112,7 @@ export default function Landing() {
     <Link to="/dashboard">Dashboard</Link>
    </nav>
    <Link className="ps-button ps-button-outline" to="/sheet">Open free sheet <ArrowUpRight size={16} /></Link>
+   <AccountMenu/>
   </header>
 
   <main id="placement-main" className="ps-wrap" tabIndex={-1}>
