@@ -1,3 +1,4 @@
+import Checkout from './Checkout'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
 import { generalQuestionCatalog } from './companies/companyCatalog'
@@ -23,8 +24,7 @@ export default function Dashboard({checkout=false}:{checkout?:boolean}) {
   <div className="bill"><span>Launch discount</span><span>−₹150</span></div>
   <div className="bill"><strong>Total for one month</strong><strong>₹49</strong></div>
   <p>One payment. No auto-renewal.</p>
-  <button disabled>Pay ₹49 · Coming soon</button>
-  <p>Checkout is unavailable. No payment will be taken.</p>
+  <Checkout/>
   <Link to="/sheet">Continue with the free sheet →</Link></section></main>
  return <Progress/>
 }
