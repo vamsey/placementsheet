@@ -21,23 +21,72 @@
  min-height: 100vh;
 }
 .sheet-app[data-theme=dark] {
- --ground: #101119;
- --surface: #191b26;
- --raised: #222533;
- --ink: #f3f4f8;
- --muted: #adb4c4;
- --accent: #aaa5ff;
- --accent-fill: #4f46e5;
- --accent-soft: #29264b;
- --rule: #343748;
- --track: #393d50;
- --hero: #1d1b32;
- --easy: #a6edb5; --easy-bg: #19392a;
- --medium: #ffda8c; --medium-bg: #42341e;
- --hard: #ffc0c0; --hard-bg: #482832;
- --shadow: 0 12px 32px #08091070;
+ --ground: #101112;
+ --surface: #1a1b1d;
+ --raised: #252729;
+ --ink: #f1f2f3;
+ --muted: #afb3b8;
+ --accent: #ffb663;
+ --accent-fill: #ffab50;
+ --on-accent: #201608;
+ --accent-soft: #352b1e;
+ --rule: #343638;
+ --track: #3e4144;
+ --hero: #191a1b;
+ --easy: #6edba1; --easy-bg: #173327;
+ --medium: #ffd166; --medium-bg: #393019;
+ --hard: #ff9191; --hard-bg: #402326;
+ --shadow: 0 12px 32px #0005;
  color-scheme: dark;
 }
+
+/* Keep large surfaces neutral. Reserve amber for actions and progress. */
+.sheet-app[data-theme=dark] .sheet-overview { box-shadow:inset 0 0 0 1px var(--rule); }
+.sheet-app[data-theme=dark] .sheet-progress { background:var(--raised); }
+.sheet-app[data-theme=dark] .sheet-notebook { background:var(--surface); border-color:var(--rule); }
+.sheet-app[data-theme=dark] .sheet-notebook :is(li,input) { border-color:var(--rule); }
+.sheet-app[data-theme=dark] .sheet-practice-cell .gfg img { filter:brightness(1.65); }
+.sheet-app[data-theme=dark] .sheet-practice-cell .lc img { filter:invert(1) hue-rotate(180deg); }
+.sheet-app[data-theme=dark] :is(.sheet-storage-note,.sheet-streak,.sheet-calendar-details summary) { color:var(--muted); }
+.sheet-app[data-theme=dark] :is(.company-directory > summary > svg:first-child,.sheet-calendar h2 svg) { color:var(--ink); }
+.sheet-app[data-theme=dark] .company-browse { color:var(--ink); background:var(--raised); }
+.sheet-app[data-theme=dark] .company-browse:hover { color:var(--accent); }
+.sheet-app[data-theme=dark] .sheet-continue:hover { background:#ffc179; }
+.sheet-app[data-theme=dark] .sheet-completion input + span { border-color:#82888d; }
+.sheet-app[data-theme=dark] .sheet-completion input:checked + span { background:#21744c; border-color:var(--easy); }
+.sheet-app[data-theme=dark] .sheet-heatmap span { background:#303335; }
+.sheet-app[data-theme=dark] .sheet-heatmap span[data-level="1"] { background:#216446; }
+.sheet-app[data-theme=dark] .sheet-heatmap span[data-level="2"] { background:#32a26e; }
+.sheet-app[data-theme=dark] .sheet-heatmap span[data-level="3"] { background:#75e3a5; }
+.sheet-app[data-theme=dark] .sheet-calendar-grid button.has-practice { background:var(--easy-bg); color:var(--easy); }
+.sheet-app[data-theme=dark] :is(.sheet-continue,.skip-link,.ps-account .ps-login,.ps-account .ps-avatar,.company-offer .company-claim,.auth-form .email-access .company-claim,.student .student-tabs button[aria-pressed=true],.student.pay button) {
+ background:var(--accent-fill);
+ color:var(--on-accent);
+}
+.sheet-app[data-theme=dark] .ps-profile { background:var(--surface); box-shadow:var(--shadow); }
+.sheet-app[data-theme=dark] .ps-profile :is(a,button):hover { background:var(--raised); }
+.sheet-app[data-theme=dark] .modal::backdrop { background:#000a; }
+.sheet-app[data-theme=dark] .auth-art { background:var(--ground); color:var(--ink); }
+.sheet-app[data-theme=dark] .auth-deck { background:var(--surface); border-color:var(--rule); box-shadow:none; }
+.sheet-app[data-theme=dark] .auth-deck > svg { color:var(--accent); }
+.sheet-app[data-theme=dark] .auth-deck::before,
+.sheet-app[data-theme=dark] .auth-deck::after,
+.sheet-app[data-theme=dark] .auth-deck > div { border-color:var(--rule); }
+.sheet-app[data-theme=dark] .company-pages-app {
+ color-scheme:dark;
+ --company-ground:var(--ground);
+ --company-ink:var(--ink);
+ --company-muted:var(--muted);
+ --company-accent:var(--accent);
+ --company-rule:var(--rule);
+}
+.sheet-app[data-theme=dark] :is(.company-card,.company-detail-hero,.company-data-note,.company-progress-card,.company-empty,.company-not-found,.company-offer,.company-filters .company-catalog-search,.company-filters select,.company-filters button,.company-empty button) {
+ background:var(--surface);
+ border-color:var(--rule);
+}
+.sheet-app[data-theme=dark] :is(.company-free-badge,.company-difficulty.easy,.company-question-list > li.is-complete) { background:var(--easy-bg); color:var(--easy); }
+.sheet-app[data-theme=dark] .company-difficulty.medium { background:var(--medium-bg); color:var(--medium); }
+.sheet-app[data-theme=dark] .company-difficulty.hard { background:var(--hard-bg); color:var(--hard); }
 .sheet-app :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .sheet-app .skip-link { background: var(--accent-fill); color: white; }
 .sheet-header, .sheet-main { width: min(1504px, calc(100% - 64px)); margin-inline: auto; }
