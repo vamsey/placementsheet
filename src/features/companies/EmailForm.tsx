@@ -109,7 +109,7 @@ export default function EmailForm({ path, onSuccess }: {path:string; onSuccess:(
    {mode !== 'forgot' && <label>Password<input name="password" type="password" minLength={mode === 'signup' ? 8 : undefined} autoComplete={mode === 'signup' ? 'new-password' : 'current-password'} required /></label>}
    <button className="company-claim" disabled={busy}>{mode === 'signup' ? 'Create account' : mode === 'forgot' ? 'Send reset link' : 'Sign in'}</button>
    {mode === 'signin' && <button type="button" disabled={busy} onClick={()=>switchMode('forgot')}>Forgot password?</button>}
-   <button type="button" disabled={busy} onClick={()=>switchMode(mode === 'signin' ? 'signup' : 'signin')}>{mode === 'signin' ? 'Create an account' : 'Back to sign in'}</button>
+   {(path!=='/admin'||mode!=='signin')&&<button type="button" disabled={busy} onClick={()=>switchMode(mode === 'signin' ? 'signup' : 'signin')}>{mode === 'signin' ? 'Create an account' : 'Back to sign in'}</button>}
    {message && <p role="status">{message}</p>}
   </form></div>
 }

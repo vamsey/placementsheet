@@ -1,3 +1,4 @@
+import { publicCounts } from '../admin/questions'
 import AccountMenu from './AccountMenu'
 import EmailForm from './EmailForm'
 import {currentStudent} from '../sheet/studyStorage'
@@ -45,7 +46,7 @@ export function SignIn() {
   <aside className="auth-art" aria-hidden="true">
    <div className="auth-deck">
     <Sparkles size={32}/><h2>Company practice</h2>
-    {featured.map(entry => <div key={entry.id}><CompanyMark id={entry.id} className="company-card-mark"/><strong>{entry.name}</strong><span>{counts[entry.id]} questions</span></div>)}
+    {featured.map(entry => <div key={entry.id}><CompanyMark id={entry.id} className="company-card-mark"/><strong>{entry.name}</strong><span>{publicCounts[entry.id]??counts[entry.id]} questions</span></div>)}
    </div>
   </aside>
   <section className="auth-form">

@@ -1,10 +1,10 @@
 import { companyRegistry } from '../../data/companyRegistry'
 import type { Company, CompanyCatalogEntry, CompanyQuestionTag, PlatformLink, Question } from '../../domain/types'
-import { buildCurriculum } from '../admin/questions'
+import { buildCurriculum,publicQuestions,publicCounts } from '../admin/questions'
 import counts from '../../data/companyCounts.json'
 import { difficultyOf } from '../sheet/difficulty'
 
-const sections = buildCurriculum([])
+const sections = buildCurriculum(publicQuestions())
 
 export const generalQuestionCatalog: Question[] = sections.flatMap(section => section.groups.flatMap(group => group.items.map(item => {
  const platformLinks: PlatformLink[] = [
@@ -45,7 +45,7 @@ export function buildCompanyCatalog(questions: Question[], companyRows: Company[
 
 export const companyCatalog = companyRegistry.map(company => ({
  ...company, slug: company.id, description: 'Practice the full ' + company.name + ' question catalog.',
- questionCount: counts[company.id], questionRefs: [], questions: [],
+ questionCount: publicCounts[company.id]??counts[company.id], questionRefs: [], questions: [],
 }))
 export function getCompanyBySlug(catalog: CompanyCatalogEntry[], slug: string | undefined): CompanyCatalogEntry | undefined {
  return catalog.find(company => company.slug === slug)
