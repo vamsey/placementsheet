@@ -18,12 +18,7 @@ const tabs = ['Due now','Upcoming','Bookmarks','Notes']
 
 export default function Dashboard({checkout=false}:{checkout?:boolean}) {
  if (checkout) return <main className="student pay">
-  <section><small>PLACEMENTSHEET PREMIUM</small><h1>One month of Premium</h1>
-  <p>Full access to all nine company catalogs. Track each solve alongside your free DSA sheet.</p>
-  <div className="bill"><span>Planned regular price</span><s>₹199</s></div>
-  <div className="bill"><span>Launch discount</span><span>−₹150</span></div>
-  <div className="bill"><strong>Total for one month</strong><strong>₹49</strong></div>
-  <p>One payment. No auto-renewal.</p>
+  <section><h1>Upgrade to Premium</h1><p>Get all nine company catalogs and track your progress across the sheet.</p>
   <Checkout/>
   <Link to="/sheet">Continue with the free sheet →</Link></section></main>
  return <Progress/>
@@ -73,7 +68,7 @@ function Progress() {
      <button onClick={()=>select(q)}>Record attempt</button>
      {problem.bookmarked&&<button onClick={()=>save(()=>writeBookmark(q.id,false))}>Remove bookmark</button>}
     </article>)}</section></div>
-   <aside><PracticeCalendar completions={completed}/><section><h2>Company practice</h2><p>Explore all nine Premium catalogs.</p><Link to="/checkout">View ₹49 offer →</Link></section></aside>
+   <aside><PracticeCalendar completions={completed}/><section><h2>Company practice</h2><p>Explore all nine Premium catalogs.</p><Link to="/checkout">Compare plans →</Link></section></aside>
   </div>
   {selected&&<AttemptDialog title={selected.title} existing={latestAttempt(study.problems[selected.id])} onClose={()=>select(undefined)} onSave={input=>save(()=>{
    const next=recordAttempt(readStudyState(),selected.id,input)
