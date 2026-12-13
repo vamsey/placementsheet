@@ -22,7 +22,7 @@ function InfoPage({ missing = false }: { missing?: boolean }) {
     <h1>Privacy at PlacementSheet</h1>
     <p>Guest progress stays in this browser. Signed-in progress, notes and bookmarks are cached on this device and stored in Supabase under your account. Clear site data on shared devices after signing out.</p>
     <p>For anonymous visits we count browsers using a random local ID. Guest records expire after 30 days of inactivity. Enable Do Not Track to opt out. Guest counts are separate from account information.</p>
-    <p>Supabase Auth handles your name, email and password. Premium access uses your account ID and expiry date. Checkout is disabled. External practice sites have separate privacy policies.</p>
+    <p>Supabase Auth handles your name, email and password. Premium access uses your account ID and expiry date. Razorpay processes checkout. We share your account ID with Razorpay and store live order and payment IDs to verify access. External practice sites have separate privacy policies.</p>
    </div>}
    <Link  to="/sheet">Open free sheet</Link>
   </main>
@@ -54,3 +54,4 @@ initializeStudy().then(initializeCatalog).finally(()=>root.classList.remove('rou
   </BrowserRouter>
  </StrictMode>,
 ))
+
