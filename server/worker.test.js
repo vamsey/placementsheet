@@ -4,17 +4,14 @@ const request = new Request('https://placementsheet.pages.dev/api/companies/tcs'
 afterEach(()=>vi.unstubAllGlobals())
 it('refuses old claim and unauthenticated requests',async()=>{
  expect((await worker.fetch(new Request('https://placementsheet.pages.dev/api/premium/claim',{method:'POST'}))).status).toBe(405)
- expect((await authorize(new Request(request.url),['private'])).status).toBe(401)
+ expect((await authorize(new Request(request.url),'tcs')).status).toBe(401)
 })
-it.each([[false,true,401],[true,false,403],[true,true,200]])('checks verified user %s and current grant %s',async(confirmed,active,status)=>{
- vi.stubGlobal('fetch',vi.fn().mockResolvedValueOnce(Response.json({id:'a',email_confirmed_at:confirmed})).mockResolvedValueOnce(Response.json(active?[{user_id:'a'}]:[])))
- const response = await authorize(request,['private'])
+it.each([[false,200,401],[true,403,403],[true,200,200],[true,500,503]])('checks verification and catalog authorization %s %s',async(confirmed,packStatus,status)=>{
+ const api=vi.fn().mockResolvedValueOnce(Response.json({id:'a',email_confirmed_at:confirmed})).mockResolvedValueOnce(Response.json(['private'],{status:packStatus}))
+ vi.stubGlobal('fetch',api)
+ const response=await authorize(request,'amazon')
  expect(response.status).toBe(status)
  expect(await response.json()).toEqual(status===200?{ids:['private']}:{})
-})
-
-it('uses current assignments for an authorized catalog',async()=>{
- vi.stubGlobal('fetch',vi.fn().mockResolvedValueOnce(Response.json({id:'a',email_confirmed_at:true})).mockResolvedValueOnce(Response.json([{user_id:'a'}])).mockResolvedValueOnce(Response.json(['new-question'])))
- const response=await authorize(request,['old-question'],'amazon')
- expect(await response.json()).toEqual({ids:['new-question']})
+ expect(api).toHaveBeenCalledTimes(confirmed?2:1)
+ if(confirmed)expect(api).toHaveBeenLastCalledWith(expect.stringContaining('/rpc/ps_pack'),expect.objectContaining({body:JSON.stringify({company:'amazon'}),headers:expect.objectContaining({authorization:'Bearer test'})}))
 })
