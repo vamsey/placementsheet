@@ -10,8 +10,26 @@ export function studentName(user: {user_metadata: Record<string,unknown>;email?:
   .find((v): v is string=>typeof v==='string' && !!v.trim())!.trim()
 }
 
+let pending:Promise<boolean>|undefined
+export function useOwner(){
+ const [owner,setOwner]=useState(false)
+ useEffect(()=>{
+  if(!currentStudent)return
+  let active=true
+  // Share only in-flight reads. The database enforces all actual permissions.
+  pending??=emailClient().then(async client=>{
+   const {data,error}=await client.rpc('ps_is_owner')
+   return !error && data===true
+  }).catch(()=>false).finally(()=>{pending=undefined})
+  void pending.then(value=>{if(active)setOwner(value)})
+  return ()=>{active=false}
+ },[])
+ return owner
+}
+
 export default function AccountMenu({login='/signin'}:{login?:string}) {
  const user=currentStudent
+ const owner=useOwner()
  const status=useSyncStatus()
  const [open,setOpen]=useState(false)
  const [busy,setBusy]=useState(false)
@@ -30,7 +48,7 @@ export default function AccountMenu({login='/signin'}:{login?:string}) {
   document.addEventListener('pointerdown',close)
   document.addEventListener('focusin',close)
   document.addEventListener('keydown',escape)
-  void emailClient().then(async client=>{
+  if(!owner)void emailClient().then(async client=>{
    const {data,error}=await client.from('premium_access').select('expires_at').eq('user_id',user.id).maybeSingle()
    if(active)setPlan(error?'':data?'Premium until '+new Date(data.expires_at).toLocaleDateString('en-IN'):'Free plan')
   }).catch(()=>{if(active)setPlan('')})
@@ -40,7 +58,7 @@ export default function AccountMenu({login='/signin'}:{login?:string}) {
    document.removeEventListener('focusin',close)
    document.removeEventListener('keydown',escape)
   }
- },[open,user])
+ },[open,user,owner])
  if (!user) return <div className="ps-account"><a href={login} className="ps-login">Sign in</a></div>
  const name=studentName(user)
  const initial=Array.from(name)[0].toLocaleUpperCase()
@@ -49,18 +67,19 @@ export default function AccountMenu({login='/signin'}:{login?:string}) {
   try {await signOut()} catch {setError('Sign out failed. Please try again.');setBusy(false)}
  }
  return <div className="ps-account" ref={box}>
+  {owner&&<a className="ps-admin-link" href="/admin">Admin</a>}
   <button className="ps-avatar" type="button" ref={trigger} onClick={()=>setOpen(v=>!v)}
    aria-label={'Account for '+name} aria-expanded={open} aria-controls={open?panel:undefined} title={'Signed in as '+name}>{initial}</button>
   {open&&<div className="ps-profile" id={panel} role="group" aria-label="Your account">
    <div className="ps-identity">
     <strong>{name}</strong><span>{user.email}</span>
-    <small><CircleCheck size={14}/> Signed in{plan&&' · '+plan}</small>
+    <small><CircleCheck size={14}/> Signed in{owner?' · Admin':plan&&' · '+plan}</small>
     <span>{status}</span>
    </div>
    <a href="/dashboard"><LayoutDashboard size={16}/>Dashboard & revision</a>
    <a href="/sheet"><BookOpen size={16}/>DSA sheet</a>
    <a href="/companies"><Building2 size={16}/>Company catalogs</a>
-   {plan==='Free plan'&&<a href="/checkout"><Crown size={16}/>Explore Premium</a>}
+   {!owner&&plan==='Free plan'&&<a href="/checkout"><Crown size={16}/>Explore Premium</a>}
    <button type="button" disabled={busy} onClick={()=>void logout()}><LogOut size={16}/>{busy?'Signing out…':'Sign out'}</button>
    {error&&<p role="alert">{error}</p>}
   </div>}

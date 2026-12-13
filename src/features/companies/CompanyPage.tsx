@@ -1,4 +1,4 @@
-import AccountMenu from './AccountMenu'
+import AccountMenu,{useOwner} from './AccountMenu'
 import { useState } from 'react'
 import { ArrowLeft, ExternalLink, RotateCcw, Search } from 'lucide-react'
 import { Link, useParams } from 'react-router'
@@ -15,6 +15,7 @@ const difficultyOrder: Record<Difficulty, number> = { Easy: 0, Medium: 1, Hard: 
 type CompanyPageProps = { catalog?: CompanyCatalogEntry[] }
 
 export default function CompanyPage({ catalog = companyCatalog }: CompanyPageProps) {
+ const owner=useOwner()
  const { slug } = useParams<{ slug: string }>()
  const company = getCompanyBySlug(catalog, slug)
  const { completed, saveError, setCompletion } = useCompletionProgress()
@@ -37,7 +38,7 @@ export default function CompanyPage({ catalog = companyCatalog }: CompanyPagePro
     <section className="company-detail-hero" aria-labelledby="company-title">
      <CompanyMark className="company-detail-mark" id={company.id} />
      <h1 id="company-title">{company.name} DSA questions</h1>
-     <p className="company-free-badge">Premium active</p>
+     <p className="company-free-badge">{owner?'Admin access':'Premium active'}</p>
      <p className="company-detail-count">{count} {count === 1 ? 'practice question' : 'practice questions'}</p>
      <p className="company-detail-note">Curated by PlacementSheet using third-party company question lists.</p>
      <div className="company-progress-card">
