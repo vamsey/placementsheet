@@ -98,7 +98,7 @@ function CompanyPreview() {
   <Link className="ps-button ps-button-dark" to={`/companies/${company.id}`}>
    Open {company.name} pack <ArrowUpRight size={17} />
   </Link>
-  <p>One month. Nine company catalogs.</p>
+  <p>Two plans. Nine company catalogs.</p>
  </div>
 }
 
@@ -133,9 +133,9 @@ export default function Landing() {
    <section className="ps-premium" id="premium" aria-labelledby="ps-company-title">
     <div>
      <p className="ps-kicker">PlacementSheet Premium</p>
-     <h2 id="ps-company-title">Premium<br /><s>₹199</s> ₹49</h2>
-     <p>One month of access to all nine catalogs. No auto-renewal. Checkout opens soon. Mark questions complete in the pack or the free sheet to track your progress in both.</p>
-     <Link className="ps-text-link" to="/companies">Browse all nine packs <ArrowRight size={18} /></Link>
+     <h2 id="ps-company-title">Choose your plan</h2>
+     <p>Monthly <s>₹99</s> <b>₹49</b> · Lifetime <s>₹299</s> <b>₹99</b><br/>All nine catalogs. No auto-renewal. Mark questions complete in the pack or the free sheet to track your progress in both.</p>
+     <Link className="ps-text-link" to="/checkout">Compare Premium plans <ArrowRight size={18} /></Link>
     </div>
     <CompanyPreview />
     <div className="ps-company-workflow">
@@ -180,7 +180,7 @@ export default function Landing() {
      <details><summary>What can I use for free?<ChevronDown size={18} /></summary><p>The full A–Z DSA practice sheet, topic and difficulty filters, and a checklist that saves your progress in this browser.</p></details>
      <details><summary>Can I start if I’m new to DSA?<ChevronDown size={18} /></summary><p>Yes. Start with the beginner problems and work through the basics before moving on to graphs or dynamic programming. You can revisit a topic whenever a harder question exposes a gap.</p></details>
      <details><summary>How are prep packs put together?<ChevronDown size={18} /></summary><p>We match third-party company question lists to practice exercises on our sheet.</p></details>
-     <details><summary>How much does Premium cost?<ChevronDown size={18} /></summary><p>Launch price ₹49 for one month. Planned regular price ₹199. Checkout opens soon.</p></details>
+     <details><summary>How much does Premium cost?<ChevronDown size={18} /></summary><p>₹49 for one month or ₹99 for lifetime access.</p></details>
     </div>
    </section>
    <section className="ps-close" aria-labelledby="ps-close-title">
@@ -195,3 +195,4 @@ export default function Landing() {
   </footer>
  </div>
 }
+
