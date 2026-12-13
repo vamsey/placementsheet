@@ -12,3 +12,9 @@ it.each([[false,true,401],[true,false,403],[true,true,200]])('checks verified us
  expect(response.status).toBe(status)
  expect(await response.json()).toEqual(status===200?{ids:['private']}:{})
 })
+
+it('uses current assignments for an authorized catalog',async()=>{
+ vi.stubGlobal('fetch',vi.fn().mockResolvedValueOnce(Response.json({id:'a',email_confirmed_at:true})).mockResolvedValueOnce(Response.json([{user_id:'a'}])).mockResolvedValueOnce(Response.json(['new-question'])))
+ const response=await authorize(request,['old-question'],'amazon')
+ expect(await response.json()).toEqual({ids:['new-question']})
+})

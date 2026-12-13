@@ -3,7 +3,7 @@ const key = 'sb_publishable_C5wCTx3D56r5q9vjj0ruQw_YC08mBLV'
 function reply(status, data = {}) {
  return Response.json(data, {status, headers:{'Cache-Control':'private, no-store'}})
 }
-export async function authorize(request, ids) {
+export async function authorize(request, ids, slug) {
  const authorization = request.headers.get('authorization')
  if (!authorization?.startsWith('Bearer ')) return reply(401)
  const headers = {apikey:key, authorization}
@@ -14,7 +14,12 @@ export async function authorize(request, ids) {
   if (!id || !email_confirmed_at) return reply(401)
   const access = await fetch(url+'/rest/v1/premium_access?select=user_id&user_id=eq.'+encodeURIComponent(id)+'&limit=1',{headers})
   if (!access.ok) return reply(503)
-  return (await access.json())[0]?.user_id === id ? reply(200,{ids}) : reply(403)
+  if ((await access.json())[0]?.user_id !== id) return reply(403)
+  if (!slug) return reply(200,{ids})
+  const pack = await fetch(url+'/rest/v1/rpc/ps_pack',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({company:slug})})
+  if(!pack.ok)return reply(pack.status===403?403:503)
+  const published=await pack.json()
+  return Array.isArray(published)?reply(200,{ids:published}):reply(503)
  } catch { return reply(503) }
 }
 export default {
@@ -25,6 +30,6 @@ export default {
   if (path === '/api/auth/config') return reply(200,{url,key})
   const slug = /^\/api\/companies\/([a-z0-9-]+)$/.exec(path)?.[1]
   if (!slug || !Object.hasOwn(catalogs,slug)) return reply(404)
-  return authorize(request,catalogs[slug])
+  return authorize(request,catalogs[slug],slug)
  }
 }
