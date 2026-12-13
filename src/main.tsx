@@ -5,11 +5,12 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Link, Route, Routes } from 'react-router'
 import '@fontsource-variable/schibsted-grotesk/wght.css'
 import './styles.css'
-import Landing from './features/landing/Landing'
+import { initializeCatalog } from './features/admin/content'
+const Landing=lazy(()=>import('./features/landing/Landing'))
 import { StudyLayout, SignIn } from './features/companies/StudyLayout'
 
 const Sheet = lazy(() => import('./features/sheet/Sheet'))
-const Admin = import.meta.env.DEV ? lazy(() => import('./features/admin/Admin')) : null
+const Admin = lazy(() => import('./features/admin/Studio'))
 const CompaniesPage = lazy(() => import('./features/companies/CompaniesPage'))
 const CompanyPage = lazy(() => import('./features/companies/CompanyAccess'))
 
@@ -20,6 +21,7 @@ function InfoPage({ missing = false }: { missing?: boolean }) {
    {missing ? <div><h1>Page not found</h1><p>Open the practice sheet or return to the homepage.</p></div> : <div>
     <h1>Privacy at PlacementSheet</h1>
     <p>Guest progress stays in this browser. Signed-in progress, notes and bookmarks are cached on this device and stored in Supabase under your account. Clear site data on shared devices after signing out.</p>
+    <p>For anonymous visits we count browsers using a random local ID. Guest records expire after 30 days of inactivity. Enable Do Not Track to opt out. Guest counts are separate from account information.</p>
     <p>Supabase Auth handles your name, email and password. Premium access uses your account ID and expiry date. Checkout is disabled. External practice sites have separate privacy policies.</p>
    </div>}
    <Link  to="/sheet">Open free sheet</Link>
@@ -27,12 +29,15 @@ function InfoPage({ missing = false }: { missing?: boolean }) {
  </div>
 }
 
-initializeStudy().finally(()=>createRoot(document.getElementById('root')!).render(
+const root=document.getElementById('root')!
+root.textContent='Loading PlacementSheet…'
+root.className='route-loading'
+initializeStudy().then(initializeCatalog).finally(()=>root.classList.remove('route-loading')).finally(()=>createRoot(document.getElementById('root')!).render(
  <StrictMode>
   <BrowserRouter>
    <Suspense fallback={<p className="route-loading" role="status">Loading PlacementSheet…</p>}>
     <Routes>
-     {Admin && <Route path="/admin" element={<Admin />} />}
+     <Route path="/admin" element={<Admin />} />
      <Route path="/sheet" element={<Sheet />} />
      <Route path="/" element={<Landing />} />
      <Route element={<StudyLayout />}>
