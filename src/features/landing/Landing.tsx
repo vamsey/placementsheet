@@ -4,10 +4,11 @@ import { ArrowRight, ArrowUpRight, Building2, Check, ChevronDown, Filter, Layers
 import { Link } from 'react-router'
 import Brand from '../../components/Brand'
 import { companyRegistry } from '../../data/companyRegistry'
-import { curriculum, isAzSheetTopic } from '../sheet/curriculum'
+import { buildCurriculum,publicQuestions } from '../admin/questions'
+import { isAzSheetTopic } from '../sheet/curriculum'
 import './landing.css'
 
-const sheetTopics = curriculum.filter(isAzSheetTopic)
+const sheetTopics = buildCurriculum(publicQuestions()).filter(isAzSheetTopic)
 const problemCount = sheetTopics.reduce(
  (total, topic) => total + topic.groups.reduce((count, group) => count + group.items.length, 0), 0,
 )
