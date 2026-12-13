@@ -1,0 +1,23 @@
+.studio .admin-header{min-height:70px;gap:14px;flex-wrap:wrap}
+.studio-nav,.studio-picks{display:flex;flex-wrap:wrap;gap:8px}
+.studio-nav{width:min(1200px,calc(100% - 48px));margin:26px auto 0}
+.studio-nav button,.studio-picks button{border-radius:8px;padding:9px 14px;background:#e6ece9;color:#254837;font-weight:600}
+.studio-nav button[aria-pressed=true],.studio-picks button[aria-pressed=true]{background:#215840;color:#fff}
+.studio-picks{padding:12px 0}
+.admin-library>.studio-picks{padding:14px 22px}
+.studio-picks button{font-size:12px;padding:8px 11px}
+.studio-lock{margin:8vh auto;width:min(94%,480px);padding:30px;border:1px solid var(--admin-rule);background:white;border-radius:18px}
+.studio-lock h1{font-size:28px;margin:10px 0}
+.studio-lock p{line-height:1.6;margin:12px 0}
+.studio-lock .email-access form,.studio-lock .email-access label{display:grid;gap:10px}
+.studio-lock .email-access input,.studio-guest select,.studio .admin-library-heading input{min-height:42px;border:1px solid var(--admin-rule);padding:10px;border-radius:8px;min-width:0;max-width:100%;background:#fff;color:#182523}
+.studio-lock .email-access button{border-radius:8px;padding:12px;background:#edf3ef;color:#215840;width:100%}
+.studio-lock .email-access .company-claim{background:#215840;color:white}
+.studio-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
+.studio-cards button,.studio-guest{border-radius:14px;border:1px solid var(--admin-rule);background:white;padding:20px;color:var(--admin-ink);text-align:left}
+.studio-cards button[aria-pressed=true]{border-color:#215840;background:#e0f2e6}
+.studio-cards strong,.studio-guest strong{display:block;margin-top:8px;font-size:30px;letter-spacing:-1px}
+.studio-guest{display:flex;align-items:center;justify-content:space-between;gap:22px;background:#17382e;color:white;margin-top:20px}
+.studio-guest>p{max-width:580px;line-height:1.6;color:#d3e7de}
+.studio .admin-table td{overflow-wrap:anywhere}
+@media(max-width:730px){.studio-guest{flex-direction:column;align-items:stretch}.studio-cards{grid-template-columns:1fr 1fr;gap:8px}.studio-cards button{padding:14px}.studio .wordmark{font-size:17px}.studio-nav{width:92%}.studio .admin-header{padding:14px;gap:10px}.studio-lock{padding:18px}}

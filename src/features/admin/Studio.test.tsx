@@ -1,0 +1,32 @@
+import {it,vi,expect} from 'vitest'
+import {render,screen,fireEvent,within} from '@testing-library/react'
+import Studio from './Studio'
+const mocks=vi.hoisted(()=>({rpc:vi.fn()}))
+vi.mock('../companies/emailAuth',()=>({emailClient:async()=>({rpc:mocks.rpc})}))
+vi.mock('../sheet/studyStorage',()=>({currentStudent:{id:'example'}}))
+it('does not show admin controls to an unauthorized session',async()=>{
+ mocks.rpc.mockResolvedValueOnce({error:{code:'42501'}})
+ render(<Studio/>)
+ expect(await screen.findByText(/Only the verified owner/)).toBeVisible()
+ expect(screen.queryByText('Student directory')).toBeNull()
+ expect(screen.queryByText('Add question')).toBeNull()
+})
+it('separates guest counts and can publish to a selected company',async()=>{
+ mocks.rpc.mockResolvedValueOnce({data:{rows:[],base:{},accounts:[],guests:{month:16,day:2,week:5}}}).mockResolvedValueOnce({error:null})
+ render(<Studio/>)
+ expect(await screen.findByText('Guest browsers')).toBeVisible()
+ expect(screen.getByText('16')).toBeVisible()
+ fireEvent.click(screen.getByRole('button',{name:'Question manager'}))
+ fireEvent.click(screen.getByRole('button',{name:/Amazon · 0/}))
+ fireEvent.click(screen.getByRole('button',{name:'Add question'}))
+ expect(screen.getByLabelText('Companies')).toHaveValue('Amazon')
+ fireEvent.change(screen.getByLabelText('Question title *'),{target:{value:'Practice example'}})
+ fireEvent.change(screen.getByLabelText('LeetCode link'),{target:{value:'https://leetcode.com/problems/practice-example/'}})
+ fireEvent.change(screen.getByLabelText('Topic *'),{target:{value:'arrays'}})
+ fireEvent.change(screen.getByLabelText('Subtopic *'),{target:{value:'arrays-1'}})
+ fireEvent.change(screen.getByLabelText('Difficulty *'),{target:{value:'Medium'}})
+ fireEvent.click(screen.getByRole('button',{name:'Publish question'}))
+ expect(await screen.findByText(/Published. Students/)).toBeVisible()
+ expect(mocks.rpc).toHaveBeenCalledWith('ps_save',{records:[expect.objectContaining({companies:['Amazon'],status:'published'})]})
+ expect(within(screen.getByRole('table')).getByText('Practice example')).toBeVisible()
+},20000)

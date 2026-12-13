@@ -56,7 +56,7 @@ export function validateQuestion(q: Question, saved: Question[] = []): Record<st
  if (q.notes.length > 2000 || q.source.length > 1000 || q.leetcode.length > 2048 || q.gfg.length > 2048 || q.youtube.length > 2048) errors.notes = 'One or more fields exceeds the allowed length.'
  return errors
 }
-function parseRecord(value: unknown): Question {
+export function parseRecord(value: unknown): Question {
  if (!value || typeof value !== 'object') throw new Error('Invalid question record.')
  const data = value as Record<string, unknown>
  const q = blankQuestion()
@@ -71,7 +71,16 @@ function parseRecord(value: unknown): Question {
  if (Object.keys(validateQuestion(parsed)).length) throw new Error('Invalid question details.')
  return parsed
 }
+let published:Question[]|undefined
+export const publicCounts:Record<string,number>={}
+export function loadPublicCatalog(data:{rows:unknown[];hidden:string[];counts:Record<string,number>}) {
+ const rows=data.rows.map(parseRecord)
+ published=[...rows,...data.hidden.map(id=>({...blankQuestion(),id}))]
+ Object.assign(publicCounts,data.counts)
+}
+export function publicQuestions(){return published??[]}
 export function readQuestions(): Question[] {
+ if(published)return published
  try {
   const raw = localStorage.getItem(storageKey)
   if (!raw) return []
@@ -86,27 +95,33 @@ function writeQuestions(rows: Question[]) {
  try { localStorage.setItem(storageKey, JSON.stringify(rows)) }
  catch { throw new Error('Could not save questions. Browser storage may be full or disabled. Your previous saved data was not changed.') }
 }
-export function saveQuestion(input: Question): Question {
- const rows = readQuestions()
+export function prepareQuestion(input: Question, rows:Question[]):Question {
  const errors = validateQuestion(input, rows)
  if (Object.keys(errors).length) throw new Error(Object.values(errors)[0])
  const q: Question = { ...input, id: input.id || `custom-${crypto.randomUUID()}`, title: input.title.trim(), leetcode: input.leetcode.trim(), gfg: input.gfg.trim(), youtube: input.youtube.trim(), companies: splitTags(input.companies.join(',')), tags: splitTags(input.tags.join(',')), updatedAt: new Date().toISOString() }
+ return parseRecord(q)
+}
+export function saveQuestion(input:Question){
+ const rows=readQuestions()
+ const q=prepareQuestion(input,rows)
  writeQuestions([...rows.filter(row => row.id !== q.id), q])
  return q
 }
-export function importQuestions(text: string) {
+export function parseBackup(text:string,current:Question[]) {
  if (text.length > 5_000_000) throw new Error('Backup must be under 5 MB.')
  const data = JSON.parse(text)
  if (data?.version !== 1 || !Array.isArray(data.questions)) throw new Error('Choose a Loopwise question backup (version 1).')
  const imported: Question[] = data.questions.map(parseRecord)
  if (new Set(imported.map(q => q.id)).size !== imported.length) throw new Error('Backup contains duplicate identities.')
- const current = readQuestions()
  const merged = [...current.filter(q => !imported.some(row => row.id === q.id)), ...imported]
  for (const row of imported) {
   const errors = validateQuestion(row, merged)
   if (Object.keys(errors).length) throw new Error(`${row.title}: ${Object.values(errors)[0]}`)
  }
- writeQuestions(merged)
+ return {merged,imported}
+}
+export function importQuestions(text:string){
+ writeQuestions(parseBackup(text,readQuestions()).merged)
 }
 export function catalog(saved: Question[]): Question[] {
  return [...curriculum.flatMap(topic => topic.groups.flatMap(group => group.items.map(item => {
