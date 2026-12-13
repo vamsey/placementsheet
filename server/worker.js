@@ -1,9 +1,12 @@
 const url = 'https://plrxzbqgrrsartaaryfz.supabase.co'
 const key = 'sb_publishable_C5wCTx3D56r5q9vjj0ruQw_YC08mBLV'
+function serviceHeaders(service) {
+ return service.startsWith('sb_secret_') ? {apikey:service} : {apikey:service,authorization:'Bearer '+service}
+}
 function reply(status, data = {}) {
  return Response.json(data, {status, headers:{'Cache-Control':'private, no-store'}})
 }
-export async function authorize(request, slug) {
+export async function authorize(request, slug, env={}) {
  const authorization = request.headers.get('authorization')
  if (!authorization?.startsWith('Bearer ')) return reply(401)
  const headers = {apikey:key, authorization}
@@ -13,7 +16,13 @@ export async function authorize(request, slug) {
   const {id,email_confirmed_at} = await user.json()
   if (!id || !email_confirmed_at) return reply(401)
   // Supabase checks the verified owner or a current Premium grant.
-  const pack = await fetch(url+'/rest/v1/rpc/ps_pack',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({company:slug})})
+  let pack = await fetch(url+'/rest/v1/rpc/ps_pack',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({company:slug})})
+  if(pack.status===403 && env.RAZORPAY_MODE==='test' && env.SUPABASE_SERVICE_ROLE_KEY){
+   const service=env.SUPABASE_SERVICE_ROLE_KEY
+   pack=await fetch(url+'/rest/v1/rpc/ps_test_pack',{method:'POST',
+    headers:{...serviceHeaders(service),'Content-Type':'application/json'},
+    body:JSON.stringify({uid:id,company:slug})})
+  }
   if(!pack.ok)return reply([401,403].includes(pack.status)?pack.status:503)
   const published=await pack.json()
   return Array.isArray(published)?reply(200,{ids:published}):reply(503)
@@ -23,13 +32,13 @@ export default {
  async fetch(request, env) {
   const path = new URL(request.url).pathname
   if (!path.startsWith('/api/')) return env.ASSETS.fetch(request)
-  const action = /^[/]api[/]payments[/](config|order|verify|webhook)$/.exec(path)?.[1]
-  if (action) return request.method === (action==='config'?'GET':'POST') ? checkout(request,env,action) : reply(405)
+  const action = /^[/]api[/]payments[/](config|status|order|verify|webhook)$/.exec(path)?.[1]
+  if (action) return request.method === (['status','config'].includes(action)?'GET':'POST') ? checkout(request,env,action) : reply(405)
   if (request.method !== 'GET') return reply(405)
   if (path === '/api/auth/config') return reply(200,{url,key})
   const slug = /^\/api\/companies\/([a-z0-9-]+)$/.exec(path)?.[1]
   if (!slug || !Object.hasOwn(catalogs,slug)) return reply(404)
-  return authorize(request,slug)
+  return authorize(request,slug,env)
  }
 }
 
@@ -44,7 +53,7 @@ async function checkout(request,env,action) {
  const {RAZORPAY_MODE:mode,RAZORPAY_KEY_ID:id,RAZORPAY_KEY_SECRET:secret,
   RAZORPAY_WEBHOOK_SECRET:hook,SUPABASE_SERVICE_ROLE_KEY:service}=env
  const live=mode==='live'
- if (!['test','live'].includes(mode)||!id?.startsWith('rzp_'+mode+'_')||!secret||!hook||(live&&!service)) return reply(503)
+ if (!['test','live'].includes(mode)||!id?.startsWith('rzp_'+mode+'_')||!secret||!hook||!service) return reply(503)
  const rpc=(name,headers,body={})=>fetch(url+'/rest/v1/rpc/'+name,{
   method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify(body)})
  async function provider(path,body) {
@@ -74,14 +83,22 @@ async function checkout(request,env,action) {
    const user=await auth.json()
    if (!user.email_confirmed_at||!user.id) return reply(401)
    uid=user.id
-   if (!live) {
+   if(action==='status'){
+    if(live)return reply(200,{active:false})
+    const status=await rpc('ps_test_pack',{...serviceHeaders(service)},{uid,company:'tcs'})
+    return reply(200,{active:status.ok})
+   }
+   if (!live && env.RAZORPAY_TEST_USERS!=='all') {
     const owner=await rpc('ps_is_owner',headers)
     if (!owner.ok||await owner.json()!==true) return reply(403)
    }
    if (action==='config') return reply(200,{mode})
    if (action==='order') {
-    const order=await provider('orders',{amount:4900,currency:'INR',receipt:crypto.randomUUID(),
-     notes:{plan:'placementsheet_month_v1',uid}})
+    const {plan='monthly'}=await request.json()
+    if(plan!=='monthly'&&plan!=='lifetime')return reply(400)
+    const lifetime=plan==='lifetime'
+    const order=await provider('orders',{amount:lifetime?9900:4900,currency:'INR',receipt:crypto.randomUUID(),
+     notes:{plan:lifetime?'placementsheet_lifetime_v1':'placementsheet_month_v1',uid}})
     return reply(200,{key:id,order:order.id,mode})
    }
    const body=await request.json()
@@ -91,18 +108,20 @@ async function checkout(request,env,action) {
   }
   if (!/^order_[a-zA-Z0-9]+$/.test(oid)||!/^pay_[a-zA-Z0-9]+$/.test(pid)) return reply(400)
   const order=await provider('orders/'+oid)
-  if (order.notes?.plan!=='placementsheet_month_v1') return reply(uid?403:200)
+  const lifetime=order.notes?.plan==='placementsheet_lifetime_v1'
+  const amount=lifetime?9900:4900
+  if (!lifetime && order.notes?.plan!=='placementsheet_month_v1') return reply(uid?403:200)
   if (order.id!==oid||!order.notes.uid||(uid&&uid!==order.notes.uid)||
-      order.amount!==4900||order.currency!=='INR') return reply(403)
+      order.amount!==amount||order.currency!=='INR') return reply(403)
   const payment=await provider('payments/'+pid)
-  if (payment.id!==pid||payment.order_id!==oid||payment.amount!==4900||
+  if (payment.id!==pid||payment.order_id!==oid||payment.amount!==amount||
       payment.currency!=='INR'||payment.amount_refunded!==0) return reply(409)
   if (payment.status!=='captured') return reply(503)
-  if (live) {
-   const grant=await rpc('ps_record_payment',{apikey:service,authorization:'Bearer '+service},
-    {uid:order.notes.uid,oid,pid})
+  {
+   const grant=await rpc('ps_record_payment',{...serviceHeaders(service)},
+    {uid:order.notes.uid,oid,pid,lifetime,sandbox:!live})
    if (!grant.ok) return reply(503)
   }
-  return reply(200,{mode})
+  return reply(200,{mode,lifetime})
  } catch { return reply(503) }
 }
