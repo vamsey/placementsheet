@@ -27,6 +27,10 @@ describe('company pages', () => {
  it('opens a Premium pack and saves completion without a checkout', () => {
   render(<MemoryRouter initialEntries={['/companies/tcs']}><Routes><Route path="/companies/:slug" element={<CompanyPage catalog={catalog} />} /></Routes></MemoryRouter>)
   expect(screen.getByText(/Premium active/)).toBeVisible()
+  expect(screen.getByText('Easy', {selector:'span'})).toHaveClass('sheet-difficulty','easy')
+  const link = screen.getByRole('link', {name:'LeetCode: Two Sum'})
+  expect(link.querySelector('img')).toHaveAttribute('src','/platforms/leetcode.png')
+  expect(link.textContent).toBe('')
   expect(screen.getByRole('searchbox')).toBeVisible()
   fireEvent.click(screen.getByRole('checkbox', { name: 'Mark Two Sum complete' }))
   expect(screen.getByRole('progressbar', { name: 'TCS question progress' })).toHaveAttribute('value', '1')

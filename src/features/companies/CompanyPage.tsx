@@ -1,6 +1,6 @@
 import AccountMenu from './AccountMenu'
 import { useState } from 'react'
-import { ArrowLeft, ExternalLink, RotateCcw, Search } from 'lucide-react'
+import { ArrowLeft, RotateCcw, Search } from 'lucide-react'
 import { Link, useParams } from 'react-router'
 import Brand from '../../components/Brand'
 import CompanyMark from '../../components/CompanyMark'
@@ -89,8 +89,17 @@ function CompanyQuestions({ company, completedIds, setCompletion }: { company: C
      return <li key={question.id} className={complete ? 'is-complete' : ''}>
       <input type="checkbox" className="company-question-check" aria-label={`Mark ${question.title} complete`} checked={complete} onChange={event => setCompletion(question.id, event.target.checked)} />
       <div className="company-question-copy"><h3>{question.title}</h3><p>{question.topic} · {question.pattern}</p></div>
-      <span className={`company-difficulty ${question.difficulty.toLowerCase()}`}>{question.difficulty}</span>
-      <div className="company-question-links">{question.platformLinks.map(link => <a key={`${question.id}-${link.platform}`} href={link.url} target="_blank" rel="noopener noreferrer" aria-label={`${link.platform === 'leetcode' ? 'LC LeetCode' : 'GFG GeeksforGeeks'} practice for ${question.title}`}>{link.platform === 'leetcode' ? 'LC' : 'GFG'}<ExternalLink size={13} aria-hidden="true"/></a>)}</div>
+      <span className={`sheet-difficulty ${question.difficulty.toLowerCase()}`}>{question.difficulty}</span>
+      <div className="company-question-links">
+       {question.platformLinks.map(link => {
+        const leetcode = link.platform === 'leetcode'
+        const name = leetcode ? 'LeetCode' : 'GeeksforGeeks'
+        return <a key={link.platform} href={link.url} target="_blank" rel="noopener noreferrer"
+         title={'Open on ' + name} aria-label={name + ': ' + question.title}>
+         <img src={leetcode ? '/platforms/leetcode.png' : '/platforms/geeksforgeeks.svg'} width="22" height="22" alt="" />
+        </a>
+       })}
+      </div>
      </li>
     })}
    </ol>}

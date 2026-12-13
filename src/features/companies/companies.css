@@ -80,19 +80,18 @@
 .company-question-copy > p { margin-top:4px; color:var(--company-muted); font-size:11px; }
 .company-question-copy details { margin-top:8px; color:var(--company-muted); font-size:10px; }
 .company-question-copy details p { margin-top:6px; line-height:1.5; }
-.company-difficulty { align-self:start; padding:3px 7px; border-radius:4px; font-size:9px; white-space:nowrap; }
-.company-difficulty { grid-column:3; grid-row:1; }
-.company-difficulty.easy { color:#147244; background:#eefbf3; }
-.company-difficulty.medium { color:#85590a; background:#fff6df; }
-.company-difficulty.hard { color:#b63a3a; background:#fff0ef; }
-.company-question-links { grid-column:2/4; display:flex; justify-content:flex-end; gap:8px; }
-.company-question-links a { min-width:42px; min-height:36px; display:flex; align-items:center; justify-content:center; gap:4px; padding:7px; border:1px solid var(--company-rule); border-radius:6px; color:var(--company-accent); font-size:10px; font-weight:650; }
+.company-question-list .sheet-difficulty { grid-column:3; grid-row:1; align-self:start; justify-self:end; white-space:nowrap; }
+.company-question-links { grid-column:2/4; display:flex; justify-content:flex-end; gap:4px; }
+.company-question-links a { display:grid; place-items:center; width:38px; height:38px; background:transparent; border:0; }
+.company-question-links img { display:block; object-fit:contain; }
+.company-question-links a:hover img { transform:scale(1.1); }
+.company-question-links a:focus-visible { outline:2px solid var(--company-accent); outline-offset:1px; }
 .company-empty,.company-not-found { padding:32px; border:1px solid var(--company-rule); border-radius:10px; background:#f8fafc; }
 .company-empty h2,.company-not-found h1 { font-size:20px; }
 .company-empty p,.company-not-found p { margin-top:8px; color:var(--company-muted); font-size:13px; line-height:1.6; }
 .company-not-found > a { display:inline-flex; align-items:center; gap:7px; margin-top:18px; color:var(--company-accent); }
 .company-pages-app :focus-visible { outline:2px solid var(--company-accent); outline-offset:3px; }
-@media(min-width:680px) { .company-pages-header,.company-pages-main { width:min(1180px,calc(100% - 64px)); } .company-card-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .company-question-list > li { grid-template-columns:24px minmax(0,1fr) auto auto; align-items:start; } .company-difficulty { grid-column:3; } .company-question-links { grid-column:4; grid-row:1; } }
+@media(min-width:680px) { .company-pages-header,.company-pages-main { width:min(1180px,calc(100% - 64px)); } .company-card-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .company-question-list > li { grid-template-columns:24px minmax(0,1fr) auto auto; align-items:start; } .company-question-links { grid-column:4; grid-row:1; min-width:38px; } .company-question-list .sheet-difficulty { align-self:center; } }
 @media(min-width:980px) { .company-card-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 @media(max-width:520px) { .company-pages-header nav { gap:10px; font-size:11px; } .company-pages-header .wordmark { font-size:21px; } }
 .company-offer { display:grid; justify-items:start; gap:16px; background:white; border:1px solid var(--company-rule); border-radius:16px; padding:clamp(24px,5vw,64px); }
