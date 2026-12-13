@@ -1,3 +1,7 @@
+import {Crown,X} from 'lucide-react'
+import {Plans} from '../Checkout'
+import {useRef} from 'react'
+import {useNavigate} from 'react-router'
 import AccountMenu from './AccountMenu'
 import { useEffect, useState } from 'react'
 import Brand from '../../components/Brand'
@@ -20,6 +24,16 @@ export default function CompanyAccess() {
 
 function Gate({company}: {company: typeof companyCatalog[number]}) {
  const [access, setAccess] = useState<Access>({state:'loading'})
+ const modal=useRef<HTMLDialogElement>(null)
+ const navigate=useNavigate()
+ const [plan,select]=useState('monthly')
+ useEffect(()=>{
+  const el=modal.current
+  if(el && (access.state==='anonymous'||access.state==='unclaimed')){
+   el.showModal()
+   return ()=>el.close()
+  }
+ },[access.state])
  const [attempt, setAttempt] = useState(0)
  const path = '/companies/' + company.slug
  useEffect(() => {
@@ -51,18 +65,19 @@ function Gate({company}: {company: typeof companyCatalog[number]}) {
   <header className="company-pages-header"><Link to="/" aria-label="PlacementSheet home"><Brand /></Link><nav><Link to="/sheet">Free DSA sheet</Link><Link to="/companies">All companies</Link></nav><AccountMenu login={'/signin?company='+company.id}/></header>
   <main className="company-pages-main company-detail-layout">
    <section className="company-detail-hero"><CompanyMark className="company-detail-mark" id={company.id}/><h1>{company.name} DSA questions</h1><p>{company.questionCount} practice questions</p></section>
-   <section className="company-offer">
-    <p className="company-free-badge">PlacementSheet Premium</p>
-    <h2>Unlock the full {company.name} catalog</h2>
-    <p>All nine catalogs for one month. No auto-renewal.</p>
-    <p className="company-offer-price"><small>Planned price <s>₹199</s></small> <strong>₹49</strong></p>
-    <p><Link to="/checkout">Preview checkout</Link> · Payments open soon.</p>
-    {access.state === 'loading' && <p role="status">Checking your access…</p>}
-    {access.state === 'error' && <><p role="alert">We couldn’t load your access.</p><button onClick={() => setAttempt(n => n + 1)}>Try again</button></>}
-    {access.state === 'anonymous' && <Link className="company-claim" to={'/signin?company=' + company.id}>Sign in to continue</Link>}
-    {access.state === 'unclaimed' && <Link className="company-claim" to="/checkout">View launch offer</Link>}
-    <p><a href="https://placementsheet.gleamingmorel128.chatgpt.site/companies">Access an earlier ChatGPT claim</a></p>
-   </section>
+   {access.state==='loading'&&<p role="status">Checking your access…</p>}
+   {access.state==='error'&&<button onClick={()=>setAttempt(n=>n+1)}>Retry loading catalog</button>}
+   <dialog ref={modal} className="ps-upgrade" aria-labelledby="upgrade-title" onCancel={()=>navigate('/companies',{replace:true})}>
+    <button className="ps-dismiss" aria-label="Close" onClick={()=>navigate('/companies',{replace:true})}><X size={19}/></button>
+    <div className="ps-tier"><Crown size={17}/> PlacementSheet Premium</div>
+    <h2 id="upgrade-title">Upgrade to Premium</h2>
+    <p>Practice all {company.questionCount} {company.name} questions and get access to the other eight company catalogs. Your progress syncs with the free sheet.</p>
+    <Plans plan={plan} select={select}/>
+    <Link className="ps-upgrade-action" to={(access.state==='anonymous'?'/signin?from=checkout&':'/checkout?')+'plan='+plan+'&pack='+company.slug}>
+     {access.state==='anonymous'?'Sign in to upgrade':'Upgrade to Premium'} · {plan==='monthly'?'₹49':'₹99'}
+    </Link>
+    <footer>One payment · No auto-renewal</footer>
+   </dialog>
   </main>
  </div>
 }

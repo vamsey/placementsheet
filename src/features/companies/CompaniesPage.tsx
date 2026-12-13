@@ -17,7 +17,7 @@ export default function CompaniesPage({ catalog = companyCatalog }: { catalog?: 
    <section className="company-pages-hero" aria-labelledby="companies-title">
     <p className="company-pages-eyebrow"><Building2 size={16} aria-hidden="true"/> PLACEMENT PREPARATION</p>
     <h1 id="companies-title">Company-wise DSA preparation</h1>
-    <p>Premium includes all nine catalogs. Launch offer · ₹49 for one month.</p>
+    <p>Premium includes all nine catalogs. ₹49 monthly or ₹99 for lifetime access.</p>
    </section>
    <section className="company-card-grid" aria-label="Company preparation pages">
     {catalog.map(company => <article className="company-card" key={company.id}>

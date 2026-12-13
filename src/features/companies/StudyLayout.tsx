@@ -39,7 +39,7 @@ export function StudyLayout() {
 export function SignIn() {
  const [params] = useSearchParams()
  const company = companyRegistry.find(entry => entry.id === params.get('company'))
- const destination = company ? '/companies/' + company.id : params.get('from')==='sheet'?'/sheet':params.get('from')==='companies'?'/companies':params.get('from')==='checkout'?'/checkout':'/dashboard'
+ const destination = company ? '/companies/' + company.id : params.get('from')==='sheet'?'/sheet':params.get('from')==='companies'?'/companies':params.get('from')==='checkout'?'/checkout?'+params.toString():'/dashboard'
  if(currentStudent)return <Navigate replace to={destination}/>
  const featured = [company ?? companyRegistry[0], ...companyRegistry.filter(entry => ['amazon','microsoft','zoho'].includes(entry.id) && entry.id !== company?.id)].slice(0,3)
  return <main className="auth-split">
@@ -52,7 +52,7 @@ export function SignIn() {
   <section className="auth-form">
    <p className="auth-kicker">PlacementSheet account</p>
    <h1>Welcome to PlacementSheet</h1>
-   <p>{company ? 'Continue to '+company.name+' · Premium ₹49 for one month' : 'Guest work stays separate. Import your own progress from the dashboard.'}</p>
+   <p>{company ? 'Continue to '+company.name+' · Premium from ₹49' : 'Guest work stays separate. Import your own progress from the dashboard.'}</p>
    <EmailForm path={destination} onSuccess={()=>location.replace(destination)}/>
    <Link to="/sheet">Return to the free sheet</Link>
   </section>

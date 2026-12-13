@@ -1,3 +1,4 @@
+import {accountFetch} from './emailAuth'
 import { useEffect, useId, useRef, useState } from 'react'
 import { BookOpen, Building2, CircleCheck, Crown, LayoutDashboard, LogOut } from 'lucide-react'
 import { currentStudent, useSyncStatus } from '../sheet/studyStorage'
@@ -50,7 +51,14 @@ export default function AccountMenu({login='/signin'}:{login?:string}) {
   document.addEventListener('keydown',escape)
   if(!owner)void emailClient().then(async client=>{
    const {data,error}=await client.from('premium_access').select('expires_at').eq('user_id',user.id).maybeSingle()
-   if(active)setPlan(error?'':data?'Premium until '+new Date(data.expires_at).toLocaleDateString('en-IN'):'Free plan')
+   if(active && !data && !error){
+    const res=await accountFetch('/api/payments/status')
+    if(res.ok && (await res.json()).active){
+     if(active)setPlan('Premium · Test mode')
+     return
+    }
+   }
+   if(active)setPlan(error?'':data?.expires_at==='infinity'?'Lifetime Premium':data&&Date.parse(data.expires_at)>Date.now()?'Premium until '+new Date(data.expires_at).toLocaleDateString('en-IN'):'Free plan')
   }).catch(()=>{if(active)setPlan('')})
   return ()=>{
    active=false
@@ -73,7 +81,7 @@ export default function AccountMenu({login='/signin'}:{login?:string}) {
   {open&&<div className="ps-profile" id={panel} role="group" aria-label="Your account">
    <div className="ps-identity">
     <strong>{name}</strong><span>{user.email}</span>
-    <small><CircleCheck size={14}/> Signed in{owner?' · Admin':plan&&' · '+plan}</small>
+    <small><CircleCheck size={14}/> Signed in{owner?' · Admin · Lifetime Premium':plan&&' · '+plan}</small>
     <span>{status}</span>
    </div>
    <a href="/dashboard"><LayoutDashboard size={16}/>Dashboard & revision</a>
