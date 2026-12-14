@@ -58,7 +58,7 @@ export default function QuestionForm({ initial, saved, onSave, onCancel, onDirty
      const active=candidate.companies.some(tag=>tag.toLowerCase()===c.id)
      return <button type="button" key={c.id} aria-pressed={active} onClick={()=>setCompanies((active?candidate.companies.filter(tag=>tag.toLowerCase()!==c.id):[...candidate.companies,c.name]).join(', '))}>{c.name}</button>
     })}</div>
-    <p className="admin-hint">Select one or more catalogs. Only the nine supported company names create catalog entries. The question also appears on the public sheet for A–Z topics. Company assignments and source references stay private.</p>
+    <p className="admin-hint">Select one or more catalogs. Only the ten supported company names create catalog entries. The question also appears on the public sheet for A–Z topics. Company assignments and source references stay private.</p>
     <label>Pattern tags<input value={tags} maxLength={1800} placeholder="e.g. Two pointers, Prefix sum" onChange={e => setTags(e.target.value)}/></label>
     <label>Company source / reference<input value={q.source} maxLength={1000} placeholder="Source URL, interview report, or your reference" onChange={e => change('source', e.target.value)}/></label>
     <label>Practice notes<textarea value={q.notes} maxLength={2000} rows={3} placeholder="Optional hints or context for learners. Use your own words." {...field('notes')} onChange={e => change('notes', e.target.value)}/>{error('notes')}</label>
