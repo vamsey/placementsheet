@@ -43,9 +43,14 @@ export function buildCompanyCatalog(questions: Question[], companyRows: Company[
  return companyRows.map(company => ({ ...company, questions: company.questionRefs.map(reference => enriched.get(reference.questionId)!) }))
 }
 
+export function packCount(id:keyof typeof counts){
+ const {total,base}=counts[id]
+ return total-base+(publicCounts[id]??base)
+}
+
 export const companyCatalog = companyRegistry.map(company => ({
  ...company, slug: company.id, description: 'Practice the full ' + company.name + ' question catalog.',
- questionCount: publicCounts[company.id]??counts[company.id], questionRefs: [], questions: [],
+ questionCount: packCount(company.id), questionRefs: [], questions: [],
 }))
 export function getCompanyBySlug(catalog: CompanyCatalogEntry[], slug: string | undefined): CompanyCatalogEntry | undefined {
  return catalog.find(company => company.slug === slug)

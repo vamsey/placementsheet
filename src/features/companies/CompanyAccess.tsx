@@ -14,6 +14,29 @@ import type { Question } from '../../domain/types'
 import { accountFetch } from './emailAuth'
 
 const byId = new Map(generalQuestionCatalog.map(q => [q.id, q]))
+type SourceRow={id:string;slug:string;title:string;difficulty:Question['difficulty'];topics:string[];scores:Record<string,number>}
+export function mergePack(ids:string[],rows:SourceRow[]=[]){
+ const source=new Map(rows.map(row=>[row.id,row]))
+ const seen=new Set<string>()
+ const questions:Question[]=[]
+ for(const id of new Set([...ids,...source.keys()])){
+  const row=source.get(id)
+  const saved=byId.get(id)
+  if(!row&&!saved)throw Error('Unknown catalog question')
+  const url=saved?.platformLinks.find(link=>link.platform==='leetcode')?.url
+  const slug=url?.split('/problems/')[1]?.split(/[/?#]/)[0]??row?.slug??id
+  if(seen.has(slug))continue
+  seen.add(slug)
+  if(!row){questions.push(saved!);continue}
+  const topics=row.topics.length?row.topics:[saved?.topic||'Other']
+  questions.push({
+   id,title:row.title,topicId:saved?.topicId??'company',topic:topics[0],difficulty:row.difficulty,
+   pattern:topics.slice(1).join(', '),topics,scores:row.scores,companies:[],
+   platformLinks:[{platform:'leetcode',url:'https://leetcode.com/problems/'+row.slug+'/'},...(saved?.platformLinks.filter(link=>link.platform!=='leetcode')??[])]
+  } as Question)
+ }
+ return questions
+}
 type Access = { state: 'loading' | 'anonymous' | 'unclaimed' | 'error' } | { state: 'active'; questions: Question[] }
 
 export default function CompanyAccess() {
@@ -45,12 +68,8 @@ function Gate({company}: {company: typeof companyCatalog[number]}) {
     if (response.status === 401) return setAccess({state:'anonymous'})
     if (response.status === 403) return setAccess({state:'unclaimed'})
     if (!response.ok) throw Error()
-    const {ids} = await response.json() as {ids:string[]}
-    const questions = ids.map(id => {
-     const question = byId.get(id)
-     if (!question) throw Error()
-     return question
-    })
+    const {ids,rows} = await response.json() as {ids:string[];rows?:SourceRow[]}
+    const questions=mergePack(ids,rows)
     if (!controller.signal.aborted) setAccess({state:'active', questions})
    } catch {
     if (!controller.signal.aborted) setAccess({state:'error'})
@@ -71,7 +90,7 @@ function Gate({company}: {company: typeof companyCatalog[number]}) {
     <button className="ps-dismiss" aria-label="Close" onClick={()=>navigate('/companies',{replace:true})}><X size={19}/></button>
     <div className="ps-tier"><Crown size={17}/> PlacementSheet Premium</div>
     <h2 id="upgrade-title">Upgrade to Premium</h2>
-    <p>Practice all {company.questionCount} {company.name} questions and get access to the other eight company catalogs. Your progress syncs with the free sheet.</p>
+    <p>Practice all {company.questionCount} {company.name} questions and get access to the other nine company catalogs. Shared problems sync with the free sheet.</p>
     <Plans plan={plan} select={select}/>
     <Link className="ps-upgrade-action" to={(access.state==='anonymous'?'/signin?from=checkout&':'/checkout?')+'plan='+plan+'&pack='+company.slug}>
      {access.state==='anonymous'?'Sign in to upgrade':'Upgrade to Premium'} · {plan==='monthly'?'₹49':'₹99'}

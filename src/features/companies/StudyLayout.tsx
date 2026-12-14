@@ -1,4 +1,4 @@
-import { publicCounts } from '../admin/questions'
+import { packCount } from './companyCatalog'
 import AccountMenu from './AccountMenu'
 import EmailForm from './EmailForm'
 import {currentStudent} from '../sheet/studyStorage'
@@ -8,7 +8,7 @@ import { ArrowUpRight, Moon, Sun, Sparkles } from 'lucide-react'
 import Brand from '../../components/Brand'
 import CompanyMark from '../../components/CompanyMark'
 import { companyRegistry } from '../../data/companyRegistry'
-import counts from '../../data/companyCounts.json'
+
 import '../sheet/sheet.css'
 import './companies.css'
 import './studyLayout.css'
@@ -41,12 +41,12 @@ export function SignIn() {
  const company = companyRegistry.find(entry => entry.id === params.get('company'))
  const destination = company ? '/companies/' + company.id : params.get('from')==='sheet'?'/sheet':params.get('from')==='companies'?'/companies':params.get('from')==='checkout'?'/checkout?'+params.toString():'/dashboard'
  if(currentStudent)return <Navigate replace to={destination}/>
- const featured = [company ?? companyRegistry[0], ...companyRegistry.filter(entry => ['amazon','microsoft','zoho'].includes(entry.id) && entry.id !== company?.id)].slice(0,3)
+ const featured = [company ?? companyRegistry[0], ...companyRegistry.filter(entry => ['amazon','microsoft','razorpay'].includes(entry.id) && entry.id !== company?.id)].slice(0,3)
  return <main className="auth-split">
   <aside className="auth-art" aria-hidden="true">
    <div className="auth-deck">
     <Sparkles size={32}/><h2>Company practice</h2>
-    {featured.map(entry => <div key={entry.id}><CompanyMark id={entry.id} className="company-card-mark"/><strong>{entry.name}</strong><span>{publicCounts[entry.id]??counts[entry.id]} questions</span></div>)}
+    {featured.map(entry => <div key={entry.id}><CompanyMark id={entry.id} className="company-card-mark"/><strong>{entry.name}</strong><span>{packCount(entry.id)} questions</span></div>)}
    </div>
   </aside>
   <section className="auth-form">

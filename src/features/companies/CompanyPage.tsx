@@ -56,39 +56,53 @@ export default function CompanyPage({ catalog = companyCatalog }: CompanyPagePro
  </div>
 }
 
+type PackItem = CompanyCatalogEntry['questions'][number] & {topics?:string[]; scores?:Record<string,number>}
+const periods=[['all','All time'],['30d','Last 30 days'],['3m','Last 3 months'],['6m','Last 6 months'],['older','Over 6 months ago']]
+
 function CompanyQuestions({ company, completedIds, setCompletion }: { company: CompanyCatalogEntry; completedIds: Set<string>; setCompletion: (id: string, checked: boolean) => void }) {
+ const [period,setPeriod]=useState('all')
+ const [limit,setLimit]=useState(100)
+ const score=(question:PackItem)=>question.scores?.[period]
+ const tags=(question:PackItem)=>question.topics??[question.topic]
  const [query, setQuery] = useState('')
  const [topic, setTopic] = useState('')
  const [difficulty, setDifficulty] = useState('')
  const [sort, setSort] = useState('')
  const [status, setStatus] = useState('')
  const needle = query.trim().toLowerCase()
- const topics = [...new Set(company.questions.map(question => question.topic))].sort()
+ const topics = [...new Set(company.questions.flatMap(tags))].sort()
  const visible = company.questions.filter(question => {
-  return (!needle || [question.title, question.topic, question.pattern].some(part => part.toLowerCase().includes(needle))) &&
-   (!topic || question.topic === topic) && (!difficulty || question.difficulty === difficulty) &&
+  return (period==='all'||score(question)!=null) && (!needle || [question.title, question.topic, question.pattern].some(part => part.toLowerCase().includes(needle))) &&
+   (!topic || tags(question).includes(topic)) && (!difficulty || question.difficulty === difficulty) &&
    (!status || (status === 'complete' ? completedIds.has(question.id) : !completedIds.has(question.id)))
  })
+ if (sort==='') visible.sort((a,b)=>(score(b)??-1)-(score(a)??-1))
  if (sort === 'difficulty') visible.sort((left, right) => difficultyOrder[left.difficulty] - difficultyOrder[right.difficulty])
  if (sort === 'title') visible.sort((left, right) => left.title.localeCompare(right.title))
- const reset = () => { setQuery(''); setTopic(''); setDifficulty(''); setSort(''); setStatus('') }
+ const reset = () => { setPeriod('all'); setLimit(100); setQuery(''); setTopic(''); setDifficulty(''); setSort(''); setStatus('') }
 
  return <div className="company-catalog-panel">
-   <section className="company-filters" aria-label={`Filter ${company.name} questions`}>
+   <section className="company-filters" onChange={()=>setLimit(100)} aria-label={`Filter ${company.name} questions`}>
     <label className="company-catalog-search"><Search size={16} aria-hidden="true" /><input type="search" aria-label="Search questions" placeholder="Search questions" value={query} onChange={event => setQuery(event.target.value)} /></label>
+    <label>Time range<select aria-label="Time range" value={period} onChange={event=>setPeriod(event.target.value)}>{periods.map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label>
     <label>Topic<select aria-label="Topic" value={topic} onChange={event => setTopic(event.target.value)}><option value="">All topics</option>{topics.map(value => <option key={value}>{value}</option>)}</select></label>
     <label>Difficulty<select aria-label="Difficulty" value={difficulty} onChange={event => setDifficulty(event.target.value)}><option value="">All difficulties</option>{['Easy', 'Medium', 'Hard'].map(value => <option key={value}>{value}</option>)}</select></label>
-    <label>Order<select aria-label="Order" value={sort} onChange={event => setSort(event.target.value)}><option value="">Recommended order</option><option value="difficulty">Easiest first</option><option value="title">Title A to Z</option></select></label>
+    <label>Order<select aria-label="Order" value={sort} onChange={event => setSort(event.target.value)}><option value="">Highest frequency</option><option value="original">Original order</option><option value="difficulty">Easiest first</option><option value="title">Title A to Z</option></select></label>
     <label>Status<select aria-label="Status" value={status} onChange={event => setStatus(event.target.value)}><option value="">All questions</option><option value="complete">Completed</option><option value="incomplete">Not completed</option></select></label>
     <button onClick={reset}><RotateCcw size={14} aria-hidden="true"/>Reset filters</button>
    </section>
-   <div className="company-results-heading"><h2>Practice questions</h2><p role="status">Showing {visible.length} of {company.questions.length}</p></div>
-   {!company.questions.length ? <div className="company-empty"><h2>No practice questions yet</h2><p>This pack will appear here when its study sequence is ready.</p></div> : !visible.length ? <div className="company-empty"><h2>No questions match</h2><p>Try clearing one or more filters.</p><button onClick={reset}>Reset filters</button></div> : <ol className="company-question-list">
-    {visible.map(question => {
+   <p className="company-preview-note">Time ranges refer to the <a href="https://github.com/liquidslr/leetcode-company-wise-problems" target="_blank" rel="noopener noreferrer">June 2025 snapshot</a>. Frequency is a relative score out of 100. A dash means no score was reported.</p>
+   <div className="company-results-heading"><h2>Practice questions</h2><p role="status">Showing {Math.min(limit,visible.length)} of {visible.length}</p></div>
+   {!company.questions.length ? <div className="company-empty"><h2>No practice questions yet</h2><p>This pack will appear here when its study sequence is ready.</p></div> : !visible.length ? <div className="company-empty"><h2>{period!=='all'&&!company.questions.some(q=>score(q)!=null)?'No questions were reported for this period.':'No questions match'}</h2><p>Try clearing one or more filters.</p><button onClick={reset}>Reset filters</button></div> : <ol className="company-question-list">
+    {visible.slice(0,limit).map(question => {
      const complete = completedIds.has(question.id)
      return <li key={question.id} className={complete ? 'is-complete' : ''}>
       <input type="checkbox" className="company-question-check" aria-label={`Mark ${question.title} complete`} checked={complete} onChange={event => setCompletion(question.id, event.target.checked)} />
-      <div className="company-question-copy"><h3>{question.title}</h3><p>{question.topic} · {question.pattern}</p></div>
+      <div className="company-question-copy"><h3>{question.title}</h3><p>{[question.topic,question.pattern].filter(Boolean).join(' · ')}</p></div>
+      <span className="pack-frequency" title="Relative frequency in this period">
+       <span>Freq. {score(question)??'—'}</span>
+       <i aria-hidden="true"><b style={{width:(score(question)??0)+'%'}}/></i>
+      </span>
       <span className={`sheet-difficulty ${question.difficulty.toLowerCase()}`}>{question.difficulty}</span>
       <div className="company-question-links">
        {question.platformLinks.map(link => {
@@ -103,5 +117,6 @@ function CompanyQuestions({ company, completedIds, setCompletion }: { company: C
      </li>
     })}
    </ol>}
+   {visible.length>limit&&<button className="pack-more" onClick={()=>setLimit(n=>n+100)}>Show {Math.min(100,visible.length-limit)} more questions</button>}
  </div>
 }
