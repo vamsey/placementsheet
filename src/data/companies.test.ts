@@ -4,10 +4,10 @@ import { adminCompanyName, companyRegistry } from './companyRegistry'
 import { companyCollections } from '../features/sheet/companies'
 
 describe('optional private company data', () => {
- it('falls back to the same nine companies without a generated module', () => {
+ it('falls back to the same ten companies without a generated module', () => {
   const rows = companiesFromModules({})
   expect(rows.map(row => row.id)).toEqual(companyRegistry.map(row => row.id))
-  expect(rows).toHaveLength(9)
+  expect(rows).toHaveLength(10)
   expect(rows.every(row => row.questionRefs.length === 0)).toBe(true)
   expect(companyCollections.map(row => row.id)).toEqual(rows.map(row => row.id))
  })

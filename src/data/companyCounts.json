@@ -1,11 +1,42 @@
 {
-  "accenture": 92,
-  "amazon": 340,
-  "cognizant": 34,
-  "flipkart": 76,
-  "infosys": 143,
-  "microsoft": 330,
-  "tcs": 150,
-  "wipro": 16,
-  "zoho": 114
+  "tcs": {
+    "total": 266,
+    "base": 150
+  },
+  "infosys": {
+    "total": 261,
+    "base": 143
+  },
+  "wipro": {
+    "total": 20,
+    "base": 16
+  },
+  "accenture": {
+    "total": 125,
+    "base": 92
+  },
+  "cognizant": {
+    "total": 57,
+    "base": 34
+  },
+  "amazon": {
+    "total": 2016,
+    "base": 340
+  },
+  "microsoft": {
+    "total": 1378,
+    "base": 330
+  },
+  "flipkart": {
+    "total": 108,
+    "base": 76
+  },
+  "razorpay": {
+    "total": 11,
+    "base": 0
+  },
+  "zomato": {
+    "total": 30,
+    "base": 0
+  }
 }
