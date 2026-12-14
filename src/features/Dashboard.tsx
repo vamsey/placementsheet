@@ -18,7 +18,7 @@ const tabs = ['Due now','Upcoming','Bookmarks','Notes']
 
 export default function Dashboard({checkout=false}:{checkout?:boolean}) {
  if (checkout) return <main className="student pay">
-  <section><h1>Upgrade to Premium</h1><p>Get all nine company catalogs and track your progress across the sheet.</p>
+  <section><h1>Upgrade to Premium</h1><p>Get all ten company catalogs and track your progress across the sheet.</p>
   <Checkout/>
   <Link to="/sheet">Continue with the free sheet →</Link></section></main>
  return <Progress/>
@@ -68,7 +68,7 @@ function Progress() {
      <button onClick={()=>select(q)}>Record attempt</button>
      {problem.bookmarked&&<button onClick={()=>save(()=>writeBookmark(q.id,false))}>Remove bookmark</button>}
     </article>)}</section></div>
-   <aside><PracticeCalendar completions={completed}/><section><h2>Company practice</h2><p>Explore all nine Premium catalogs.</p><Link to="/checkout">Compare plans →</Link></section></aside>
+   <aside><PracticeCalendar completions={completed}/><section><h2>Company practice</h2><p>Explore all ten Premium catalogs.</p><Link to="/checkout">Compare plans →</Link></section></aside>
   </div>
   {selected&&<AttemptDialog title={selected.title} existing={latestAttempt(study.problems[selected.id])} onClose={()=>select(undefined)} onSave={input=>save(()=>{
    const next=recordAttempt(readStudyState(),selected.id,input)
