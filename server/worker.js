@@ -25,7 +25,14 @@ export async function authorize(request, slug, env={}) {
   }
   if(!pack.ok)return reply([401,403].includes(pack.status)?pack.status:503)
   const published=await pack.json()
-  return Array.isArray(published)?reply(200,{ids:published}):reply(503)
+  if(!Array.isArray(published))return reply(503)
+  const packData=typeof catalogs==='undefined'?undefined:catalogs[slug]
+  if(!packData?.rows)return reply(200,{ids:published})
+  // Respect removals from the original Supabase catalog and keep admin additions.
+  const original=new Set(packData.base)
+  const allowed=new Set(published)
+  const rows=packData.rows.filter(row=>!original.has(row.id)||allowed.has(row.id))
+  return reply(200,{ids:published,rows})
  } catch { return reply(503) }
 }
 export default {
