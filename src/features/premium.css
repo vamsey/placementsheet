@@ -1,7 +1,7 @@
-.ps-upgrade,.ps-plans{--gold:#ffae4c;--edge:#d8dbe0;--soft:#646973;--selected:#fff6e8}
-[data-theme=dark] :is(.ps-upgrade,.ps-plans){--edge:#393b3e;--soft:#b3b6bb;--selected:#30251a;color-scheme:dark}
-dialog.ps-upgrade{box-sizing:border-box;position:fixed;margin:auto;width:min(510px,94vw);padding:clamp(20px,4vw,34px);border:1px solid var(--edge);border-radius:20px;background:#fff;color:#191a1d;box-shadow:0 24px 90px #0004;text-align:left}
-[data-theme=dark] dialog.ps-upgrade{background:#191a1c;color:#fafafa}
+.ps-upgrade,.ps-plans{--gold:#5145df;--edge:#d8dbe0;--soft:#646973;--selected:#f3f2ff}
+[data-theme=dark] :is(.ps-upgrade,.ps-plans){--edge:#393b3e;--soft:#b3b6bb;--selected:#292745;color-scheme:dark}
+.ps-upgrade{box-sizing:border-box;margin:auto;width:min(510px,94vw);padding:clamp(20px,4vw,34px);border:1px solid var(--edge);border-radius:20px;background:#fff;color:#191a1d;box-shadow:0 24px 90px #0004;text-align:left}
+[data-theme=dark] .ps-upgrade{background:#191a1c;color:#fafafa}
 .ps-upgrade::backdrop{background:#060709ad;backdrop-filter:blur(5px)}
 .ps-upgrade .ps-dismiss{position:absolute;right:14px;top:14px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:transparent;color:var(--soft);cursor:pointer}
 .ps-dismiss:hover{background:#8882}
@@ -11,14 +11,40 @@ dialog.ps-upgrade{box-sizing:border-box;position:fixed;margin:auto;width:min(510
 .ps-upgrade p{margin:0;font-size:15px;line-height:1.55;color:var(--soft)}
 fieldset.ps-plans{min-width:0;margin:26px 0 18px;border:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:left}
 .ps-plans label{display:grid;position:relative;grid-template-columns:17px auto;align-items:center;gap:8px;cursor:pointer;border:1px solid var(--edge);border-radius:13px;padding:20px 14px 15px;font-size:15px;font-weight:600}
-.ps-plans label.picked{background:var(--selected);border-color:#ed992e;box-shadow:inset 0 0 0 1px #ed992e}
-.ps-plans input{width:16px;height:16px;accent-color:#dc831b;margin:0}
+.ps-plans label.picked{background:var(--selected);border-color:#6356ef;box-shadow:inset 0 0 0 1px #6356ef}
+.ps-plans input{width:16px;height:16px;accent-color:#5145df;margin:0}
 .ps-plans strong,.ps-plans small{grid-column:1/-1}
 .ps-plans strong{font-size:28px;letter-spacing:-.04em}
 .ps-plans s,.ps-plans label small{font:400 12px/1.4 system-ui;letter-spacing:0;color:var(--soft);text-transform:none}
 .ps-plans s{font-size:14px}
-.ps-plans em{position:absolute;top:-11px;right:9px;background:var(--gold);color:#231607;border-radius:6px;padding:4px 8px;font:650 11px system-ui}
-.ps-upgrade a.ps-upgrade-action,.student.pay button:enabled{display:block;text-align:center;background:#ffae4c;color:#201304;font-weight:700;border-radius:10px;padding:15px;cursor:pointer;opacity:1;text-decoration:none}
-.ps-upgrade-action:hover,.student.pay button:enabled:hover{filter:brightness(1.06)}
+.ps-plans em{position:absolute;top:-11px;right:9px;background:var(--gold);color:white;border-radius:6px;padding:4px 8px;font:650 11px system-ui}
+.ps-upgrade .ps-upgrade-action{display:block;text-align:center;background:#5145df;color:white;font-weight:700;border-radius:10px;padding:15px;cursor:pointer;opacity:1;text-decoration:none}
+.ps-upgrade-action:hover,.ps-upgrade button:enabled:hover{filter:brightness(1.06)}
 .ps-upgrade footer{text-align:center;margin-top:13px;color:var(--soft);font-size:12px}
 @media(max-width:430px){fieldset.ps-plans{grid-template-columns:1fr;gap:16px}.ps-plans label{grid-template-columns:17px 1fr auto;padding:16px 12px}.ps-plans strong{grid-column:3;grid-row:1/3;font-size:22px}.ps-plans small{grid-column:2}}
+
+dialog.ps-upgrade{position:fixed;max-height:94dvh}
+.ps-payment{padding:clamp(18px,5vh,60px) 0 48px}
+.ps-payment .ps-upgrade{box-shadow:0 15px 55px #28236b14}
+.ps-upgrade{--pad:clamp(20px,4vw,34px);padding:var(--pad);overflow:hidden auto}
+.ps-banner{margin:calc(-1 * var(--pad)) calc(-1 * var(--pad)) 21px;padding:26px var(--pad);color:white;background:radial-gradient(circle at 97% 120%,#a794ff 0%,transparent 48%),repeating-radial-gradient(circle at 103% 120%,transparent 0 15px,#ffffff18 16px 17px),linear-gradient(115deg,#211b68,#5145df 76%)}
+.ps-banner .ps-tier{color:white;font-size:14px}
+.ps-tier svg,.ps-success svg:first-child{color:#ffda78}
+.ps-banner :is(h1,h2){margin:14px 0 18px;color:white;font-size:clamp(24px,5vw,32px);letter-spacing:-.045em;line-height:1.12;font-weight:750}
+.ps-upgrade .ps-dismiss{background:#ffffff21;color:white;border:0}
+.ps-upgrade .ps-dismiss:hover{background:#ffffff40}
+.ps-logos,.ps-upgrade footer,.ps-upgrade .ps-upgrade-action{display:flex;align-items:center;gap:7px;justify-content:center}
+.ps-logos{justify-content:start;font-size:13px;font-weight:600}
+.ps-logo{display:grid;place-items:center;background:white;border-radius:10px;width:36px;height:34px}
+.ps-logo img{object-fit:contain}
+.ps-upgrade .ps-upgrade-action{width:100%;border:0;background:linear-gradient(105deg,#4538ce,#6852f4);box-shadow:0 6px 14px #5145df30;font-size:16px;box-sizing:border-box}
+.ps-upgrade button:disabled{opacity:.6;cursor:wait}
+.ps-return,.ps-upgrade p[role=status]:not(:empty){display:block;text-align:center;font-size:13px;margin-top:15px;overflow-wrap:anywhere}
+.ps-return{color:inherit}
+.ps-success{text-align:center}
+.ps-success p{margin-bottom:22px}
+@media(prefers-reduced-motion:no-preference){
+.ps-success .ps-banner>svg{animation:celebrate .65s ease-out}
+@keyframes celebrate{from{transform:scale(.3) rotate(-35deg)}65%{transform:scale(1.25) rotate(10deg)}}
+}
+@media(max-width:370px){.ps-logos{gap:4px}.ps-logo{width:31px}.ps-tier{max-width:80%}}

@@ -17,10 +17,7 @@ const questions = generalQuestionCatalog.filter(q=>topics.has(q.topicId))
 const tabs = ['Due now','Upcoming','Bookmarks','Notes']
 
 export default function Dashboard({checkout=false}:{checkout?:boolean}) {
- if (checkout) return <main className="student pay">
-  <section><h1>Upgrade to Premium</h1><p>Get all ten company catalogs and track your progress across the sheet.</p>
-  <Checkout/>
-  <Link to="/sheet">Continue with the free sheet →</Link></section></main>
+ if (checkout) return <main className="ps-payment"><section className="ps-upgrade"><Checkout/></section></main>
  return <Progress/>
 }
 function load() {
