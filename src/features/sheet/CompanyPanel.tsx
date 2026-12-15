@@ -24,7 +24,7 @@ export default function CompanyPanel({ collections, onSelect }: Props) {
      const content = <>
       <CompanyMark className="company-avatar" id={company.id} />
       <span className="company-entry-name">{company.name}</span>
-      <span className="company-question-count">{company.questionCount ?? company.questionIds.length}<span className="sr-only"> questions</span></span>
+      <span className="company-question-count">{(company.questionCount ?? company.questionIds.length).toLocaleString('en-IN')}<span className="sr-only"> questions</span></span>
       <ChevronRight size={12} aria-hidden="true" />
      </>
      if (company.href) return <a key={company.id} className={className} href={company.href}>{content}</a>
