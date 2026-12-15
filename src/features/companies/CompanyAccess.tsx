@@ -1,5 +1,5 @@
-import {Crown,X} from 'lucide-react'
-import {Plans} from '../Checkout'
+import {X} from 'lucide-react'
+import {Plans,PremiumIntro} from '../Checkout'
 import {useRef} from 'react'
 import {useNavigate} from 'react-router'
 import AccountMenu from './AccountMenu'
@@ -83,17 +83,15 @@ function Gate({company}: {company: typeof companyCatalog[number]}) {
   
   <header className="company-pages-header"><Link to="/" aria-label="PlacementSheet home"><Brand /></Link><nav><Link to="/sheet">Free DSA sheet</Link><Link to="/companies">All companies</Link></nav><AccountMenu login={'/signin?company='+company.id}/></header>
   <main className="company-pages-main company-detail-layout">
-   <section className="company-detail-hero"><CompanyMark className="company-detail-mark" id={company.id}/><h1>{company.name} DSA questions</h1><p>{company.questionCount} practice questions</p></section>
+   <section className="company-detail-hero"><CompanyMark className="company-detail-mark" id={company.id}/><h1>{company.name} DSA questions</h1><p>{company.questionCount?.toLocaleString('en-IN')} practice questions</p></section>
    {access.state==='loading'&&<p role="status">Checking your access…</p>}
    {access.state==='error'&&<button onClick={()=>setAttempt(n=>n+1)}>Retry loading catalog</button>}
    <dialog ref={modal} className="ps-upgrade" aria-labelledby="upgrade-title" onCancel={()=>navigate('/companies',{replace:true})}>
     <button className="ps-dismiss" aria-label="Close" onClick={()=>navigate('/companies',{replace:true})}><X size={19}/></button>
-    <div className="ps-tier"><Crown size={17}/> PlacementSheet Premium</div>
-    <h2 id="upgrade-title">Upgrade to Premium</h2>
-    <p>Practice all {company.questionCount} {company.name} questions and get access to the other nine company catalogs. Shared problems sync with the free sheet.</p>
+    <PremiumIntro company={company.name}/>
     <Plans plan={plan} select={select}/>
     <Link className="ps-upgrade-action" to={(access.state==='anonymous'?'/signin?from=checkout&':'/checkout?')+'plan='+plan+'&pack='+company.slug}>
-     {access.state==='anonymous'?'Sign in to upgrade':'Upgrade to Premium'} · {plan==='monthly'?'₹49':'₹99'}
+     {access.state==='anonymous'?'Sign in to upgrade':'Continue to checkout'} · {plan==='monthly'?'₹49':'₹99'}
     </Link>
     <footer>One payment · No auto-renewal</footer>
    </dialog>

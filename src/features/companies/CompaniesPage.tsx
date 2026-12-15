@@ -23,7 +23,7 @@ export default function CompaniesPage({ catalog = companyCatalog }: { catalog?: 
     {catalog.map(company => <article className="company-card" key={company.id}>
      <CompanyMark className="company-card-mark" id={company.id} />
      <div><h2>{company.name}</h2><p>{company.description}</p></div>
-     <p className="company-card-count">{`${(company.questionCount ?? company.questions.length)} practice questions`}</p>
+     <p className="company-card-count">{`${(company.questionCount ?? company.questions.length).toLocaleString('en-IN')} practice questions`}</p>
      <Link to={`/companies/${company.slug}`} aria-label={`Explore ${company.name} DSA preparation`}>Explore {company.name}<ArrowRight size={16} aria-hidden="true"/></Link>
     </article>)}
    </section>
