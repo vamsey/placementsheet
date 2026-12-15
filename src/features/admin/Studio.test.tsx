@@ -12,9 +12,10 @@ it('does not show admin controls to an unauthorized session',async()=>{
  expect(screen.queryByText('Add question')).toBeNull()
 })
 it('separates guest counts and can publish to a selected company',async()=>{
- mocks.rpc.mockResolvedValueOnce({data:{rows:[],base:{},accounts:[],guests:{month:16,day:2,week:5}}}).mockResolvedValueOnce({error:null})
+ mocks.rpc.mockResolvedValueOnce({data:{rows:[],base:{},accounts:[],guests:{month:16,day:2,week:5}}}).mockResolvedValueOnce({data:{Visitors:27}}).mockResolvedValueOnce({error:null})
  render(<Studio/>)
  expect(await screen.findByText('Guest browsers')).toBeVisible()
+ expect(await screen.findByText('Visitors')).toBeVisible()
  expect(screen.getByText('16')).toBeVisible()
  fireEvent.click(screen.getByRole('button',{name:'Question manager'}))
  fireEvent.click(screen.getByRole('button',{name:/Amazon · 0/}))

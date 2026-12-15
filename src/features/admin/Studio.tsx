@@ -45,6 +45,22 @@ export default function Studio(){
   </>}
  </div>
 }
+function Growth(){
+ const [metrics,setMetrics]=useState<Record<string,string|number>>()
+ useEffect(()=>{
+  void emailClient().then(async client=>{
+   const {data,error}=await client.rpc('ps_growth')
+   setMetrics(error?{}:data)
+  }).catch(()=>setMetrics({}))
+ },[])
+ return <section aria-label="Conversion analytics">
+  <h2>Last 30 days</h2>
+  <p>Visitors are unique browsers. Conversion measures signed-in checkout accounts that went on to pay. Test purchases are excluded.</p>
+  <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(156px,1fr))',gap:10,margin:'16px 0'}}>
+   {!metrics?'Loading analytics…':!Object.keys(metrics).length?'Analytics unavailable':Object.entries(metrics).map(([label,value])=><div key={label} style={{background:'#f2f1ff',borderRadius:14,padding:16,color:'#30266a'}}>{label}<strong style={{display:'block',fontSize:25}}>{value}</strong></div>)}
+  </div>
+ </section>
+}
 function Audience({data}:{data:Snapshot}){
  const [filter,setFilter]=useState(0)
  const [query,setQuery]=useState('')
@@ -52,7 +68,7 @@ function Audience({data}:{data:Snapshot}){
  const [period,setPeriod]=useState<'day'|'week'|'month'>('month')
  const groups=[data.accounts,data.accounts.filter(a=>a.verified&&a.login),data.accounts.filter(a=>a.premium),data.accounts.filter(a=>!a.verified)]
  const list=groups[filter].filter(a=>[a.name,a.email].join(' ').toLowerCase().includes(query.trim().toLowerCase()))
- return <main className="admin-main">
+ return <main className="admin-main"><Growth/>
   <div className="admin-title-row"><div><p className="admin-eyebrow">PLACEMENTSHEET · OWNER</p><h1>Audience</h1><p>Accounts and anonymous activity are measured separately.</p></div><button className="admin-button" onClick={()=>location.reload()}>Refresh</button></div>
   <section className="studio-guest"><div><p>Guest browsers</p><strong>{data.guests[period]}</strong></div>
    <p>Distinct browsers seen while signed out. A browser can later sign in. Counts start at deployment and exclude visitors who opt out. These are estimates, not individual identities.</p>
