@@ -7,9 +7,9 @@ export function Plans({plan,select,disabled=false}:{plan:string,select:(p:string
    return <label key={id} className={plan===id?'picked':''}>
     <input type="radio" name="membership" checked={plan===id} onChange={()=>select(id)}/>
     <span>{forever?'Lifetime':'Monthly'}</span>
-    <strong>{forever?'₹99':'₹49'} <s>{forever?'₹299':'₹99'}</s></strong>
+    <strong>{forever?'₹99':'₹49'} <s>{forever?'₹499':'₹99'}</s></strong>
     <small>{forever?'Pay once, keep access':'One month of access'}</small>
-    {forever&&<em>Best value</em>}
+    {forever&&<em>Winter Offer</em>}
    </label>
   })}
  </fieldset>
