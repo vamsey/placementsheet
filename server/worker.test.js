@@ -15,3 +15,24 @@ it.each([[false,200,401],[true,403,403],[true,200,200],[true,500,503]])('checks 
  expect(api).toHaveBeenCalledTimes(confirmed?2:1)
  if(confirmed)expect(api).toHaveBeenLastCalledWith(expect.stringContaining('/rpc/ps_pack'),expect.objectContaining({body:JSON.stringify({company:'amazon'}),headers:expect.objectContaining({authorization:'Bearer test'})}))
 })
+
+it('limits every public preview to five distinct problems and keeps the rest private',async()=>{
+ const {default:packs}=await import('./catalogs.json')
+ vi.stubGlobal('catalogs',packs)
+ for(const slug of Object.keys(packs)){
+  const res=await worker.fetch(new Request('https://placementsheet.pages.dev/api/preview/'+slug+'?limit=999'))
+  const data=await res.json()
+  expect(Object.keys(data)).toEqual(['rows'])
+  expect(data.rows).toHaveLength(5)
+  expect(new Set(data.rows.map(row=>row.slug)).size).toBe(5)
+  expect((await authorize(new Request(request.url),slug)).status).toBe(401)
+ }
+})
+it('sets the company canonical and indexes only public pages',async()=>{
+ const env={ASSETS:{fetch:()=>new Response('<title>Default</title><link rel="canonical" href="/"/>',{headers:{'content-type':'text/html'}})}}
+ vi.stubGlobal('catalogs',{amazon:{rows:[]}})
+ const load=p=>worker.fetch(new Request('https://placementsheet.pages.dev'+p),env)
+ expect(await (await load('/companies/amazon')).text()).toContain('href="https://placementsheet.pages.dev/companies/amazon"')
+ expect((await load('/admin')).headers.get('X-Robots-Tag')).toBe('noindex')
+ expect((await (await load('/sitemap.xml')).text()).match(/<loc>/g)).toHaveLength(13)
+})

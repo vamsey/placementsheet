@@ -35,10 +35,60 @@ export async function authorize(request, slug, env={}) {
   return reply(200,{ids:published,rows})
  } catch { return reply(503) }
 }
+const origin='https://placementsheet.pages.dev'
+const names={amazon:'Amazon',microsoft:'Microsoft',tcs:'TCS',infosys:'Infosys',wipro:'Wipro',accenture:'Accenture',cognizant:'Cognizant',razorpay:'Razorpay',zomato:'Zomato',flipkart:'Flipkart'}
+const pages={
+ '/':['PlacementSheet | Free DSA practice for placements','Study data structures and algorithms, track progress and try five free interview questions per company.'],
+ '/sheet':['Free A-Z DSA practice sheet | PlacementSheet','Practice arrays, trees, graphs and dynamic programming. Track solved problems and plan your revision.'],
+ '/companies':['Company-wise DSA questions | PlacementSheet','Preview five coding problems per company and explore placement preparation for Amazon, TCS, Microsoft and more.']
+}
+for(const [slug,name] of Object.entries(names)){
+ pages['/companies/'+slug]=[name+' DSA interview questions | PlacementSheet','Try five free '+name+' coding problems. Explore topics, difficulty and frequency, and track your interview preparation.']
+}
+function preview(slug){
+ const rows=catalogs[slug].rows
+ const picked=new Set()
+ for(const level of ['Easy','Medium','Hard']){
+  const row=rows.find(r=>r.difficulty===level)
+  if(row)picked.add(row)
+ }
+ for(const row of rows){
+  if(picked.size>=5)break
+  picked.add(row)
+ }
+ return [...picked]
+}
+async function publicPage(request,env,path){
+ const plain={'content-type':'text/plain; charset=utf-8'}
+ if(path==='/googlee2bfd022678e1ef6.html')return new Response('google-site-verification: googlee2bfd022678e1ef6.html',{headers:plain})
+ if(path==='/robots.txt')return new Response('User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml',{headers:plain})
+ if(path==='/sitemap.xml')return new Response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+Object.keys(pages).map(p=>'<url><loc>'+origin+p+'</loc></url>').join('')+'</urlset>',{headers:{'content-type':'application/xml'}})
+ const response=await env.ASSETS.fetch(request)
+ if(!response.headers.get('content-type')?.includes('text/html')||request.method!=='GET')return response
+ const route=path.replace(/\/$/,'')||'/'
+ const headers=new Headers(response.headers)
+ headers.delete('etag')
+ headers.delete('content-length')
+ if(!Object.hasOwn(pages,route)){
+  headers.set('X-Robots-Tag','noindex')
+  return new Response(response.body,{status:response.status,headers})
+ }
+ const [title,description]=pages[route]
+ const slug=route.split('/')[2]
+ const sample=slug?'<ul>'+preview(slug).map(row=>'<li>'+row.title.replaceAll('&','&amp;').replaceAll('<','&lt;')+'</li>').join('')+'</ul>':''
+ const html=(await response.text()).replace(/<title>.*?<\/title>/,'<title>'+title+'</title>')
+  .replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*/g,'$1'+description)
+  .replace(/(<meta property="og:title" content=")[^"]*/,'$1'+title)
+  .replace(/(<link rel="canonical" href="|<meta property="og:url" content=")[^"]*/g,'$1'+origin+route)
+  .replace('<div id="root"></div>','<div id="root"><h1>'+title.split(' | ')[0]+'</h1><p>'+description+'</p>'+sample+'</div>')
+ return new Response(html,{status:response.status,headers})
+}
 export default {
  async fetch(request, env) {
   const path = new URL(request.url).pathname
-  if (!path.startsWith('/api/')) return env.ASSETS.fetch(request)
+  if (!path.startsWith('/api/')) return publicPage(request,env,path)
+  const sample=/^[/]api[/]preview[/]([a-z0-9-]+)$/.exec(path)?.[1]
+  if(sample && request.method==='GET')return Object.hasOwn(catalogs,sample)?reply(200,{rows:preview(sample)}):reply(404)
   const action = /^[/]api[/]payments[/](config|status|order|verify|webhook)$/.exec(path)?.[1]
   if (action) return request.method === (['status','config'].includes(action)?'GET':'POST') ? checkout(request,env,action) : reply(405)
   if (request.method !== 'GET') return reply(405)
