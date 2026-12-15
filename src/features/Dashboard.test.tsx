@@ -7,7 +7,7 @@ import {writeAttempt,writeBookmark} from './sheet/studyState'
 
 it('shows the one-month launch total without enabling payment',()=>{
  render(<MemoryRouter><Dashboard checkout/></MemoryRouter>)
- expect(screen.getByText('₹299').tagName).toBe('S')
+ expect(screen.getByText('₹499').tagName).toBe('S')
  expect(screen.getByRole('button',{name:/Pay ₹49/})).toBeDisabled()
 })
 it('shows a due attempt, its note and bookmark',()=>{
