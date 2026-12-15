@@ -134,7 +134,7 @@ export default function Landing() {
     <div>
      <p className="ps-kicker">PlacementSheet Premium</p>
      <h2 id="ps-company-title">Choose your plan</h2>
-     <p>Monthly <s>₹99</s> <b>₹49</b> · Lifetime <s>₹299</s> <b>₹99</b><br/>All ten catalogs. No auto-renewal. Mark questions complete in the pack or the free sheet to track your progress in both.</p>
+     <p>Monthly <s>₹99</s> <b>₹49</b> · Lifetime Winter Offer <s>₹499</s> <b>₹99</b><br/>All ten catalogs. No auto-renewal. Mark questions complete in the pack or the free sheet to track your progress in both.</p>
      <Link className="ps-text-link" to="/checkout">Compare Premium plans <ArrowRight size={18} /></Link>
     </div>
     <CompanyPreview />
