@@ -12,9 +12,9 @@ import './companies.css'
 
 const difficultyOrder: Record<Difficulty, number> = { Easy: 0, Medium: 1, Hard: 2 }
 
-type CompanyPageProps = { catalog?: CompanyCatalogEntry[] }
+type CompanyPageProps = { catalog?: CompanyCatalogEntry[]; unlock?:()=>void }
 
-export default function CompanyPage({ catalog = companyCatalog }: CompanyPageProps) {
+export default function CompanyPage({ catalog = companyCatalog, unlock }: CompanyPageProps) {
 
  const { slug } = useParams<{ slug: string }>()
  const company = getCompanyBySlug(catalog, slug)
@@ -38,7 +38,7 @@ export default function CompanyPage({ catalog = companyCatalog }: CompanyPagePro
     <section className="company-detail-hero" aria-labelledby="company-title">
      <CompanyMark className="company-detail-mark" id={company.id} />
      <h1 id="company-title">{company.name} DSA questions</h1>
-     <p className="company-free-badge">Premium active</p>
+     <p className="company-free-badge">{unlock?'Free preview':'Premium active'}</p>
      <p className="company-detail-count">{count.toLocaleString('en-IN')} {count === 1 ? 'practice question' : 'practice questions'}</p>
      <p className="company-detail-note">Curated by PlacementSheet using third-party company question lists.</p>
      <div className="company-progress-card">
@@ -49,6 +49,7 @@ export default function CompanyPage({ catalog = companyCatalog }: CompanyPagePro
     </section>
     <div>
      {saveError && <p role="alert" className="company-empty">Your latest changes could not be saved. Check browser storage and try again.</p>}
+     {unlock&&<div className="preview-offer"><div><strong>Try {count} questions for free</strong><p>Premium unlocks all {company.questionCount?.toLocaleString('en-IN')} {company.name} questions and every other catalog.</p></div><button onClick={unlock}>Unlock all questions</button></div>}
      <CompanyQuestions key={company.id} company={company} completedIds={completedIds} setCompletion={setCompletion} />
     </div>
    </div>

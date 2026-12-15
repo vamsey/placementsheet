@@ -1,6 +1,6 @@
 import {accountFetch} from './emailAuth'
 import { useEffect, useId, useRef, useState } from 'react'
-import { BookOpen, Building2, CircleCheck, Crown, LayoutDashboard, LogOut } from 'lucide-react'
+import { Gift, BookOpen, Building2, CircleCheck, Crown, LayoutDashboard, LogOut } from 'lucide-react'
 import { currentStudent, useSyncStatus } from '../sheet/studyStorage'
 import { emailClient, signOut } from './emailAuth'
 import './account.css'
@@ -35,6 +35,7 @@ export default function AccountMenu({login='/signin'}:{login?:string}) {
  const [open,setOpen]=useState(false)
  const [busy,setBusy]=useState(false)
  const [error,setError]=useState('')
+ const [invite,setInvite]=useState("")
  const [plan,setPlan]=useState('')
  const box=useRef<HTMLDivElement>(null)
  const trigger=useRef<HTMLButtonElement>(null)
@@ -80,14 +81,25 @@ export default function AccountMenu({login='/signin'}:{login?:string}) {
    aria-label={'Account for '+name} aria-expanded={open} aria-controls={open?panel:undefined} title={'Signed in as '+name}>{initial}</button>
   {open&&<div className="ps-profile" id={panel} role="group" aria-label="Your account">
    <div className="ps-identity">
-    <strong>{name}</strong><span>{user.email}</span>
+    <b className="profile-monogram" aria-hidden="true">{initial}</b><strong>{name}</strong><span>{user.email}</span>
     <small><CircleCheck size={14}/> Signed in{owner?' · Admin · Lifetime Premium':plan&&' · '+plan}</small>
-    <span>{status}</span>
+    </div><div className="profile-sync"><CircleCheck size={14}/>{status}
    </div>
    <a href="/dashboard"><LayoutDashboard size={16}/>Dashboard & revision</a>
    <a href="/sheet"><BookOpen size={16}/>DSA sheet</a>
    <a href="/companies"><Building2 size={16}/>Company catalogs</a>
    {!owner&&plan==='Free plan'&&<a href="/checkout"><Crown size={16}/>Explore Premium</a>}
+   {!owner&&plan&& !plan.includes('Lifetime')&&<>
+    <button className="invite-action" type="button" onClick={async()=>{
+     try{
+      const {data,error}=await (await emailClient()).rpc('ps_invite')
+      if(error||!data)throw Error()
+      const link=location.origin+'/?ref='+data
+      try{await navigator.clipboard.writeText(link);setInvite('Invite link copied')}catch{setInvite(link)}
+     }catch{setInvite('Could not create a link. Try again.')}
+    }}><Gift size={17}/><span>Invite a friend<strong>Earn 7 Premium days on their first purchase</strong></span></button>
+    {invite&&<p role="status" className="invite-message">{invite}</p>}
+   </>}
    <button type="button" disabled={busy} onClick={()=>void logout()}><LogOut size={16}/>{busy?'Signing out…':'Sign out'}</button>
    {error&&<p role="alert">{error}</p>}
   </div>}

@@ -1,7 +1,7 @@
 import {X} from 'lucide-react'
 import {Plans,PremiumIntro} from '../Checkout'
 import {useRef} from 'react'
-import {useNavigate} from 'react-router'
+
 import AccountMenu from './AccountMenu'
 import { useEffect, useState } from 'react'
 import Brand from '../../components/Brand'
@@ -11,7 +11,7 @@ import { companyCatalog, generalQuestionCatalog } from './companyCatalog'
 import CompanyPage from './CompanyPage'
 import type { Question } from '../../domain/types'
 
-import { accountFetch } from './emailAuth'
+import { accountFetch,emailClient } from './emailAuth'
 
 const byId = new Map(generalQuestionCatalog.map(q => [q.id, q]))
 type SourceRow={id:string;slug:string;title:string;difficulty:Question['difficulty'];topics:string[];scores:Record<string,number>}
@@ -48,15 +48,9 @@ export default function CompanyAccess() {
 function Gate({company}: {company: typeof companyCatalog[number]}) {
  const [access, setAccess] = useState<Access>({state:'loading'})
  const modal=useRef<HTMLDialogElement>(null)
- const navigate=useNavigate()
+ const [preview,setPreview]=useState<Question[]>([])
  const [plan,select]=useState('monthly')
- useEffect(()=>{
-  const el=modal.current
-  if(el && (access.state==='anonymous'||access.state==='unclaimed')){
-   el.showModal()
-   return ()=>el.close()
-  }
- },[access.state])
+
  const [attempt, setAttempt] = useState(0)
  const path = '/companies/' + company.slug
  useEffect(() => {
@@ -65,8 +59,16 @@ function Gate({company}: {company: typeof companyCatalog[number]}) {
    setAccess({state:'loading'})
    try {
     const response = await accountFetch('/api' + path, {signal:controller.signal, cache:'no-store'})
-    if (response.status === 401) return setAccess({state:'anonymous'})
-    if (response.status === 403) return setAccess({state:'unclaimed'})
+    if(response.status===401||response.status===403){
+     const sample=await fetch('/api/preview/'+company.slug,{signal:controller.signal})
+     if(!sample.ok)throw Error()
+     void emailClient().then(async client=>{
+      const visitor=localStorage.getItem('ps-browser')
+      if(visitor&&navigator.doNotTrack!=='1')await client.rpc('ps_track',{visitor,step:'preview'})
+     }).catch(()=>{})
+     setPreview(mergePack([], (await sample.json()).rows))
+     return setAccess({state:response.status===401?'anonymous':'unclaimed'})
+    }
     if (!response.ok) throw Error()
     const {ids,rows} = await response.json() as {ids:string[];rows?:SourceRow[]}
     const questions=mergePack(ids,rows)
@@ -79,22 +81,23 @@ function Gate({company}: {company: typeof companyCatalog[number]}) {
   return () => controller.abort()
  }, [path, attempt])
  if (access.state === 'active') return <CompanyPage catalog={[{...company, questions:access.questions}]} />
- return <div className="company-pages-app company-detail-page">
+ if(access.state==="loading"||access.state==="error")return <div className="company-pages-app company-detail-page">
   
   <header className="company-pages-header"><Link to="/" aria-label="PlacementSheet home"><Brand /></Link><nav><Link to="/sheet">Free DSA sheet</Link><Link to="/companies">All companies</Link></nav><AccountMenu login={'/signin?company='+company.id}/></header>
   <main className="company-pages-main company-detail-layout">
    <section className="company-detail-hero"><CompanyMark className="company-detail-mark" id={company.id}/><h1>{company.name} DSA questions</h1><p>{company.questionCount?.toLocaleString('en-IN')} practice questions</p></section>
    {access.state==='loading'&&<p role="status">Checking your access…</p>}
    {access.state==='error'&&<button onClick={()=>setAttempt(n=>n+1)}>Retry loading catalog</button>}
-   <dialog ref={modal} className="ps-upgrade" aria-labelledby="upgrade-title" onCancel={()=>navigate('/companies',{replace:true})}>
-    <button className="ps-dismiss" aria-label="Close" onClick={()=>navigate('/companies',{replace:true})}><X size={19}/></button>
+  </main></div>
+ return <>
+  <CompanyPage catalog={[{...company,questions:preview}]} unlock={()=>modal.current?.showModal()}/>
+   <dialog ref={modal} className="ps-upgrade" aria-labelledby="upgrade-title">
+    <button className="ps-dismiss" aria-label="Close" onClick={()=>modal.current?.close()}><X size={19}/></button>
     <PremiumIntro company={company.name}/>
     <Plans plan={plan} select={select}/>
     <Link className="ps-upgrade-action" to={(access.state==='anonymous'?'/signin?from=checkout&':'/checkout?')+'plan='+plan+'&pack='+company.slug}>
      {access.state==='anonymous'?'Sign in to upgrade':'Continue to checkout'} · {plan==='monthly'?'₹49':'₹99'}
     </Link>
     <footer>One payment · No auto-renewal</footer>
-   </dialog>
-  </main>
- </div>
+   </dialog></>
 }

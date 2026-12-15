@@ -120,3 +120,7 @@
 .company-question-list .sheet-difficulty{grid-column:4}
 .company-question-links{grid-column:5;grid-row:1}
 }
+
+.preview-offer{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:20px;margin-bottom:18px;background:linear-gradient(115deg,#26206c,#574ae7);color:white;border-radius:16px}
+.preview-offer p{margin:5px 0 0;font-size:13px;color:#efedff}
+.preview-offer button{padding:11px 15px;background:white;color:#4234bf;border-radius:10px;font-weight:700;cursor:pointer}
