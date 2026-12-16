@@ -302,3 +302,9 @@
 .sheet-notebook time { font-size:.85rem; }
 .sheet-notebook p { white-space:pre-wrap; overflow-wrap:anywhere; margin:8px 0 12px; }
 .sheet-notebook button { min-height:36px; color:inherit; text-decoration:underline; }
+
+.sheet-app .upcoming-video{position:relative;cursor:pointer;overflow:visible}
+.sheet-app .upcoming-video:hover,.sheet-app .upcoming-video:focus-visible{border-color:var(--accent)}
+.upcoming-video [role=tooltip]{position:absolute;z-index:5;bottom:calc(100% + 7px);left:50%;transform:translateX(-50%);background:#191933;color:#fff;border-radius:7px;padding:5px 9px;font:600 12px/1.4 system-ui;white-space:nowrap;pointer-events:none;box-shadow:0 3px 12px #12142522}
+.upcoming-video [role=tooltip]::after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:#191933}
+@media(pointer:coarse){.sheet-app .upcoming-video{min-width:40px;min-height:40px}}

@@ -1,6 +1,6 @@
 import AccountMenu from '../companies/AccountMenu'
 import { account, useSyncStatus } from './studyStorage'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useId, useMemo, useState } from 'react'
 import { ArrowRight, ArrowUpRight, Bookmark, BookmarkCheck, ChevronDown, ChevronRight, Info, Moon, RotateCcw, Search, Sun } from 'lucide-react'
 import Brand from '../../components/Brand'
 import CompanyPanel from './CompanyPanel'
@@ -287,7 +287,7 @@ export default function Sheet() {
          </div>
          <div className="sheet-row-actions" role="group" aria-label={`Resources and actions for ${item.title}`}>
           <span className="sheet-action-cell" data-column="Resource">
-           {item.youtube ? <a className="sheet-video-placeholder" aria-label={`Watch ${item.title} on YouTube`} title="Watch on YouTube" href={item.youtube} target="_blank" rel="noopener noreferrer"><img src="/platforms/youtube.svg" width="20" height="14" alt="" /></a> : <span className="sheet-video-placeholder" role="img" aria-label="YouTube resource coming soon" title="YouTube resource coming soon"><img src="/platforms/youtube.svg" width="20" height="14" alt="" /></span>}
+           {item.youtube ? <a className="sheet-video-placeholder" aria-label={`Watch ${item.title} on YouTube`} title="Watch on YouTube" href={item.youtube} target="_blank" rel="noopener noreferrer"><img src="/platforms/youtube.svg" width="20" height="14" alt="" /></a> : <UpcomingVideo />}
           </span>
           <span className="sheet-action-cell sheet-practice-cell" data-column="Practice">
           {item.link && <a className={`sheet-provider ${item.provider}`} onClick={() => rememberQuestion(item.id)} href={item.link.url} target="_blank" rel="noopener noreferrer" title={item.link.kind === 'search' ? 'Search GeeksforGeeks' : item.provider === 'lc' ? 'Open on LeetCode' : 'Open on GeeksforGeeks'} aria-label={`${item.link.kind === 'search' ? 'Search GeeksforGeeks' : item.provider === 'lc' ? 'LeetCode' : 'GeeksforGeeks'}: ${item.title}`}><img src={item.provider === 'lc' ? platformLogos.lc : platformLogos.gfg} width="20" height="20" alt="" /></a>}
@@ -323,3 +323,25 @@ export default function Sheet() {
 
 
 
+
+function UpcomingVideo() {
+ const tip = useId()
+ const [show,setShow] = useState(false)
+ const [tap,setTap] = useState(0)
+ useEffect(()=>{
+  if(!tap)return
+  const timer=window.setTimeout(()=>setTap(0),1900)
+  return ()=>window.clearTimeout(timer)
+ },[tap])
+ const close=()=>{setShow(false);setTap(0)}
+ return <button type="button" className="sheet-video-placeholder upcoming-video"
+  aria-label="YouTube resource coming soon" aria-describedby={show||tap?tip:undefined}
+  onPointerEnter={event=>{if(event.pointerType==='mouse')setShow(true)}}
+  onPointerLeave={event=>{if(event.pointerType==='mouse')close()}}
+  onFocus={event=>{if(event.currentTarget.matches(':focus-visible'))setShow(true)}}
+  onBlur={close} onKeyDown={event=>{if(event.key==='Escape')close()}}
+  onClick={()=>setTap(n=>n+1)}>
+  <img src="/platforms/youtube.svg" width="20" height="14" alt=""/>
+  {(show||tap>0)&&<span id={tip} role="tooltip">Coming soon</span>}
+ </button>
+}

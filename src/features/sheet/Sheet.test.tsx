@@ -84,7 +84,11 @@ describe('Imported DSA sheet', () => {
 
   fireEvent.change(screen.getByRole('searchbox', { name: 'Search questions' }), { target: { value: 'Count digits' } })
   const noVideoRow = screen.getByText('Count digits').closest('li')!
-  expect(within(noVideoRow).getByRole('img', { name: 'YouTube resource coming soon' })).toBeVisible()
+  const upcoming = within(noVideoRow).getByRole('button', { name: 'YouTube resource coming soon' })
+  fireEvent.click(upcoming)
+  expect(within(upcoming).getByRole('tooltip')).toHaveTextContent('Coming soon')
+  fireEvent.keyDown(upcoming,{key:'Escape'})
+  expect(within(upcoming).queryByRole('tooltip')).toBeNull()
   expect(within(noVideoRow).queryByRole('link', { name: /YouTube/i })).not.toBeInTheDocument()
  })
 
