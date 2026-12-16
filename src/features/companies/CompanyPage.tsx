@@ -1,6 +1,6 @@
 import AccountMenu from './AccountMenu'
 import { useState } from 'react'
-import { ArrowLeft, RotateCcw, Search } from 'lucide-react'
+import { ArrowLeft, RotateCcw, Search, SlidersHorizontal } from 'lucide-react'
 import { Link, useParams } from 'react-router'
 import Brand from '../../components/Brand'
 import CompanyMark from '../../components/CompanyMark'
@@ -70,6 +70,8 @@ function CompanyQuestions({ company, completedIds, setCompletion }: { company: C
  const [difficulty, setDifficulty] = useState('')
  const [sort, setSort] = useState('')
  const [status, setStatus] = useState('')
+ const [expanded,setExpanded]=useState(false)
+ const filterCount=[period!=='all',topic,difficulty,sort,status].filter(Boolean).length
  const needle = query.trim().toLowerCase()
  const topics = [...new Set(company.questions.flatMap(tags))].sort()
  const visible = company.questions.filter(question => {
@@ -83,8 +85,9 @@ function CompanyQuestions({ company, completedIds, setCompletion }: { company: C
  const reset = () => { setPeriod('all'); setLimit(100); setQuery(''); setTopic(''); setDifficulty(''); setSort(''); setStatus('') }
 
  return <div className="company-catalog-panel">
-   <section className="company-filters" onChange={()=>setLimit(100)} aria-label={`Filter ${company.name} questions`}>
+   <section id="pack-filters" className={'company-filters'+(expanded?' expanded':'')} onChange={()=>setLimit(100)} aria-label={`Filter ${company.name} questions`}>
     <label className="company-catalog-search"><Search size={16} aria-hidden="true" /><input type="search" aria-label="Search questions" placeholder="Search questions" value={query} onChange={event => setQuery(event.target.value)} /></label>
+    <button type="button" aria-expanded={expanded} aria-controls="pack-filters" className="pack-toggle" onClick={()=>setExpanded(open=>!open)}><SlidersHorizontal size={16}/>{expanded?'Hide':'Filters'}{filterCount?' ('+filterCount+')':''}</button>
     <label>Time range<select aria-label="Time range" value={period} onChange={event=>setPeriod(event.target.value)}>{periods.map(([id,label])=><option key={id} value={id}>{label}</option>)}</select></label>
     <label>Topic<select aria-label="Topic" value={topic} onChange={event => setTopic(event.target.value)}><option value="">All topics</option>{topics.map(value => <option key={value}>{value}</option>)}</select></label>
     <label>Difficulty<select aria-label="Difficulty" value={difficulty} onChange={event => setDifficulty(event.target.value)}><option value="">All difficulties</option>{['Easy', 'Medium', 'Hard'].map(value => <option key={value}>{value}</option>)}</select></label>
@@ -92,7 +95,7 @@ function CompanyQuestions({ company, completedIds, setCompletion }: { company: C
     <label>Status<select aria-label="Status" value={status} onChange={event => setStatus(event.target.value)}><option value="">All questions</option><option value="complete">Completed</option><option value="incomplete">Not completed</option></select></label>
     <button onClick={reset}><RotateCcw size={14} aria-hidden="true"/>Reset filters</button>
    </section>
-   <p className="company-preview-note">Time ranges refer to the <a href="https://github.com/liquidslr/leetcode-company-wise-problems" target="_blank" rel="noopener noreferrer">source dataset</a>. Frequency is a relative score out of 100. A dash means no score was reported.</p>
+   <details className="pack-source"><summary>About frequency and time ranges</summary><p className="company-preview-note">Time ranges refer to the <a href="https://github.com/liquidslr/leetcode-company-wise-problems" target="_blank" rel="noopener noreferrer">source dataset</a>. Frequency is a relative score out of 100. A dash means no score was reported.</p></details>
    <div className="company-results-heading"><h2>Practice questions</h2><p role="status">Showing {Math.min(limit,visible.length)} of {visible.length.toLocaleString('en-IN')}</p></div>
    {!company.questions.length ? <div className="company-empty"><h2>No practice questions yet</h2><p>This pack will appear here when its study sequence is ready.</p></div> : !visible.length ? <div className="company-empty"><h2>{period!=='all'&&!company.questions.some(q=>score(q)!=null)?'No questions were reported for this period.':'No questions match'}</h2><p>Try clearing one or more filters.</p><button onClick={reset}>Reset filters</button></div> : <ol className="company-question-list">
     {visible.slice(0,limit).map(question => {

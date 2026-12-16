@@ -37,3 +37,22 @@
 .invite-message{font-size:12px;overflow-wrap:anywhere;user-select:all;padding:6px}
 .ps-account .ps-profile a svg{color:#786ee9}
 .ps-account .ps-profile a[href="/checkout"] svg{fill:#ffda70}
+@media(max-width:690px){
+ .sheet-app .sheet-overview{padding:16px;gap:14px;margin-bottom:16px}
+ .sheet-app .sheet-progress{padding:12px;gap:8px}
+ .sheet-app .sheet-search-field input,.sheet-filter-popover select,.company-directory input{font-size:16px}
+ .sheet-app .sheet-search-field,.sheet-app .sheet-continue,.sheet-app .sheet-filter-chips summary,.sheet-app .sheet-controls>button{min-height:44px}
+ .sheet-app .sheet-header nav a,.sheet-app .sheet-header nav a:not(.sheet-company-nav){font-size:13px;min-height:42px}
+ .sheet-app .sheet-header .sheet-theme{width:40px;height:40px}
+ .ps-account .ps-login,.ps-account .ps-avatar{min-height:40px}
+ .ps-account .ps-avatar{width:40px}
+ .ps-account .ps-profile{max-height:calc(100dvh - 116px)}
+}
+@media(max-width:690px){
+ .sheet-app .sheet-filter-chips{position:relative}
+ .sheet-app .sheet-filter-chips>details{position:static}
+ .sheet-app .sheet-filter-chips>details:not([open]) .sheet-filter-popover{display:none}
+ .sheet-app .sheet-filter-popover{grid-template-columns:minmax(0,1fr);width:min(288px,100%);left:0}
+ .sheet-app .sheet-filter-popover label{min-width:0;grid-template-columns:minmax(0,1fr)}
+ .sheet-app .sheet-filter-popover select{min-height:44px}
+}

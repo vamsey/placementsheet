@@ -1,9 +1,9 @@
 import { render, screen, fireEvent } from '@testing-library/react'
-import { expect, it, vi } from 'vitest'
+import { afterEach, expect, it, vi } from 'vitest'
 import EmailForm from './EmailForm'
 
-const {signUp,signInWithPassword,verifyOtp} = vi.hoisted(()=>({verifyOtp:vi.fn(),signUp:vi.fn(),signInWithPassword:vi.fn()}))
-vi.mock('./emailAuth',()=>({authUrl:'',publishableKey:'',emailClient:async()=>({auth:{signUp,signInWithPassword,verifyOtp}})}))
+const {signInWithOAuth,signUp,signInWithPassword,verifyOtp} = vi.hoisted(()=>({signInWithOAuth:vi.fn(),verifyOtp:vi.fn(),signUp:vi.fn(),signInWithPassword:vi.fn()}))
+vi.mock('./emailAuth',()=>({authUrl:'',publishableKey:'',emailClient:async()=>({auth:{signInWithOAuth,signUp,signInWithPassword,verifyOtp}})}))
 
 it('registers the name and returns the verification email to the selected company',async()=>{
  signUp.mockResolvedValue({data:{session:null},error:null})
@@ -28,4 +28,24 @@ it('registers the name and returns the verification email to the selected compan
  fireEvent.click(screen.getByText('Verify and continue'))
  await vi.waitFor(()=>expect(success).toHaveBeenCalledTimes(1))
  expect(verifyOtp).toHaveBeenCalledWith({email:'student@example.test',type:'email',token:'012345'})
+})
+
+afterEach(()=>vi.unstubAllGlobals())
+it('keeps the selected plan and company through Google OAuth',async()=>{
+ vi.stubGlobal('fetch',vi.fn().mockResolvedValue({ok:true,json:async()=>({external:{google:true}})}))
+ signInWithOAuth.mockResolvedValueOnce({error:null})
+ const path='/checkout?plan=lifetime&pack=amazon'
+ render(<EmailForm path={path} onSuccess={vi.fn()}/>)
+ fireEvent.click(await screen.findByRole('button',{name:'Sign in with Google'}))
+ await vi.waitFor(()=>expect(signInWithOAuth).toHaveBeenCalledWith({provider:'google',options:{redirectTo:location.origin+path}}))
+})
+it('keeps the email across recovery and hides passwords after changing modes',()=>{
+ render(<EmailForm path="/sheet" onSuccess={vi.fn()}/>)
+ fireEvent.change(screen.getByLabelText('Email'),{target:{value:'student@example.test'}})
+ fireEvent.click(screen.getByRole('button',{name:'Show password'}))
+ expect(screen.getByLabelText('Password')).toHaveAttribute('type','text')
+ fireEvent.click(screen.getByText('Forgot password?'))
+ expect(screen.getByLabelText('Email')).toHaveValue('student@example.test')
+ fireEvent.click(screen.getByText('Back to sign in'))
+ expect(screen.getByLabelText('Password')).toHaveAttribute('type','password')
 })

@@ -1,0 +1,48 @@
+.ps-auth.email-access{width:100%;min-width:0;line-height:1.45;color:var(--ink,#191c33);--auth-accent:var(--accent,#5145df)}
+.ps-auth :is(h1,h2){margin:0;text-align:center;font-weight:750;font-size:clamp(26px,4vw,32px);letter-spacing:-.045em;line-height:1.15}
+.ps-auth .auth-note,.ps-auth .switch-account{text-align:center;color:var(--muted,#626779);font-size:14px;overflow-wrap:anywhere}
+.ps-auth .auth-note{margin:9px 0 22px}
+.ps-auth.email-access button{font-size:14px;font-weight:650;cursor:pointer;background:none;border:0;padding:0;color:var(--auth-accent);justify-self:center;min-height:36px}
+.ps-auth.email-access button:disabled{cursor:wait;opacity:.65}
+.ps-auth.email-access button.google-oauth{display:flex;align-items:center;justify-content:center;width:100%;height:48px;border-radius:10px;border:1px solid #747775;background:#fff;color:#1f1f1f}
+.google-oauth span{display:grid;place-items:center;overflow:hidden;width:160px;height:32px}
+.google-oauth img{display:block;max-width:none;min-width:180px;width:180px;height:40px;transform:translate(-10px,-4px)}
+.ps-auth.email-access .google-oauth:hover{box-shadow:0 2px 5px #17142a1c;border-color:#36363c}
+.split-label{display:flex;align-items:center;gap:14px;color:var(--muted,#64697c);font-size:13px;margin:18px 0}
+.split-label:before,.split-label:after{content:'';height:1px;flex:1;background:var(--rule,#dedee8)}
+.ps-auth.email-access form,.ps-auth.email-access label,.ps-auth .pass-field{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;margin:0;padding:0;min-width:0;font-size:14px;font-weight:600}
+.ps-auth.email-access form{gap:16px}
+.ps-auth .entry{display:flex;position:relative;align-items:center}
+.ps-auth .entry>svg{position:absolute;left:14px;color:var(--muted,#686d83);pointer-events:none}
+.ps-auth.email-access input{box-sizing:border-box;border:1px solid var(--rule,#d8dae4);border-radius:10px;background:var(--surface,#fff);width:100%;min-width:0;height:48px;padding:0 12px 0 41px;color:inherit;box-shadow:0 1px 3px #1f165809;font-family:inherit;font-size:16px;font-weight:400}
+.ps-auth.email-access input:focus{border-color:var(--auth-accent);outline:3px solid #6355ee24}
+.ps-auth.email-access input[name=password]{padding-right:48px}
+.ps-auth.email-access input[name=code]{letter-spacing:.25em;font-size:21px;text-align:center;padding:0}
+.ps-auth .password-row{position:relative}
+.ps-auth.email-access button.forgot{position:absolute;right:0;top:-8px;font-size:13px}
+.ps-auth.email-access button.reveal{display:grid;place-items:center;position:absolute;right:1px;width:44px;height:44px;color:var(--muted,#666b81)}
+.ps-auth.email-access button.company-claim{width:100%;height:48px;border-radius:10px;font-size:16px;color:white;background:linear-gradient(110deg,#493dd3,#6552ea);box-shadow:0 5px 14px #4c40ce24}
+.ps-auth.email-access .company-claim:hover{filter:brightness(1.07)}
+.ps-auth [role=status]{padding:12px;border-radius:10px;background:var(--accent-soft,#efefff);font-size:14px;font-weight:500;overflow-wrap:anywhere;margin:0}
+.ps-auth .switch-account{margin-top:14px}
+.ps-auth .switch-account button{width:auto}
+@media(max-width:520px){
+ .ps-auth .auth-note{margin:8px 0 18px}
+ .ps-auth.email-access form{gap:13px}
+ .split-label{margin:15px 0}
+ .ps-auth .switch-account{margin-top:10px}
+ .ps-auth.email-access button.google-oauth,.ps-auth.email-access button.company-claim{height:48px}
+}
+.google-loading{height:103px}
+@media(max-width:520px){.google-loading{height:97px}}
+.auth-reset .ps-auth h1{margin-bottom:24px}
+.ps-auth.email-access .entry input::placeholder{font-weight:400}
+/* The owner workspace also renders the shared authentication form. */
+.studio-lock .ps-auth.email-access .entry input{padding-left:41px}
+.studio-lock .ps-auth.email-access .entry input[name=password]{padding-right:48px}
+.studio-lock .ps-auth.email-access button:not(.company-claim):not(.google-oauth){background:transparent;width:auto;padding:0}
+.studio-lock .ps-auth.email-access button.reveal{width:44px}
+.studio-lock .ps-auth.email-access button.forgot{top:-8px}
+.studio-lock .ps-auth.email-access .entry button.reveal{width:44px}
+.studio-lock .ps-auth.email-access .auth-note{margin-bottom:18px}
+.studio-lock .ps-auth.email-access h2{font-size:22px;margin-top:14px}

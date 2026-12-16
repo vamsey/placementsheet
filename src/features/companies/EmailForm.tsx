@@ -1,13 +1,27 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { emailClient, authUrl, publishableKey } from './emailAuth'
 
-export default function EmailForm({ path, onSuccess }: {path:string; onSuccess:()=>void}) {
+import {Eye, EyeOff, Mail, UserRound, LockKeyhole} from 'lucide-react'
+import './auth.css'
+
+export function PasswordField({fresh=false,label='Password'}:{fresh?:boolean;label?:string}){
+ const [visible,toggle]=useState(false)
+ return <div className="pass-field">
+  <label htmlFor="ps-password">{label}</label>
+  <div className="entry"><LockKeyhole size={17}/>
+   <input id="ps-password" placeholder={fresh?'At least 8 characters':'Enter your password'} type={visible?'text':'password'} name="password" autoComplete={fresh?'new-password':'current-password'} minLength={fresh?8:undefined} required/>
+   <button className="reveal" type="button" aria-label={visible?'Hide password':'Show password'} onClick={()=>toggle(!visible)}>{visible?<EyeOff size={18}/>:<Eye size={18}/>}</button>
+  </div>
+ </div>
+}
+export default function EmailForm({ path, onSuccess, company }: {company?:string;path:string; onSuccess:()=>void}) {
  const [mode, setMode] = useState<'signin'|'signup'|'forgot'|'verify'>('signin')
+ const [address,setAddress]=useState('')
  const [message,setMessage] = useState('')
  const [busy,setBusy] = useState(false)
  const [pending,setPending] = useState('')
  const [seconds,setSeconds] = useState(0)
- const [google,setGoogle] = useState(false)
+ const [google,setGoogle] = useState<boolean|null>(null)
  useEffect(()=>{
   let active=true
   void (async()=>{
@@ -16,7 +30,7 @@ export default function EmailForm({ path, onSuccess }: {path:string; onSuccess:(
     const settings=await response.json()
     if(active)setGoogle(settings.external?.google===true)
    }
-  })().catch(()=>{})
+  })().catch(()=>{}).finally(()=>{if(active)setGoogle(value=>value??false)})
   return ()=>{active=false}
  },[])
  useEffect(()=>{
@@ -71,7 +85,7 @@ export default function EmailForm({ path, onSuccess }: {path:string; onSuccess:(
      setPending(email)
      setMode('verify')
      setSeconds(60)
-     setMessage('Check your email for a verification code. If you already have an account, sign in instead.')
+     setMessage('Check your email for a verification code. Already registered? Sign in below.')
     }
    } else {
     const {error} = await client.auth.signInWithPassword({email,password})
@@ -89,27 +103,39 @@ export default function EmailForm({ path, onSuccess }: {path:string; onSuccess:(
   finally { setBusy(false) }
  }
  function switchMode(next:typeof mode) { setMode(next); setMessage('') }
- if(mode==='verify')return <div className="email-access">
-  <form key="verify" onSubmit={submit}>
-   <h3>Verify your email</h3>
-   <p style={{overflowWrap:'anywhere'}}>{pending}</p>
-   <label>Verification code<input name="code" type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6,10}" maxLength={10} style={{letterSpacing:5,fontSize:22,textAlign:'center'}} autoFocus required/></label>
-   {message&&<p role="status">{message}</p>}
-   <button className="company-claim" disabled={busy}>Verify and continue</button>
-   <button type="button" disabled={busy||seconds>0} onClick={()=>void action('resend')}>{seconds?'Resend code in '+seconds+'s':'Resend code'}</button>
-   <button type="button" disabled={busy} onClick={()=>switchMode('signup')}>Use a different email</button>
-   <button type="button" disabled={busy} onClick={()=>switchMode('signin')}>Back to sign in</button>
-  </form></div>
- return <div className="email-access">
-  {google&&mode!=='forgot'&&<button type="button" style={{width:'100%',padding:13,border:'1px solid var(--rule)',borderRadius:12,fontWeight:600,color:'var(--ink)',background:'var(--surface)'}} disabled={busy} onClick={()=>void action('google')}>Continue with Google</button>}
+ const admin=path==='/admin'
+ const Heading=admin?'h2':'h1'
+ const titles={signin:'Welcome back',signup:'Create your account',forgot:'Reset your password',verify:'Check your email'}
+ const notes={signin:company?'Sign in to continue with '+company+'.':'Sign in to sync your practice and revision.',signup:'Save your progress across devices for free.',forgot:'Enter your email to get a password reset link.',verify:'Enter the code sent to '+pending+'.'}
+ return <div className="email-access ps-auth">
+  {(!admin||mode!=='signin')&&<Heading>{titles[mode]}</Heading>}
+  {(!admin||mode!=='signin')&&<p className="auth-note">{notes[mode]}</p>}
+  {google===null&&(mode==='signin'||mode==='signup')&&<div className="google-loading" aria-hidden="true"/>}
+  {google&&(mode==='signin'||mode==='signup')&&<>
+   <button className="google-oauth" type="button" disabled={busy} onClick={()=>void action('google')}>
+    <span><img src={new URL('./google-signin.svg',import.meta.url).href} width="180" height="40" alt="Sign in with Google"/></span>
+   </button>
+   <div className="split-label">or continue with email</div>
+  </>}
   <form key={mode} onSubmit={submit}>
-   <h3>{mode === 'signup' ? 'Create your account' : mode === 'forgot' ? 'Reset your password' : 'Sign in with email'}</h3>
-   {mode === 'signup' && <label>Name<input name="name" autoComplete="name" maxLength={100} required /></label>}
-   <label>Email<input name="email" type="email" autoComplete="email" required /></label>
-   {mode !== 'forgot' && <label>Password<input name="password" type="password" minLength={mode === 'signup' ? 8 : undefined} autoComplete={mode === 'signup' ? 'new-password' : 'current-password'} required /></label>}
-   <button className="company-claim" disabled={busy}>{mode === 'signup' ? 'Create account' : mode === 'forgot' ? 'Send reset link' : 'Sign in'}</button>
-   {mode === 'signin' && <button type="button" disabled={busy} onClick={()=>switchMode('forgot')}>Forgot password?</button>}
-   {(path!=='/admin'||mode!=='signin')&&<button type="button" disabled={busy} onClick={()=>switchMode(mode === 'signin' ? 'signup' : 'signin')}>{mode === 'signin' ? 'Create an account' : 'Back to sign in'}</button>}
-   {message && <p role="status">{message}</p>}
-  </form></div>
+   {mode==='verify'?<label>Verification code<input name="code" type="text" inputMode="numeric" autoComplete="one-time-code" pattern="[0-9]{6,10}" maxLength={10} autoFocus required/></label>:<>
+    {mode==='signup'&&<label>Name<span className="entry"><UserRound size={17}/><input name="name" placeholder="Your name" autoComplete="name" maxLength={100} required/></span></label>}
+    <label>Email<span className="entry"><Mail size={17}/><input name="email" type="email" value={address} onChange={e=>setAddress(e.target.value)} autoComplete="email" autoCapitalize="none" placeholder="you@example.com" required/></span></label>
+    {mode!=='forgot'&&<div className="password-row">
+     <PasswordField fresh={mode==='signup'}/>
+     {mode==='signin'&&<button className="forgot" type="button" disabled={busy} onClick={()=>switchMode('forgot')}>Forgot password?</button>}
+    </div>}
+   </>}
+   {message&&<p role="status">{message}</p>}
+   <button className="company-claim" disabled={busy}>{busy?'Please wait…':{signin:'Sign in',signup:'Create account',forgot:'Send reset link',verify:'Verify and continue'}[mode]}</button>
+   {mode==='verify'&&<>
+    <button type="button" disabled={busy||seconds>0} onClick={()=>void action('resend')}>{seconds?'Resend code in '+seconds+'s':'Resend code'}</button>
+    <button type="button" disabled={busy} onClick={()=>{setAddress('');switchMode('signup')}}>Use a different email</button>
+   </>}
+  </form>
+  {(!admin||mode!=='signin')&&<div className="switch-account">
+   {mode==='signin'?'New to PlacementSheet? ':mode==='signup'?'Already registered? ':''}
+   <button type="button" disabled={busy} onClick={()=>switchMode(mode==='signin'?'signup':'signin')}>{mode==='signin'?'Create an account':'Back to sign in'}</button>
+  </div>}
+ </div>
 }

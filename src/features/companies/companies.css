@@ -124,3 +124,37 @@
 .preview-offer{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:20px;margin-bottom:18px;background:linear-gradient(115deg,#26206c,#574ae7);color:white;border-radius:16px}
 .preview-offer p{margin:5px 0 0;font-size:13px;color:#efedff}
 .preview-offer button{padding:11px 15px;background:white;color:#4234bf;border-radius:10px;font-weight:700;cursor:pointer}
+.company-catalog-panel .company-filters .pack-toggle{display:none}
+.pack-source{font-size:13px;color:var(--company-muted);margin-top:12px}
+.pack-source summary{cursor:pointer}
+@media(max-width:690px){
+ .company-pages-main.company-pages-main{padding-top:16px}
+ .company-detail-layout .company-detail-hero{grid-template-columns:42px minmax(0,1fr);gap:8px 12px;padding:14px;align-items:center}
+ .company-detail-hero .company-detail-mark{width:42px;height:42px}
+ .company-detail-mark img{width:34px;height:30px}
+ .company-detail-hero h1{font-size:22px}
+ .company-detail-hero>:not(h1,.company-detail-mark){grid-column:1/-1}
+ .company-detail-hero .company-detail-note{font-size:12px;padding-top:8px}
+ .company-detail-hero .company-progress-card{padding:10px 12px;gap:6px}
+ .company-progress-card strong{font-size:18px}
+ .company-detail-layout .preview-offer{padding:15px;gap:10px;margin-bottom:12px}
+ .preview-offer button{min-height:44px;width:100%}
+ .company-catalog-panel .company-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-block:12px;gap:10px}
+ .company-catalog-panel .company-filters:not(.expanded){grid-template-columns:minmax(0,1fr) auto}
+ .company-catalog-panel .company-filters:not(.expanded)>:not(.company-catalog-search,.pack-toggle){display:none}
+ .company-catalog-panel .company-filters .pack-toggle{display:flex;grid-column:2;grid-row:1;justify-self:stretch;min-height:44px}
+ .company-catalog-panel .company-filters .company-catalog-search{grid-column:1;min-width:0}
+ .company-filters .company-catalog-search input{font-size:16px;min-width:0;width:100%;height:44px}
+ .company-filters select{font-size:16px;min-height:44px}
+ .company-filters label{min-width:0;font-size:12px}
+ .company-results-heading{padding-block:12px}
+ .company-results-heading h2{font-size:17px}
+ .company-results-heading p{font-size:12px}
+ .company-pages-header nav a{display:flex;align-items:center;min-height:42px}
+}
+@media(max-width:690px){
+ .company-detail-page .company-back-link{display:none}
+ .company-detail-page .company-detail-layout{margin-top:0;gap:12px}
+ .company-detail-hero .company-detail-count{font-size:13px}
+ .company-detail-layout .preview-offer{margin-bottom:4px}
+}
