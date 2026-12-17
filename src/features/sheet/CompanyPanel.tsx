@@ -32,7 +32,7 @@ export default function CompanyPanel({ collections, onSelect }: Props) {
       onClick={() => { setSelectedId(company.id); if (company.questionIds.length) onSelect?.(company.name) }}>{content}</button>
     })}</div>
     <a className="company-browse" href="/companies">Browse Premium packs <ChevronRight size={14} aria-hidden="true" /></a>
-    <p className="company-availability" role="status">{selected ? selected.questionIds.length ? `${selected.name} · ${selected.questionIds.length} questions available.` : `${selected.name} questions are coming soon.` : hasPreviews ? 'Premium launch price ₹49 for one month.' : 'Company collections are coming soon.'}</p>
+    <p className="company-availability" role="status">{selected ? selected.questionIds.length ? `${selected.name} · ${selected.questionIds.length} questions available.` : `${selected.name} questions are coming soon.` : hasPreviews ? 'Limited offer: Premium at ₹9 for one month.' : 'Company collections are coming soon.'}</p>
    </div>
   </details>
  </aside>
