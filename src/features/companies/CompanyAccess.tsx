@@ -5,7 +5,7 @@ import {useRef} from 'react'
 import AccountMenu from './AccountMenu'
 import { useEffect, useState } from 'react'
 import Brand from '../../components/Brand'
-import { Link, useParams } from 'react-router'
+import { Link, Navigate, useParams } from 'react-router'
 import CompanyMark from '../../components/CompanyMark'
 import { companyCatalog, generalQuestionCatalog } from './companyCatalog'
 import CompanyPage from './CompanyPage'
@@ -37,7 +37,7 @@ export function mergePack(ids:string[],rows:SourceRow[]=[]){
  }
  return questions
 }
-type Access = { state: 'loading' | 'anonymous' | 'unclaimed' | 'error' } | { state: 'active'; questions: Question[] }
+type Access = { state: 'loading' | 'expired' | 'unclaimed' | 'error' } | { state: 'active'; questions: Question[] }
 
 export default function CompanyAccess() {
  const { slug } = useParams()
@@ -59,15 +59,17 @@ function Gate({company}: {company: typeof companyCatalog[number]}) {
    setAccess({state:'loading'})
    try {
     const response = await accountFetch('/api' + path, {signal:controller.signal, cache:'no-store'})
-    if(response.status===401||response.status===403){
-     const sample=await fetch('/api/preview/'+company.slug,{signal:controller.signal})
+    if(response.status===401)return setAccess({state:'expired'})
+    if(response.status===403){
+     const sample=await accountFetch('/api/preview/'+company.slug,{signal:controller.signal})
+     if(sample.status===401)return setAccess({state:'expired'})
      if(!sample.ok)throw Error()
      void emailClient().then(async client=>{
       const visitor=localStorage.getItem('ps-browser')
       if(visitor&&navigator.doNotTrack!=='1')await client.rpc('ps_track',{visitor,step:'preview'})
      }).catch(()=>{})
      setPreview(mergePack([], (await sample.json()).rows))
-     return setAccess({state:response.status===401?'anonymous':'unclaimed'})
+     return setAccess({state:'unclaimed'})
     }
     if (!response.ok) throw Error()
     const {ids,rows} = await response.json() as {ids:string[];rows?:SourceRow[]}
@@ -80,6 +82,7 @@ function Gate({company}: {company: typeof companyCatalog[number]}) {
   void load()
   return () => controller.abort()
  }, [path, attempt])
+ if(access.state==='expired')return <Navigate replace to={'/signin?company='+company.slug+'&reauth=1'}/>
  if (access.state === 'active') return <CompanyPage catalog={[{...company, questions:access.questions}]} />
  if(access.state==="loading"||access.state==="error")return <div className="company-pages-app company-detail-page">
   
@@ -95,8 +98,8 @@ function Gate({company}: {company: typeof companyCatalog[number]}) {
     <button className="ps-dismiss" aria-label="Close" onClick={()=>modal.current?.close()}><X size={19}/></button>
     <PremiumIntro company={company.name}/>
     <Plans plan={plan} select={select}/>
-    <Link className="ps-upgrade-action" to={(access.state==='anonymous'?'/signin?from=checkout&':'/checkout?')+'plan='+plan+'&pack='+company.slug}>
-     {access.state==='anonymous'?'Sign in to upgrade':'Continue to checkout'} · {plan==='monthly'?'₹49':'₹99'}
+    <Link className="ps-upgrade-action" to={'/checkout?plan='+plan+'&pack='+company.slug}>
+     Continue to checkout · {plan==='monthly'?'₹9':'₹99'}
     </Link>
     <footer>One payment · No auto-renewal</footer>
    </dialog></>
