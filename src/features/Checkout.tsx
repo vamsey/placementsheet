@@ -22,9 +22,9 @@ export function Plans({plan,select,disabled=false}:{plan:string,select:(p:string
    return <label key={id} className={plan===id?'picked':''}>
     <input type="radio" name="membership" checked={plan===id} onChange={()=>select(id)}/>
     <span>{forever?'Lifetime':'Monthly'}</span>
-    <strong>{forever?'₹99':'₹49'} <s>{forever?'₹499':'₹99'}</s></strong>
+    <strong>{forever?'₹99':'₹9'} <s>{forever?'₹499':'₹49'}</s></strong>
     <small>{forever?'Pay once, keep access':'One month of access'}</small>
-    {forever&&<em>Best value</em>}
+    <em>{forever?'Best value':'Limited offer'}</em>
    </label>
   })}
  </fieldset>
@@ -51,7 +51,7 @@ export default function Checkout(){
  const back=company?'/companies/'+company.slug:'/companies'
 
  const [plan,select]=useState(params.get('plan')==='lifetime'?'lifetime':'monthly')
- const price=plan==='lifetime'?99:49
+ const price=plan==='lifetime'?99:9
  const [mode,setMode]=useState('loading')
  const [busy,setBusy]=useState(false)
  const [message,setMessage]=useState('')

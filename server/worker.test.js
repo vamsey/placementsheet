@@ -16,11 +16,17 @@ it.each([[false,200,401],[true,403,403],[true,200,200],[true,500,503]])('checks 
  if(confirmed)expect(api).toHaveBeenLastCalledWith(expect.stringContaining('/rpc/ps_pack'),expect.objectContaining({body:JSON.stringify({company:'amazon'}),headers:expect.objectContaining({authorization:'Bearer test'})}))
 })
 
-it('limits every public preview to five distinct problems and keeps the rest private',async()=>{
+it('limits every signed-in preview to five distinct problems and keeps the rest private',async()=>{
  const {default:packs}=await import('./catalogs.json')
  vi.stubGlobal('catalogs',packs)
  for(const slug of Object.keys(packs)){
-  const res=await worker.fetch(new Request('https://placementsheet.pages.dev/api/preview/'+slug+'?limit=999'))
+  const url='https://placementsheet.pages.dev/api/preview/'+slug+'?limit=999'
+  expect((await worker.fetch(new Request(url))).status).toBe(401)
+  vi.stubGlobal('fetch',vi.fn().mockResolvedValueOnce(Response.json({id:'a'})).mockResolvedValueOnce(Response.json({id:'a',email_confirmed_at:true})))
+  const signed=()=>worker.fetch(new Request(url,{headers:request.headers}))
+  expect((await signed()).status).toBe(401)
+  const res=await signed()
+  expect(res.headers.get('cache-control')).toContain('no-store')
   const data=await res.json()
   expect(Object.keys(data)).toEqual(['rows'])
   expect(data.rows).toHaveLength(5)
@@ -29,10 +35,12 @@ it('limits every public preview to five distinct problems and keeps the rest pri
  }
 })
 it('sets the company canonical and indexes only public pages',async()=>{
- const env={ASSETS:{fetch:()=>new Response('<title>Default</title><link rel="canonical" href="/"/>',{headers:{'content-type':'text/html'}})}}
+ const env={ASSETS:{fetch:()=>new Response('<div id="root"></div><title>Default</title><link rel="canonical" href="/"/>',{headers:{'content-type':'text/html'}})}}
  vi.stubGlobal('catalogs',{amazon:{rows:[]}})
  const load=p=>worker.fetch(new Request('https://placementsheet.pages.dev'+p),env)
- expect(await (await load('/companies/amazon')).text()).toContain('href="https://placementsheet.pages.dev/companies/amazon"')
+ const html=await (await load('/companies/amazon')).text()
+ expect(html).not.toContain('<ul>')
+ expect(html).toContain('href="https://placementsheet.pages.dev/companies/amazon"')
  expect((await load('/admin')).headers.get('X-Robots-Tag')).toBe('noindex')
  expect((await (await load('/sitemap.xml')).text()).match(/<loc>/g)).toHaveLength(13)
 })

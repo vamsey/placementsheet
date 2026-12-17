@@ -21,7 +21,7 @@ describe('company pages', () => {
   render(<MemoryRouter><CompaniesPage catalog={catalog} /></MemoryRouter>)
   expect(screen.getByRole('heading', { level: 1, name: 'Company-wise DSA preparation' })).toBeInTheDocument()
   expect(screen.getByRole('link', { name: /Explore TCS/i })).toHaveAttribute('href', '/companies/tcs')
-  expect(screen.getByText(/Premium includes all ten catalogs/i)).toBeInTheDocument()
+  expect(screen.getByText(/Limited offer: one month of Premium for ₹9/i)).toBeInTheDocument()
  })
 
  it('opens a Premium pack and saves completion without a checkout', () => {

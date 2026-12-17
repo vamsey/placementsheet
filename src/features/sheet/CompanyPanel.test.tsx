@@ -7,7 +7,7 @@ describe('Company collection panel', () => {
  it('links an uploaded collection to its company page with the catalog count', () => {
   render(<CompanyPanel collections={[{ id: 'tcs', name: 'TCS', questionIds: ['one', 'two'], href: '/companies/tcs' }]} />)
   expect(screen.getByRole('link', { name: 'TCS 2 questions' })).toHaveAttribute('href', '/companies/tcs')
-  expect(screen.getByRole('status')).toHaveTextContent(/Premium launch price/)
+  expect(screen.getByRole('status')).toHaveTextContent(/Limited offer: Premium at ₹9/)
  })
 
  it('shows actual question counts and an honest pending state before data is supplied', () => {

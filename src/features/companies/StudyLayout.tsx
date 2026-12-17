@@ -19,6 +19,10 @@ export function StudyLayout() {
  const [dark, setDark] = useState(() => {
   try { return localStorage.getItem('placementsheet-theme') === 'dark' } catch { return false }
  })
+ if(!currentStudent && /^\/companies(?:\/|$)/i.test(pathname)){
+  const slug=pathname.split('/')[2]?.toLowerCase()
+  return <Navigate replace to={slug?'/signin?company='+encodeURIComponent(slug):'/signin?from=companies'}/>
+ }
  function toggleTheme() {
   setDark(!dark)
   try { localStorage.setItem('placementsheet-theme', dark ? 'light' : 'dark') } catch { /* Session only */ }
@@ -41,7 +45,7 @@ export function SignIn() {
  const [params] = useSearchParams()
  const company = companyRegistry.find(entry => entry.id === (params.get('company')||params.get('pack')))
  const destination = company && params.get('from')!=='checkout' ? '/companies/' + company.id : params.get('from')==='sheet'?'/sheet':params.get('from')==='companies'?'/companies':params.get('from')==='checkout'?'/checkout?'+params.toString():'/dashboard'
- if(currentStudent)return <Navigate replace to={destination}/>
+ if(currentStudent && !params.has("reauth"))return <Navigate replace to={destination}/>
  const featured = [company ?? companyRegistry[0], ...companyRegistry.filter(entry => ['amazon','microsoft','razorpay'].includes(entry.id) && entry.id !== (company??companyRegistry[0]).id)].slice(0,3)
  return <main className="auth-split">
   <aside className="auth-art" aria-hidden="true">

@@ -6,7 +6,7 @@ function serviceHeaders(service) {
 function reply(status, data = {}) {
  return Response.json(data, {status, headers:{'Cache-Control':'private, no-store'}})
 }
-export async function authorize(request, slug, env={}) {
+export async function authorize(request, slug, env={}, previewOnly=false) {
  const authorization = request.headers.get('authorization')
  if (!authorization?.startsWith('Bearer ')) return reply(401)
  const headers = {apikey:key, authorization}
@@ -15,6 +15,7 @@ export async function authorize(request, slug, env={}) {
   if (!user.ok) return reply([401,403].includes(user.status) ? 401 : 503)
   const {id,email_confirmed_at} = await user.json()
   if (!id || !email_confirmed_at) return reply(401)
+  if(previewOnly)return reply(200,{rows:preview(slug)})
   // Supabase checks the verified owner or a current Premium grant.
   let pack = await fetch(url+'/rest/v1/rpc/ps_pack',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({company:slug})})
   if(pack.status===403 && env.RAZORPAY_MODE==='test' && env.SUPABASE_SERVICE_ROLE_KEY){
@@ -38,12 +39,12 @@ export async function authorize(request, slug, env={}) {
 const origin='https://placementsheet.pages.dev'
 const names={amazon:'Amazon',microsoft:'Microsoft',tcs:'TCS',infosys:'Infosys',wipro:'Wipro',accenture:'Accenture',cognizant:'Cognizant',razorpay:'Razorpay',zomato:'Zomato',flipkart:'Flipkart'}
 const pages={
- '/':['PlacementSheet | Free DSA practice for placements','Study data structures and algorithms, track progress and try five free interview questions per company.'],
+ '/':['PlacementSheet | Free DSA practice for placements','Study data structures and algorithms, track progress and sign in to try five free interview questions per company.'],
  '/sheet':['Free A-Z DSA practice sheet | PlacementSheet','Practice arrays, trees, graphs and dynamic programming. Track solved problems and plan your revision.'],
- '/companies':['Company-wise DSA questions | PlacementSheet','Preview five coding problems per company and explore placement preparation for Amazon, TCS, Microsoft and more.']
+ '/companies':['Company-wise DSA questions | PlacementSheet','Sign in to preview five coding problems per company and explore placement preparation for Amazon, TCS, Microsoft and more.']
 }
 for(const [slug,name] of Object.entries(names)){
- pages['/companies/'+slug]=[name+' DSA interview questions | PlacementSheet','Try five free '+name+' coding problems. Explore topics, difficulty and frequency, and track your interview preparation.']
+ pages['/companies/'+slug]=[name+' DSA interview questions | PlacementSheet','Sign in to try five free '+name+' coding problems. Explore topics, difficulty and frequency, and track your interview preparation.']
 }
 function preview(slug){
  const rows=catalogs[slug].rows
@@ -74,13 +75,11 @@ async function publicPage(request,env,path){
   return new Response(response.body,{status:response.status,headers})
  }
  const [title,description]=pages[route]
- const slug=route.split('/')[2]
- const sample=slug?'<ul>'+preview(slug).map(row=>'<li>'+row.title.replaceAll('&','&amp;').replaceAll('<','&lt;')+'</li>').join('')+'</ul>':''
  const html=(await response.text()).replace(/<title>.*?<\/title>/,'<title>'+title+'</title>')
   .replace(/(<meta (?:name="description"|property="og:description") content=")[^"]*/g,'$1'+description)
   .replace(/(<meta property="og:title" content=")[^"]*/,'$1'+title)
   .replace(/(<link rel="canonical" href="|<meta property="og:url" content=")[^"]*/g,'$1'+origin+route)
-  .replace('<div id="root"></div>','<div id="root"><h1>'+title.split(' | ')[0]+'</h1><p>'+description+'</p>'+sample+'</div>')
+  .replace('<div id="root"></div>','<div id="root"><h1>'+title.split(' | ')[0]+'</h1><p>'+description+'</p></div>')
  return new Response(html,{status:response.status,headers})
 }
 export default {
@@ -88,7 +87,7 @@ export default {
   const path = new URL(request.url).pathname
   if (!path.startsWith('/api/')) return publicPage(request,env,path)
   const sample=/^[/]api[/]preview[/]([a-z0-9-]+)$/.exec(path)?.[1]
-  if(sample && request.method==='GET')return Object.hasOwn(catalogs,sample)?reply(200,{rows:preview(sample)}):reply(404)
+  if(sample && request.method==='GET')return Object.hasOwn(catalogs,sample)?authorize(request,sample,env,true):reply(404)
   const action = /^[/]api[/]payments[/](config|status|order|verify|webhook)$/.exec(path)?.[1]
   if (action) return request.method === (['status','config'].includes(action)?'GET':'POST') ? checkout(request,env,action) : reply(405)
   if (request.method !== 'GET') return reply(405)
@@ -154,8 +153,8 @@ async function checkout(request,env,action) {
     const {plan='monthly'}=await request.json()
     if(plan!=='monthly'&&plan!=='lifetime')return reply(400)
     const lifetime=plan==='lifetime'
-    const order=await provider('orders',{amount:lifetime?9900:4900,currency:'INR',receipt:crypto.randomUUID(),
-     notes:{plan:lifetime?'placementsheet_lifetime_v1':'placementsheet_month_v1',uid}})
+    const order=await provider('orders',{amount:lifetime?9900:900,currency:'INR',receipt:crypto.randomUUID(),
+     notes:{plan:lifetime?'placementsheet_lifetime_v1':'placementsheet_month_v2',uid}})
     return reply(200,{key:id,order:order.id,mode})
    }
    const body=await request.json()
@@ -166,8 +165,8 @@ async function checkout(request,env,action) {
   if (!/^order_[a-zA-Z0-9]+$/.test(oid)||!/^pay_[a-zA-Z0-9]+$/.test(pid)) return reply(400)
   const order=await provider('orders/'+oid)
   const lifetime=order.notes?.plan==='placementsheet_lifetime_v1'
-  const amount=lifetime?9900:4900
-  if (!lifetime && order.notes?.plan!=='placementsheet_month_v1') return reply(uid?403:200)
+  const amount=lifetime?9900:order.notes?.plan==='placementsheet_month_v2'?900:order.notes?.plan==='placementsheet_month_v1'?4900:null
+  if (amount===null) return reply(uid?403:200)
   if (order.id!==oid||!order.notes.uid||(uid&&uid!==order.notes.uid)||
       order.amount!==amount||order.currency!=='INR') return reply(403)
   const payment=await provider('payments/'+pid)
