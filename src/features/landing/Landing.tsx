@@ -79,7 +79,7 @@ function CompanyPreview() {
   <div className="ps-preview-head">
    <span className="ps-preview-icon"><Building2 size={18} aria-hidden="true" /></span>
    <span>Company preview</span>
-   <span className="ps-preview-tier">₹49</span>
+   <span className="ps-preview-tier">₹9</span>
   </div>
   <fieldset className="ps-company-picker">
    <legend>Choose a target company</legend>
@@ -98,7 +98,7 @@ function CompanyPreview() {
   <Link className="ps-button ps-button-dark" to={`/companies/${company.id}`}>
    Open {company.name} pack <ArrowUpRight size={17} />
   </Link>
-  <p>Two plans. Ten company catalogs.</p>
+  <p>Sign in to preview five questions per company.</p>
  </div>
 }
 
@@ -134,7 +134,7 @@ export default function Landing() {
     <div>
      <p className="ps-kicker">PlacementSheet Premium</p>
      <h2 id="ps-company-title">Choose your plan</h2>
-     <p>Monthly <s>₹99</s> <b>₹49</b> · Lifetime Winter Offer <s>₹499</s> <b>₹99</b><br/>All ten catalogs. No auto-renewal. Mark questions complete in the pack or the free sheet to track your progress in both.</p>
+     <p>Limited offer: <b>₹9 for one month</b> <s>₹49</s> · Lifetime <b>₹99</b><br/>All company catalogs. No auto-renewal. Mark questions complete in the pack or the free sheet to track your progress in both.</p>
      <Link className="ps-text-link" to="/checkout">Compare Premium plans <ArrowRight size={18} /></Link>
     </div>
     <CompanyPreview />
@@ -180,7 +180,7 @@ export default function Landing() {
      <details><summary>What can I use for free?<ChevronDown size={18} /></summary><p>The full A–Z DSA practice sheet, topic and difficulty filters, and a checklist that saves your progress in this browser.</p></details>
      <details><summary>Can I start if I’m new to DSA?<ChevronDown size={18} /></summary><p>Yes. Start with the beginner problems and work through the basics before moving on to graphs or dynamic programming. You can revisit a topic whenever a harder question exposes a gap.</p></details>
      <details><summary>How are prep packs put together?<ChevronDown size={18} /></summary><p>We match third-party company question lists to practice exercises on our sheet.</p></details>
-     <details><summary>How much does Premium cost?<ChevronDown size={18} /></summary><p>₹49 for one month or ₹99 for lifetime access.</p></details>
+     <details><summary>How much does Premium cost?<ChevronDown size={18} /></summary><p>Limited offer: ₹9 for one month or ₹99 for lifetime access.</p></details>
     </div>
    </section>
    <section className="ps-close" aria-labelledby="ps-close-title">
