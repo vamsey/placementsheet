@@ -16,7 +16,7 @@ it.each(['success','lifetime','forged','wrong user','non-owner'])('checkout thro
  vi.stubGlobal('crypto',webcrypto)
  let order,options
  const lifetime=scenario==='lifetime'
- const amount=lifetime?9900:4900
+ const amount=lifetime?9900:900
  const success=lifetime||scenario==='success'
  const api=vi.fn(async(url,init)=>{
   if(url.endsWith('/auth/v1/user'))return Response.json({id:'user1',email_confirmed_at:true})
@@ -46,7 +46,7 @@ it.each(['success','lifetime','forged','wrong user','non-owner'])('checkout thro
   return
  }
  if(lifetime)fireEvent.click(await screen.findByRole('radio',{name:/Lifetime/}))
- fireEvent.click(await screen.findByRole('button',{name:lifetime?/Test ₹99/:/Test ₹49/}))
+ fireEvent.click(await screen.findByRole('button',{name:lifetime?/Test ₹99/:/Test ₹9/}))
  await screen.findByText(success?/Test payment verified/:/confirmation pending/)
  expect(order).toMatchObject({amount,currency:'INR',notes:{uid:'user1'}})
  expect(options).toMatchObject({key:'rzp_test_fake',order_id:'order_1',amount})
